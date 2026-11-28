@@ -1,6 +1,6 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
 401920890,2026-11-28T17:00Z,2026-11-28,2550,Seton Hall Pirates,power6,Big East,2561,Siena Saints,low,Metro,0,1,STATUS_SCHEDULED
-401920849,2026-11-28T17:00Z,2026-11-28,2900,St. Thomas Tommies,low,Summit League,163,Princeton Tigers,low,Ivy League,1,0,STATUS_SCHEDULED
+401920849,2026-11-28T17:00Z,2026-11-28,163,Princeton Tigers,low,Ivy League,2900,St. Thomas Tommies,low,Summit League,1,0,STATUS_SCHEDULED
 401918961,2026-11-28T17:00Z,2026-11-28,152,NC State Wolfpack,power6,Atlantic Coast,2210,Elon Phoenix,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
 401927389,2026-11-28T18:00Z,2026-11-28,2460,Northern Iowa Panthers,mid,Missouri Valley,2523,Robert Morris Colonials,low,Horizon League,0,1,STATUS_SCHEDULED
 401927379,2026-11-28T18:00Z,2026-11-28,282,Indiana State Sycamores,mid,Missouri Valley,130262,IU Columbus Crimson Pride,low,,0,1,STATUS_SCHEDULED
@@ -40,7 +40,7 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401929172,2026-11-28T20:30Z,2026-11-28,68,Boise State Broncos,power6,Pac-12,249,North Texas Mean Green,mid,American,1,1,STATUS_SCHEDULED
 401928797,2026-11-28T20:30Z,2026-11-28,2534,Sam Houston Bearkats,mid,Conference USA,2491,Paul Quinn Tigers,low,,0,1,STATUS_SCHEDULED
 401924811,2026-11-28T20:30Z,2026-11-28,2275,Hofstra Pride,mid,Coastal Athletic Association,2771,Merrimack Warriors,low,Metro,0,1,STATUS_SCHEDULED
-401911032,2026-11-28T20:30Z,2026-11-28,119,Towson Tigers,mid,Coastal Athletic Association,2084,Buffalo Bulls,mid,Mid-American,1,1,STATUS_SCHEDULED
+401911032,2026-11-28T20:30Z,2026-11-28,2084,Buffalo Bulls,mid,Mid-American,119,Towson Tigers,mid,Coastal Athletic Association,1,1,STATUS_SCHEDULED
 401926218,2026-11-28T21:00Z,2026-11-28,2198,Eastern Kentucky Colonels,low,United Athletic,2635,Tennessee Tech Golden Eagles,low,Southern,0,0,STATUS_SCHEDULED
 401925033,2026-11-28T21:00Z,2026-11-28,309,Louisiana Ragin' Cajuns,mid,Sun Belt,2377,McNeese Cowboys,low,Southland,0,1,STATUS_SCHEDULED
 401922024,2026-11-28T21:00Z,2026-11-28,304,Idaho State Bengals,low,Big Sky,5305,Azusa Pacific Cougars,low,,0,0,STATUS_SCHEDULED
