@@ -1,6 +1,6 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401923306,2026-11-29T17:00Z,2026-11-29,311,Maine Black Bears,low,America East,315,Niagara Purple Eagles,low,Metro,1,0,STATUS_SCHEDULED
-401920776,2026-11-29T17:00Z,2026-11-29,2142,Colgate Raiders,low,Patriot League,2771,Merrimack Warriors,low,Metro,1,0,STATUS_SCHEDULED
+401923306,2026-11-29T17:00Z,2026-11-29,311,Maine Black Bears,low,America East,315,Niagara Purple Eagles,low,Metro,1,0,STATUS_HALFTIME
+401920776,2026-11-29T17:00Z,2026-11-29,2142,Colgate Raiders,low,Patriot League,2771,Merrimack Warriors,low,Metro,1,0,STATUS_HALFTIME
 401911189,2026-11-29T18:00Z,2026-11-29,2168,Dayton Flyers,mid,Atlantic 10,235,Memphis Tigers,mid,American,1,1,STATUS_SCHEDULED
 401929036,2026-11-29T18:00Z,2026-11-29,2441,New Haven Chargers,low,Northeast,108838,Mitchell Mariners,low,,0,0,STATUS_SCHEDULED
 401927392,2026-11-29T18:00Z,2026-11-29,113,Massachusetts Minutemen,mid,Mid-American,2350,Loyola Chicago Ramblers,mid,Atlantic 10,0,1,STATUS_SCHEDULED
