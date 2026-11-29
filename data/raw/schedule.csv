@@ -1,11 +1,11 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401923306,2026-11-29T17:00Z,2026-11-29,311,Maine Black Bears,low,America East,315,Niagara Purple Eagles,low,Metro,1,0,STATUS_HALFTIME
-401920776,2026-11-29T17:00Z,2026-11-29,2142,Colgate Raiders,low,Patriot League,2771,Merrimack Warriors,low,Metro,1,0,STATUS_HALFTIME
-401911189,2026-11-29T18:00Z,2026-11-29,2168,Dayton Flyers,mid,Atlantic 10,235,Memphis Tigers,mid,American,1,1,STATUS_SCHEDULED
-401929036,2026-11-29T18:00Z,2026-11-29,2441,New Haven Chargers,low,Northeast,108838,Mitchell Mariners,low,,0,0,STATUS_SCHEDULED
-401927392,2026-11-29T18:00Z,2026-11-29,113,Massachusetts Minutemen,mid,Mid-American,2350,Loyola Chicago Ramblers,mid,Atlantic 10,0,1,STATUS_SCHEDULED
-401921415,2026-11-29T18:00Z,2026-11-29,2349,UMass Lowell River Hawks,low,America East,2515,Radford Highlanders,low,Big South,1,0,STATUS_SCHEDULED
-401920238,2026-11-29T18:00Z,2026-11-29,2026,App State Mountaineers,mid,Sun Belt,159,Dartmouth Big Green,low,Ivy League,0,1,STATUS_SCHEDULED
+401923306,2026-11-29T17:00Z,2026-11-29,311,Maine Black Bears,low,America East,315,Niagara Purple Eagles,low,Metro,1,0,STATUS_IN_PROGRESS
+401920776,2026-11-29T17:00Z,2026-11-29,2142,Colgate Raiders,low,Patriot League,2771,Merrimack Warriors,low,Metro,1,0,STATUS_IN_PROGRESS
+401911189,2026-11-29T18:00Z,2026-11-29,2168,Dayton Flyers,mid,Atlantic 10,235,Memphis Tigers,mid,American,1,1,STATUS_IN_PROGRESS
+401929036,2026-11-29T18:00Z,2026-11-29,2441,New Haven Chargers,low,Northeast,108838,Mitchell Mariners,low,,0,0,STATUS_IN_PROGRESS
+401927392,2026-11-29T18:00Z,2026-11-29,113,Massachusetts Minutemen,mid,Mid-American,2350,Loyola Chicago Ramblers,mid,Atlantic 10,0,1,STATUS_IN_PROGRESS
+401921415,2026-11-29T18:00Z,2026-11-29,2349,UMass Lowell River Hawks,low,America East,2515,Radford Highlanders,low,Big South,1,0,STATUS_IN_PROGRESS
+401920238,2026-11-29T18:00Z,2026-11-29,2026,App State Mountaineers,mid,Sun Belt,159,Dartmouth Big Green,low,Ivy League,0,1,STATUS_IN_PROGRESS
 401920280,2026-11-29T18:30Z,2026-11-29,82,UIC Flames,mid,Missouri Valley,2099,Canisius Golden Griffins,low,Metro,0,1,STATUS_SCHEDULED
 401929389,2026-11-29T19:00Z,2026-11-29,2382,Mercer Bears,low,Southern,134948,Georgia Southern-East Georgia Golden Eagles,low,,0,0,STATUS_SCHEDULED
 401928808,2026-11-29T19:00Z,2026-11-29,2739,Green Bay Phoenix,low,Horizon League,155,North Dakota Fighting Hawks,low,Summit League,0,0,STATUS_SCHEDULED
