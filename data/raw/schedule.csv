@@ -1,5 +1,4 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401925100,2026-11-30T17:00Z,2026-11-30,357,Texas A&M-Corpus Christi Islanders,low,Southland,2903,Southwestern Adventist Knights,low,,0,0,STATUS_SCHEDULED
 401920687,2026-11-30T23:30Z,2026-11-30,41,UConn Huskies,power6,Big East,2520,Rider Broncs,low,Metro,0,1,STATUS_SCHEDULED
 401926789,2026-12-01T00:00Z,2026-11-30,338,Kennesaw State Owls,mid,Conference USA,50,Florida A&M Rattlers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
 401925633,2026-12-01T00:00Z,2026-11-30,2154,Coppin State Eagles,low,Mid-Eastern Athletic,3164,Central Penn Knights,low,,0,0,STATUS_SCHEDULED
@@ -26,6 +25,7 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401925081,2026-12-01T23:30Z,2026-12-01,2466,Northwestern State Demons,low,Southland,3120,Ecclesia Royals,low,,0,0,STATUS_SCHEDULED
 401921778,2026-12-01T23:30Z,2026-12-01,218,Temple Owls,mid,American,222,Villanova Wildcats,power6,Big East,0,1,STATUS_SCHEDULED
 401906854,2026-12-02T00:00Z,2026-12-01,2633,Tennessee Volunteers,power6,Southeastern,52,Florida State Seminoles,power6,Atlantic Coast,0,1,STATUS_SCHEDULED
+401909710,2026-12-02T00:00Z,2026-12-01,142,Missouri Tigers,power6,Southeastern,221,Pittsburgh Panthers,power6,Atlantic Coast,0,1,STATUS_SCHEDULED
 401929390,2026-12-02T00:00Z,2026-12-01,2247,Georgia State Panthers,mid,Sun Belt,2382,Mercer Bears,low,Southern,0,1,STATUS_SCHEDULED
 401926822,2026-12-02T00:00Z,2026-12-01,295,Old Dominion Monarchs,mid,Sun Belt,2182,Drexel Dragons,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
 401926784,2026-12-02T00:00Z,2026-12-01,55,Jacksonville State Gamecocks,mid,Conference USA,2031,Little Rock Trojans,low,United Athletic,0,1,STATUS_SCHEDULED
@@ -46,7 +46,6 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401911243,2026-12-02T00:00Z,2026-12-01,151,East Carolina Pirates,mid,American,257,Richmond Spiders,mid,Atlantic 10,0,1,STATUS_SCHEDULED
 401911213,2026-12-02T00:00Z,2026-12-01,45,George Washington Revolutionaries,mid,Atlantic 10,2545,SE Louisiana Lions,low,Southland,0,1,STATUS_SCHEDULED
 401911203,2026-12-02T00:00Z,2026-12-01,2230,Fordham Rams,mid,Atlantic 10,104,Boston University Terriers,low,Patriot League,0,1,STATUS_SCHEDULED
-401909710,2026-12-02T00:00Z,2026-12-01,142,Missouri Tigers,power6,Southeastern,221,Pittsburgh Panthers,power6,Atlantic Coast,0,1,STATUS_SCHEDULED
 401909537,2026-12-02T00:00Z,2026-12-01,2507,Providence Friars,power6,Big East,284,Stonehill Skyhawks,low,Northeast,0,1,STATUS_SCHEDULED
 401927354,2026-12-02T00:30Z,2026-12-01,2428,North Carolina Central Eagles,low,Mid-Eastern Athletic,2648,Toccoa Falls Eagles,low,,0,0,STATUS_SCHEDULED
 401927343,2026-12-02T00:30Z,2026-12-01,2169,Delaware State Hornets,low,Mid-Eastern Athletic,2441,New Haven Chargers,low,Northeast,0,0,STATUS_SCHEDULED
@@ -68,9 +67,9 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401906870,2026-12-02T02:00Z,2026-12-01,97,Louisville Cardinals,power6,Atlantic Coast,251,Texas Longhorns,power6,Southeastern,0,1,STATUS_SCHEDULED
 401909744,2026-12-02T02:00Z,2026-12-01,12,Arizona Wildcats,power6,Big 12,2443,LSU New Orleans Privateers,low,Southland,0,1,STATUS_SCHEDULED
 401909731,2026-12-02T02:00Z,2026-12-01,99,LSU Tigers,power6,Southeastern,154,Wake Forest Demon Deacons,power6,Atlantic Coast,0,1,STATUS_SCHEDULED
+401920383,2026-12-02T02:00Z,2026-12-01,259,Virginia Tech Hokies,power6,Atlantic Coast,145,Ole Miss Rebels,power6,Southeastern,0,1,STATUS_SCHEDULED
 401929177,2026-12-02T02:00Z,2026-12-01,36,Colorado State Rams,power6,Pac-12,250,UT Arlington Mavericks,low,United Athletic,0,1,STATUS_SCHEDULED
 401921876,2026-12-02T02:00Z,2026-12-01,77,Northwestern Wildcats,power6,Big Ten,275,Wisconsin Badgers,power6,Big Ten,0,1,STATUS_SCHEDULED
-401920383,2026-12-02T02:00Z,2026-12-01,259,Virginia Tech Hokies,power6,Atlantic Coast,145,Ole Miss Rebels,power6,Southeastern,0,1,STATUS_SCHEDULED
 401911525,2026-12-02T02:00Z,2026-12-01,302,UC Davis Aggies,mid,Mountain West,2501,Portland Pilots,mid,West Coast,0,1,STATUS_SCHEDULED
 401911339,2026-12-02T02:00Z,2026-12-01,2005,Air Force Falcons,mid,Mountain West,2172,Denver Pioneers,mid,West Coast,0,1,STATUS_SCHEDULED
 401909764,2026-12-02T02:00Z,2026-12-01,38,Colorado Buffaloes,power6,Big 12,2638,UTEP Miners,mid,Mountain West,0,1,STATUS_SCHEDULED
