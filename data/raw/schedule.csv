@@ -1,5 +1,5 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401920687,2026-11-30T23:30Z,2026-11-30,41,UConn Huskies,power6,Big East,2520,Rider Broncs,low,Metro,0,1,STATUS_SCHEDULED
+401920687,2026-11-30T23:30Z,2026-11-30,41,UConn Huskies,power6,Big East,2520,Rider Broncs,low,Metro,0,1,STATUS_IN_PROGRESS
 401926789,2026-12-01T00:00Z,2026-11-30,338,Kennesaw State Owls,mid,Conference USA,50,Florida A&M Rattlers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
 401925633,2026-12-01T00:00Z,2026-11-30,2154,Coppin State Eagles,low,Mid-Eastern Athletic,3164,Central Penn Knights,low,,0,0,STATUS_SCHEDULED
 401921267,2026-12-01T00:00Z,2026-11-30,2352,Loyola Maryland Greyhounds,low,Patriot League,173,Hartwick Hawks,low,,0,0,STATUS_SCHEDULED
