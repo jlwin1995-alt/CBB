@@ -1,25 +1,4 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401928842,2026-11-29T20:45Z,2026-11-29,2309,Kent State Golden Flashes,mid,Mid-American,556,Malone Pioneers,low,,0,1,STATUS_IN_PROGRESS
-401922232,2026-11-29T21:00Z,2026-11-29,248,Houston Cougars,power6,Big 12,2511,Queens University Royals,low,,0,1,STATUS_IN_PROGRESS
-401929368,2026-11-29T21:00Z,2026-11-29,2640,Texas Southern Tigers,low,Southwestern Athletic,2627,Tarleton State Texans,low,United Athletic,0,0,STATUS_IN_PROGRESS
-401928390,2026-11-29T21:00Z,2026-11-29,2572,Southern Miss Golden Eagles,mid,Sun Belt,2755,Grambling Tigers,low,Southwestern Athletic,0,1,STATUS_IN_PROGRESS
-401926145,2026-11-29T21:00Z,2026-11-29,2565,SIU Edwardsville Cougars,low,Ohio Valley,2636,UTSA Roadrunners,mid,American,0,1,STATUS_IN_PROGRESS
-401925831,2026-11-29T21:00Z,2026-11-29,68,Boise State Broncos,power6,Pac-12,2449,North Dakota State Bison,low,Summit League,1,1,STATUS_IN_PROGRESS
-401921192,2026-11-29T21:00Z,2026-11-29,2803,Bryant Bulldogs,low,America East,314,Iona Gaels,low,Metro,0,0,STATUS_IN_PROGRESS
-401920965,2026-11-29T21:00Z,2026-11-29,2193,East Tennessee State Buccaneers,low,Southern,2413,Morehead State Eagles,low,Ohio Valley,0,0,STATUS_IN_PROGRESS
-401918456,2026-11-29T21:00Z,2026-11-29,256,James Madison Dukes,mid,Sun Belt,2729,William & Mary Tribe,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
-401917552,2026-11-29T21:00Z,2026-11-29,24,Stanford Cardinal,power6,Atlantic Coast,2501,Portland Pilots,mid,West Coast,0,1,STATUS_IN_PROGRESS
-401912215,2026-11-29T21:00Z,2026-11-29,44,American University Eagles,low,Patriot League,2261,Hampton Pirates,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
-401911255,2026-11-29T21:00Z,2026-11-29,139,Saint Louis Billikens,mid,Atlantic 10,58,South Florida Bulls,mid,American,1,1,STATUS_IN_PROGRESS
-401926754,2026-11-29T22:00Z,2026-11-29,2535,Samford Bulldogs,low,Southern,2932,Point Skyhawks,low,,0,0,STATUS_IN_PROGRESS
-401925665,2026-11-29T22:00Z,2026-11-29,2011,Alabama State Hornets,low,Southwestern Athletic,2028,Arkansas Monticello Boll Weevils,low,,0,0,STATUS_IN_PROGRESS
-401925067,2026-11-29T22:00Z,2026-11-29,326,Texas State Bobcats,power6,Pac-12,2447,Nicholls Colonels,low,Southland,0,1,STATUS_IN_PROGRESS
-401922213,2026-11-29T22:00Z,2026-11-29,2443,LSU New Orleans Privateers,low,Southland,526,Florida Gulf Coast Eagles,low,Atlantic Sun,0,0,STATUS_IN_PROGRESS
-401916320,2026-11-29T22:30Z,2026-11-29,194,Ohio State Buckeyes,power6,Big Ten,288,Lipscomb Bisons,low,Atlantic Sun,0,1,STATUS_SCHEDULED
-401929182,2026-11-29T23:00Z,2026-11-29,278,Fresno State Bulldogs,power6,Pac-12,2571,South Dakota State Jackrabbits,low,Summit League,1,1,STATUS_SCHEDULED
-401925830,2026-11-29T23:30Z,2026-11-29,2181,Drake Bulldogs,mid,Missouri Valley,249,North Texas Mean Green,mid,American,1,1,STATUS_SCHEDULED
-401925898,2026-11-30T00:30Z,2026-11-29,264,Washington Huskies,power6,Big Ten,2450,Norfolk State Spartans,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
-401911348,2026-11-30T01:00Z,2026-11-29,2253,Grand Canyon Lopes,mid,Mountain West,2916,Incarnate Word Cardinals,low,Southland,0,1,STATUS_SCHEDULED
 401925100,2026-11-30T17:00Z,2026-11-30,357,Texas A&M-Corpus Christi Islanders,low,Southland,2903,Southwestern Adventist Knights,low,,0,0,STATUS_SCHEDULED
 401920687,2026-11-30T23:30Z,2026-11-30,41,UConn Huskies,power6,Big East,2520,Rider Broncs,low,Metro,0,1,STATUS_SCHEDULED
 401926789,2026-12-01T00:00Z,2026-11-30,338,Kennesaw State Owls,mid,Conference USA,50,Florida A&M Rattlers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
