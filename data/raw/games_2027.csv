@@ -1646,3 +1646,65 @@ event,date,season,home_id,home,home_score,away_id,away,away_score,neutral,conf_g
 401917906,2026-12-01,2027,2698,West Georgia Wolves,84,88,Southern Indiana Screaming Eagles,68,0,0
 401928361,2026-12-01,2027,2582,Southern Jaguars,109,3134,Champion Christian Tigers,57,0,0
 401921159,2026-12-01,2027,2448,North Carolina A&T Aggies,90,50024,Washington Adventist Shock,67,0,0
+401906775,2026-12-02,2027,57,Florida Gators,63,150,Duke Blue Devils,74,0,0
+401906870,2026-12-02,2027,97,Louisville Cardinals,64,251,Texas Longhorns,77,0,0
+401909744,2026-12-02,2027,12,Arizona Wildcats,97,2443,LSU New Orleans Privateers,63,0,0
+401909790,2026-12-02,2027,2305,Kansas Jayhawks,80,2460,Northern Iowa Panthers,57,0,0
+401906854,2026-12-02,2027,2633,Tennessee Volunteers,87,52,Florida State Seminoles,75,0,0
+401921875,2026-12-02,2027,26,UCLA Bruins,88,2483,Oregon Ducks,73,0,1
+401920683,2026-12-01,2027,2599,St. John's Red Storm,92,171,Columbia Lions,57,0,0
+401909731,2026-12-02,2027,99,LSU Tigers,84,154,Wake Forest Demon Deacons,80,0,0
+401921873,2026-12-02,2027,84,Indiana Hoosiers,77,164,Rutgers Scarlet Knights,61,0,1
+401920383,2026-12-02,2027,259,Virginia Tech Hokies,66,145,Ole Miss Rebels,72,0,0
+401909710,2026-12-02,2027,142,Missouri Tigers,61,221,Pittsburgh Panthers,74,0,0
+401906785,2026-12-01,2027,61,Georgia Bulldogs,68,103,Boston College Eagles,61,0,0
+401929615,2026-12-01,2027,2803,Bryant Bulldogs,88,185,Vassar Brewers,55,0,0
+401923307,2026-12-01,2027,311,Maine Black Bears,97,126890,Maine Augusta Moose,60,0,0
+401911819,2026-12-01,2027,2678,VMI Keydets,83,2430,UNC Greensboro Spartans,80,0,1
+401929440,2026-12-01,2027,2026,App State Mountaineers,98,108942,Carolina University Bruins,47,0,0
+401921778,2026-12-01,2027,218,Temple Owls,76,222,Villanova Wildcats,82,0,0
+401929390,2026-12-02,2027,2247,Georgia State Panthers,86,2382,Mercer Bears,87,0,0
+401926822,2026-12-02,2027,295,Old Dominion Monarchs,65,2182,Drexel Dragons,55,0,0
+401926784,2026-12-02,2027,55,Jacksonville State Gamecocks,73,2031,Little Rock Trojans,59,0,0
+401926114,2026-12-02,2027,2653,Troy Trojans,76,231,Furman Paladins,70,0,0
+401926107,2026-12-02,2027,2193,East Tennessee State Buccaneers,108,3229,Virginia Lynchburg Dragons,66,0,0
+401925814,2026-12-02,2027,2325,La Salle Explorers,93,2747,Wofford Terriers,86,0,0
+401925734,2026-12-02,2027,130,Michigan Wolverines,90,2400,Mississippi Valley State Delta Devils,67,0,0
+401921874,2026-12-02,2027,2509,Purdue Boilermakers,66,2294,Iowa Hawkeyes,67,0,1
+401921187,2026-12-02,2027,219,Pennsylvania Quakers,107,2315,Kutztown Golden Bears,67,0,0
+401920978,2026-12-02,2027,236,Chattanooga Mocs,74,2010,Alabama A&M Bulldogs,85,0,0
+401920880,2026-12-02,2027,2116,UCF Knights,97,294,Jacksonville Dolphins,72,0,0
+401919830,2026-12-02,2027,277,West Virginia Mountaineers,87,2385,Mercyhurst Lakers,46,0,0
+401918962,2026-12-02,2027,152,NC State Wolfpack,68,2579,South Carolina Gamecocks,72,0,0
+401918457,2026-12-02,2027,2729,William & Mary Tribe,91,2736,Winston-Salem State Rams,69,0,0
+401918077,2026-12-02,2027,228,Clemson Tigers,51,2,Auburn Tigers,76,0,0
+401917178,2026-12-02,2027,213,Penn State Nittany Lions,97,399,UAlbany Great Danes,64,0,0
+401911382,2026-12-02,2027,2127,Charleston Southern Buccaneers,83,2643,The Citadel Bulldogs,75,0,0
+401911313,2026-12-02,2027,227,Rhode Island Rams,78,225,Brown Bears,63,0,0
+401911243,2026-12-02,2027,151,East Carolina Pirates,79,257,Richmond Spiders,87,0,0
+401911213,2026-12-02,2027,45,George Washington Revolutionaries,78,2545,SE Louisiana Lions,61,0,0
+401911203,2026-12-02,2027,2230,Fordham Rams,65,104,Boston University Terriers,55,0,0
+401909537,2026-12-02,2027,2507,Providence Friars,61,284,Stonehill Skyhawks,52,0,0
+401927354,2026-12-02,2027,2428,North Carolina Central Eagles,85,2648,Toccoa Falls Eagles,39,0,0
+401927343,2026-12-02,2027,2169,Delaware State Hornets,72,2441,New Haven Chargers,68,0,0
+401926219,2026-12-02,2027,2393,Middle Tennessee Blue Raiders,73,2635,Tennessee Tech Golden Eagles,81,0,0
+401925081,2026-12-02,2027,2466,Northwestern State Demons,126,3120,Ecclesia Royals,54,0,0
+401920762,2026-12-02,2027,98,Western Kentucky Hilltoppers,74,2057,Belmont Bruins,62,0,0
+401912712,2026-12-02,2027,153,North Carolina Tar Heels,82,8,Arkansas Razorbacks,83,0,0
+401909528,2026-12-02,2027,269,Marquette Golden Eagles,73,2681,Wagner Seahawks,47,0,0
+401929412,2026-12-02,2027,155,North Dakota Fighting Hawks,106,3080,Waldorf Warriors,73,0,0
+401929396,2026-12-02,2027,2437,Omaha Mavericks,87,573,Mount Marty Lancers,50,0,0
+401927358,2026-12-02,2027,71,Bradley Braves,90,263,Loras Duhawks,40,0,0
+401925689,2026-12-02,2027,66,Iowa State Cyclones,96,2016,Alcorn State Braves,50,0,0
+401918973,2026-12-02,2027,2567,SMU Mustangs,98,2617,Stephen F. Austin Lumberjacks,92,0,0
+401917969,2026-12-02,2027,2000,Abilene Christian Wildcats,71,2492,Pepperdine Waves,62,0,0
+401909507,2026-12-02,2027,305,DePaul Blue Demons,102,2453,North Alabama Lions,75,0,0
+401929177,2026-12-02,2027,36,Colorado State Rams,95,250,UT Arlington Mavericks,74,0,0
+401921876,2026-12-02,2027,77,Northwestern Wildcats,73,275,Wisconsin Badgers,82,0,1
+401911525,2026-12-02,2027,302,UC Davis Aggies,60,2501,Portland Pilots,66,0,0
+401911339,2026-12-02,2027,2005,Air Force Falcons,75,2172,Denver Pioneers,87,0,0
+401909764,2026-12-02,2027,38,Colorado Buffaloes,88,2638,UTEP Miners,56,0,0
+401906808,2026-12-02,2027,201,Oklahoma Sooners,62,183,Syracuse Orange,66,0,0
+401917555,2026-12-02,2027,301,San Diego Toreros,69,62,Hawai'i Rainbow Warriors,68,0,0
+401917554,2026-12-02,2027,2608,Saint Mary's Gaels,81,2275,Hofstra Pride,71,0,0
+401917553,2026-12-02,2027,2547,Seattle U Redhawks,89,2450,Norfolk State Spartans,38,0,0
