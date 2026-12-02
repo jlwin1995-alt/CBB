@@ -1,7 +1,4 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401912233,2026-12-02T16:00Z,2026-12-02,349,Army Black Knights,low,Patriot League,2378,UMBC Retrievers,low,America East,0,0,STATUS_SCHEDULED
-401911396,2026-12-02T16:00Z,2026-12-02,2241,Gardner-Webb Runnin' Bulldogs,low,Big South,3243,Bob Jones Bruins,low,,0,0,STATUS_SCHEDULED
-401918989,2026-12-02T17:00Z,2026-12-02,235,Memphis Tigers,mid,American,2296,Jackson State Tigers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
 401926208,2026-12-02T23:00Z,2026-12-02,2717,Western Carolina Catamounts,low,Southern,2496,Piedmont Lions,low,,0,0,STATUS_SCHEDULED
 401920359,2026-12-02T23:00Z,2026-12-02,160,New Hampshire Wildcats,low,America East,108,Harvard Crimson,low,Ivy League,0,0,STATUS_SCHEDULED
 401921877,2026-12-02T23:30Z,2026-12-02,127,Michigan State Spartans,power6,Big Ten,135,Minnesota Golden Gophers,power6,Big Ten,0,1,STATUS_SCHEDULED
