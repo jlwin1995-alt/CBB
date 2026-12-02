@@ -1,6 +1,6 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401926208,2026-12-02T23:00Z,2026-12-02,2717,Western Carolina Catamounts,low,Southern,2496,Piedmont Lions,low,,0,0,STATUS_SCHEDULED
-401920359,2026-12-02T23:00Z,2026-12-02,160,New Hampshire Wildcats,low,America East,108,Harvard Crimson,low,Ivy League,0,0,STATUS_SCHEDULED
+401926208,2026-12-02T23:00Z,2026-12-02,2717,Western Carolina Catamounts,low,Southern,2496,Piedmont Lions,low,,0,0,STATUS_IN_PROGRESS
+401920359,2026-12-02T23:00Z,2026-12-02,160,New Hampshire Wildcats,low,America East,108,Harvard Crimson,low,Ivy League,0,0,STATUS_IN_PROGRESS
 401921877,2026-12-02T23:30Z,2026-12-02,127,Michigan State Spartans,power6,Big Ten,135,Minnesota Golden Gophers,power6,Big Ten,0,1,STATUS_SCHEDULED
 401925842,2026-12-02T23:30Z,2026-12-02,2619,Stony Brook Seawolves,mid,Coastal Athletic Association,2379,Maryland Eastern Shore Hawks,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
 401919205,2026-12-02T23:30Z,2026-12-02,85,IU Indianapolis Jaguars,low,Horizon League,2523,Robert Morris Colonials,low,Horizon League,0,0,STATUS_SCHEDULED
