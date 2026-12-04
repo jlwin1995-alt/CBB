@@ -1,5 +1,5 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401926079,2026-12-04T21:00Z,2026-12-04,2504,Prairie View A&M Panthers,low,Southwestern Athletic,2299,Jarvis Christian Bulldogs,low,,0,0,STATUS_HALFTIME
+401926079,2026-12-04T21:00Z,2026-12-04,2504,Prairie View A&M Panthers,low,Southwestern Athletic,2299,Jarvis Christian Bulldogs,low,,0,0,STATUS_IN_PROGRESS
 401924706,2026-12-04T23:00Z,2026-12-04,2441,New Haven Chargers,low,Northeast,171,Columbia Lions,low,Ivy League,0,0,STATUS_SCHEDULED
 401911708,2026-12-04T23:00Z,2026-12-04,2634,Tennessee State Tigers,low,Ohio Valley,2755,Grambling Tigers,low,Southwestern Athletic,1,0,STATUS_SCHEDULED
 401911314,2026-12-04T23:00Z,2026-12-04,2803,Bryant Bulldogs,low,America East,225,Brown Bears,low,Ivy League,0,0,STATUS_SCHEDULED
