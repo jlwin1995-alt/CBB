@@ -2942,3 +2942,13 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-02,401921879,USC Trojans,Washington Huskies,prizepicks,player_assists,Ryan Beasley,4.0,-137,-137.0,2026-12-03T01:21:14+00:00,3.0,35.0,under,5.0,7,4.52,0.52,over,4.5,2,-0.5
 2026-12-02,401921879,USC Trojans,Washington Huskies,prizepicks,player_points,Ryan Beasley,10.5,-137,-137.0,2026-12-03T01:21:14+00:00,12.0,35.0,over,10.86,7,13.85,3.35,over,10.5,2,0.0
 2026-12-02,401921879,USC Trojans,Washington Huskies,prizepicks,player_points_rebounds_assists,Ryan Beasley,17.5,-137,-137.0,2026-12-03T01:21:14+00:00,19.0,35.0,over,20.29,7,22.18,4.68,over,,0,
+2026-12-03,401916292,Indiana Hoosiers,Western Illinois Leathernecks,prizepicks,player_points,Aiden Sherrell,14.5,-137,-137.0,2026-12-03T22:51:32+00:00,15.0,26.0,over,12.11,9,13.19,-1.31,under,13.5,1,1.0
+2026-12-03,401916292,Indiana Hoosiers,Western Illinois Leathernecks,prizepicks,player_points_rebounds_assists,Aiden Sherrell,23.5,-137,-137.0,2026-12-03T22:51:32+00:00,24.0,26.0,over,19.56,9,21.35,-2.15,under,,0,
+2026-12-03,401916292,Indiana Hoosiers,Western Illinois Leathernecks,prizepicks,player_rebounds,Aiden Sherrell,8.0,-137,-137.0,2026-12-03T22:51:32+00:00,9.0,26.0,over,6.56,9,6.93,-1.07,under,8.5,1,-0.5
+2026-12-03,401916292,Indiana Hoosiers,Western Illinois Leathernecks,prizepicks,player_points,Bryce Lindsay,12.5,-137,-137.0,2026-12-03T22:51:32+00:00,16.0,21.0,over,12.56,9,12.26,-0.24,under,12.5,1,0.0
+2026-12-03,401916292,Indiana Hoosiers,Western Illinois Leathernecks,prizepicks,player_assists,Darren Harris,1.5,-137,-137.0,2026-12-03T22:51:32+00:00,2.0,25.0,over,1.56,9,1.41,-0.09,under,,0,
+2026-12-03,401916292,Indiana Hoosiers,Western Illinois Leathernecks,prizepicks,player_points,Darren Harris,12.0,-137,-137.0,2026-12-03T22:51:32+00:00,8.0,25.0,under,12.89,9,10.67,-1.33,under,12.5,1,-0.5
+2026-12-03,401916292,Indiana Hoosiers,Western Illinois Leathernecks,prizepicks,player_points_rebounds_assists,Darren Harris,17.5,-137,-137.0,2026-12-03T22:51:32+00:00,11.0,25.0,under,17.78,9,14.85,-2.65,under,,0,
+2026-12-03,401916292,Indiana Hoosiers,Western Illinois Leathernecks,prizepicks,player_assists,Markus Burton,5.0,-137,-137.0,2026-12-03T22:51:32+00:00,2.0,24.0,under,4.56,9,3.55,-1.45,under,5.5,1,-0.5
+2026-12-03,401916292,Indiana Hoosiers,Western Illinois Leathernecks,prizepicks,player_points,Markus Burton,14.0,-137,-137.0,2026-12-03T22:51:32+00:00,13.0,24.0,under,13.22,9,15.45,1.45,over,13.5,1,0.5
+2026-12-03,401916292,Indiana Hoosiers,Western Illinois Leathernecks,prizepicks,player_points_rebounds_assists,Markus Burton,22.0,-137,-137.0,2026-12-03T22:51:32+00:00,16.0,24.0,under,19.89,9,21.52,-0.48,under,,0,
