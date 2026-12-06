@@ -1892,3 +1892,27 @@ event,date,season,home_id,home,home_score,away_id,away,away_score,neutral,conf_g
 401911043,2026-12-05,2027,2117,Central Michigan Chippewas,77,195,Ohio Bobcats,91,0,1
 401917558,2026-12-05,2027,197,Oklahoma State Cowboys,87,2608,Saint Mary's Gaels,65,0,0
 401911282,2026-12-05,2027,2066,Binghamton Bearcats,81,108820,Alfred State Pioneers,76,0,0
+401925704,2026-12-05,2027,248,Houston Cougars,73,326,Texas State Bobcats,51,0,0
+401921724,2026-12-05,2027,2390,Miami Hurricanes,102,56,Stetson Hatters,61,0,0
+401920738,2026-12-05,2027,252,BYU Cougars,91,77,Northwestern Wildcats,57,1,0
+401921880,2026-12-05,2027,2483,Oregon Ducks,75,30,USC Trojans,81,0,1
+401929374,2026-12-05,2027,8,Arkansas Razorbacks,80,198,Oral Roberts Golden Eagles,69,1,0
+401926147,2026-12-05,2027,2565,SIU Edwardsville Cougars,58,2172,Denver Pioneers,56,0,0
+401925069,2026-12-05,2027,2447,Nicholls Colonels,66,357,Texas A&M-Corpus Christi Islanders,86,0,1
+401917560,2026-12-05,2027,2751,Wyoming Cowboys,65,301,San Diego Toreros,62,0,0
+401917382,2026-12-05,2027,3084,Utah Valley Wolverines,86,16,Sacramento State Hornets,59,0,1
+401913421,2026-12-05,2027,2458,Northern Colorado Bears,82,331,Eastern Washington Eagles,73,0,1
+401911823,2026-12-05,2027,2382,Mercer Bears,74,2747,Wofford Terriers,70,0,1
+401911536,2026-12-05,2027,2638,UTEP Miners,75,155,North Dakota Fighting Hawks,79,0,0
+401924914,2026-12-05,2027,21,San Diego State Aztecs,87,2439,UNLV Rebels,62,0,0
+401923403,2026-12-05,2027,104,Boston University Terriers,80,160,New Hampshire Wildcats,77,0,0
+401920384,2026-12-05,2027,277,West Virginia Mountaineers,64,259,Virginia Tech Hokies,59,0,0
+401929279,2026-12-05,2027,219,Pennsylvania Quakers,94,218,Temple Owls,88,1,0
+401924956,2026-12-05,2027,2377,McNeese Cowboys,92,2277,Houston Christian Huskies,72,0,1
+401920711,2026-12-05,2027,288,Lipscomb Bisons,85,2519,Rhodes Lynx,63,0,0
+401917385,2026-12-05,2027,2934,Cal State Bakersfield Roadrunners,84,2463,Cal State Northridge Matadors,90,0,1
+401913422,2026-12-05,2027,2502,Portland State Vikings,78,70,Idaho Vandals,71,0,1
+401911824,2026-12-05,2027,2635,Tennessee Tech Golden Eagles,108,2535,Samford Bulldogs,101,0,1
+401911042,2026-12-05,2027,2084,Buffalo Bulls,75,193,Miami (OH) RedHawks,72,0,1
+401909508,2026-12-05,2027,305,DePaul Blue Demons,57,2567,SMU Mustangs,61,0,0
+401919023,2026-12-05,2027,2653,Troy Trojans,75,5,UAB Blazers,84,0,0
