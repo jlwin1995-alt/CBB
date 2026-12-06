@@ -3526,3 +3526,45 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-05,401929374,Arkansas Razorbacks,Oral Roberts Golden Eagles,prizepicks,player_points,Jordan Smith Jr.,16.5,-137,-137.0,2026-12-05T20:51:03+00:00,31.0,36.0,over,15.29,7,13.68,-2.82,under,16.5,1,0.0
 2026-12-05,401929374,Arkansas Razorbacks,Oral Roberts Golden Eagles,prizepicks,player_points_rebounds_assists,Jordan Smith Jr.,23.5,-137,-137.0,2026-12-05T20:51:03+00:00,37.0,36.0,over,23.43,7,20.95,-2.55,under,,0,
 2026-12-05,401929374,Arkansas Razorbacks,Oral Roberts Golden Eagles,prizepicks,player_rebounds,Jordan Smith Jr.,4.5,-137,-137.0,2026-12-05T20:51:03+00:00,4.0,36.0,under,4.86,7,4.44,-0.06,under,4.5,1,0.0
+2026-12-06,401912217,UCF Knights,American Eagles,prizepicks,player_assists,Arturo Dean,4.5,-137,-137.0,2026-12-06T16:50:58+00:00,2.0,27.0,under,3.67,9,3.09,-1.41,under,4.5,1,0.0
+2026-12-06,401912217,UCF Knights,American Eagles,prizepicks,player_points,Arturo Dean,12.5,-137,-137.0,2026-12-06T16:50:58+00:00,11.0,27.0,under,12.11,9,9.3,-3.2,under,12.0,2,0.5
+2026-12-06,401912217,UCF Knights,American Eagles,prizepicks,player_points_rebounds_assists,Arturo Dean,20.5,-137,-137.0,2026-12-06T16:50:58+00:00,22.0,27.0,over,18.56,9,14.99,-5.51,under,,0,
+2026-12-06,401912217,UCF Knights,American Eagles,prizepicks,player_points,Dior Johnson,22.5,-137,-137.0,2026-12-06T16:50:58+00:00,16.0,24.0,under,27.11,9,25.95,3.45,over,24.0,2,-1.5
+2026-12-06,401912217,UCF Knights,American Eagles,prizepicks,player_rebounds,Dior Johnson,3.5,-137,-137.0,2026-12-06T16:50:58+00:00,3.0,24.0,under,4.11,9,3.91,0.41,over,3.5,1,0.0
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_points,Aleksas Bieliauskas,12.5,-137,-137.0,2026-12-06T16:51:03+00:00,6.0,24.0,under,14.5,8,9.29,-3.21,under,,0,
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_rebounds,Aleksas Bieliauskas,7.0,-137,-137.0,2026-12-06T16:51:03+00:00,5.0,24.0,under,7.12,8,5.9,-1.1,under,,0,
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_threes,Aleksas Bieliauskas,1.5,-137,-137.0,2026-12-06T16:51:03+00:00,0.0,24.0,under,1.75,8,1.21,-0.29,under,,0,
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_points,Camden Heide,6.5,-137,-137.0,2026-12-06T16:51:03+00:00,5.0,26.0,under,7.29,7,7.62,1.12,over,,0,
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_assists,Juan Fernández,1.5,-137,-137.0,2026-12-06T16:51:03+00:00,2.0,36.0,over,1.62,8,1.56,0.06,over,,0,
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_points,Juan Fernández,13.5,-137,-137.0,2026-12-06T16:51:03+00:00,14.0,36.0,over,13.12,8,11.0,-2.5,under,,0,
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_points_rebounds_assists,Juan Fernández,21.5,-137,-137.0,2026-12-06T16:51:03+00:00,24.0,36.0,over,20.75,8,17.42,-4.08,under,,0,
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_points,Kory Mincy,11.5,-137,-137.0,2026-12-06T16:51:03+00:00,9.0,32.0,under,10.75,8,12.5,1.0,over,,0,
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_points_rebounds_assists,Kory Mincy,16.5,-137,-137.0,2026-12-06T16:51:03+00:00,18.0,32.0,over,15.38,8,18.21,1.71,over,,0,
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_assists,Marcus Johnson,2.5,-137,-137.0,2026-12-06T16:51:03+00:00,0.0,29.0,under,3.14,7,2.64,0.14,over,,0,
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_points,Marcus Johnson,13.5,-137,-137.0,2026-12-06T16:51:03+00:00,16.0,29.0,over,14.71,7,12.17,-1.33,under,,0,
+2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_points_rebounds_assists,Marcus Johnson,20.5,-137,-137.0,2026-12-06T16:51:03+00:00,20.0,29.0,under,19.86,7,17.29,-3.21,under,,0,
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points,Amare Bynum,17.5,-137,-137.0,2026-12-06T16:50:58+00:00,15.0,37.0,under,15.0,9,12.33,-5.17,under,17.5,3,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points_rebounds_assists,Amare Bynum,24.5,-137,-137.0,2026-12-06T16:50:58+00:00,20.0,37.0,under,22.33,9,19.0,-5.5,under,,0,
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points,Andrija Jelavic,9.5,-137,-137.0,2026-12-06T16:50:58+00:00,12.0,31.0,over,10.0,9,8.47,-1.03,under,9.5,3,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points_rebounds_assists,Andrija Jelavic,17.5,-137,-137.0,2026-12-06T16:50:58+00:00,21.0,31.0,over,18.56,9,15.23,-2.27,under,,0,
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_assists,DJ Wagner,3.5,-137,-137.0,2026-12-06T16:50:58+00:00,,,nomatch,,0,,,,3.5,1,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points,DJ Wagner,10.5,-137,-137.0,2026-12-06T16:50:58+00:00,,,nomatch,,0,,,,10.5,1,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points_rebounds_assists,DJ Wagner,17.5,-137,-137.0,2026-12-06T16:50:58+00:00,,,nomatch,,0,,,,,0,
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_rebounds,DJ Wagner,3.5,-137,-137.0,2026-12-06T16:50:58+00:00,,,nomatch,,0,,,,3.5,1,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points,John Mobley Jr.,19.5,-137,-137.0,2026-12-06T16:50:58+00:00,27.0,39.0,over,19.44,9,17.21,-2.29,under,20.0,2,-0.5
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_rebounds,John Mobley Jr.,2.5,-137,-137.0,2026-12-06T16:50:58+00:00,3.0,39.0,over,2.22,9,2.34,-0.16,under,2.5,1,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points,Justin Pippen,11.5,-137,-137.0,2026-12-06T16:50:58+00:00,4.0,31.0,under,12.11,9,13.34,1.84,over,11.5,3,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points_rebounds_assists,Justin Pippen,19.5,-137,-137.0,2026-12-06T16:50:58+00:00,11.0,31.0,under,19.78,9,21.37,1.87,over,,0,
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_rebounds,Justin Pippen,3.5,-137,-137.0,2026-12-06T16:50:58+00:00,4.0,31.0,over,3.67,9,3.7,0.2,over,3.5,1,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_assists,Kaden House,1.5,-137,-137.0,2026-12-06T16:50:58+00:00,0.0,16.0,under,1.78,9,1.76,0.26,over,1.5,1,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points,Kaden House,11.5,-137,-137.0,2026-12-06T16:50:58+00:00,0.0,16.0,under,12.0,9,11.04,-0.46,under,11.5,1,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points_rebounds_assists,Kaden House,15.5,-137,-137.0,2026-12-06T16:50:58+00:00,0.0,16.0,under,16.89,9,16.02,0.52,over,,0,
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_rebounds,Kaden House,2.5,-137,-137.0,2026-12-06T16:50:58+00:00,0.0,16.0,under,3.11,9,3.21,0.71,over,2.5,1,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points,Mike McNair Jr.,11.5,-137,-137.0,2026-12-06T16:50:58+00:00,15.0,37.0,over,10.33,9,12.19,0.69,over,11.5,1,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points_rebounds_assists,Mike McNair Jr.,15.5,-137,-137.0,2026-12-06T16:50:58+00:00,17.0,37.0,over,13.67,9,17.14,1.64,over,,0,
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_threes,Mike McNair Jr.,2.5,-137,-137.0,2026-12-06T16:50:58+00:00,5.0,37.0,over,2.67,9,2.43,-0.07,under,,0,
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points,Pharrel Payne,16.5,-137,-137.0,2026-12-06T16:50:58+00:00,19.0,37.0,over,16.22,9,14.36,-2.14,under,16.5,3,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points_rebounds_assists,Pharrel Payne,24.5,-137,-137.0,2026-12-06T16:50:58+00:00,27.0,37.0,over,23.56,9,21.16,-3.34,under,,0,
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_rebounds,Pharrel Payne,7.5,-137,-137.0,2026-12-06T16:50:58+00:00,7.0,37.0,under,6.89,9,6.05,-1.45,under,7.5,3,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points,Tomislav Buljan,6.5,-137,-137.0,2026-12-06T16:50:58+00:00,8.0,25.0,over,6.33,9,9.74,3.24,over,6.5,1,0.0
+2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points_rebounds_assists,Tomislav Buljan,13.5,-137,-137.0,2026-12-06T16:50:58+00:00,16.0,25.0,over,13.89,9,18.4,4.9,over,,0,
