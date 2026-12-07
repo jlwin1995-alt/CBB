@@ -3526,11 +3526,99 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-05,401929374,Arkansas Razorbacks,Oral Roberts Golden Eagles,prizepicks,player_points,Jordan Smith Jr.,16.5,-137,-137.0,2026-12-05T20:51:03+00:00,31.0,36.0,over,15.29,7,13.68,-2.82,under,16.5,1,0.0
 2026-12-05,401929374,Arkansas Razorbacks,Oral Roberts Golden Eagles,prizepicks,player_points_rebounds_assists,Jordan Smith Jr.,23.5,-137,-137.0,2026-12-05T20:51:03+00:00,37.0,36.0,over,23.43,7,20.95,-2.55,under,,0,
 2026-12-05,401929374,Arkansas Razorbacks,Oral Roberts Golden Eagles,prizepicks,player_rebounds,Jordan Smith Jr.,4.5,-137,-137.0,2026-12-05T20:51:03+00:00,4.0,36.0,under,4.86,7,4.44,-0.06,under,4.5,1,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points,Asim Djulovic,16.5,-137,-137.0,2026-12-06T18:51:03+00:00,7.0,32.0,under,18.11,9,16.55,0.05,over,16.5,3,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_rebounds,Asim Djulovic,5.5,-137,-137.0,2026-12-06T18:51:03+00:00,5.0,32.0,under,5.0,9,4.77,-0.73,under,5.5,3,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_threes,Asim Djulovic,2.5,-137,-137.0,2026-12-06T18:51:03+00:00,1.0,32.0,under,3.33,9,2.8,0.3,over,2.5,1,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points,Drayton Jones,4.5,-137,-137.0,2026-12-06T18:51:03+00:00,2.0,28.0,under,4.78,9,8.58,4.08,over,4.5,1,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points_rebounds_assists,Drayton Jones,12.5,-137,-137.0,2026-12-06T18:51:03+00:00,11.0,28.0,under,13.78,9,16.63,4.13,over,,0,
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points,Eduardo Klafke,11.5,-137,-137.0,2026-12-06T18:51:03+00:00,15.0,30.0,over,12.67,9,10.07,-1.43,under,11.5,1,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_assists,Jalen Jackson,4.0,-137,-137.0,2026-12-06T18:51:03+00:00,6.0,36.0,over,4.44,9,3.79,-0.21,under,4.0,2,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points,Jalen Jackson,14.5,-137,-137.0,2026-12-06T18:51:03+00:00,23.0,36.0,over,18.0,9,16.46,1.96,over,16.0,2,-1.5
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points_rebounds_assists,Jalen Jackson,22.5,-137,-137.0,2026-12-06T18:51:03+00:00,31.0,36.0,over,25.78,9,23.81,1.31,over,,0,
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_rebounds,Jalen Jackson,3.5,-137,-137.0,2026-12-06T18:51:03+00:00,2.0,36.0,under,3.33,9,3.56,0.06,over,3.5,1,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points,Jarin Stevenson,9.5,-137,-137.0,2026-12-06T18:51:03+00:00,4.0,29.0,under,8.12,8,8.68,-0.82,under,9.5,1,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points_rebounds_assists,Jarin Stevenson,17.5,-137,-137.0,2026-12-06T18:51:03+00:00,10.0,29.0,under,13.5,8,14.38,-3.12,under,,0,
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_rebounds,Jarin Stevenson,6.0,-137,-137.0,2026-12-06T18:51:03+00:00,4.0,29.0,under,4.75,8,4.77,-1.23,under,6.5,1,-0.5
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points,Matt Able,13.5,-137,-137.0,2026-12-06T18:51:03+00:00,8.0,32.0,under,12.38,8,12.39,-1.11,under,13.5,3,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points_rebounds_assists,Matt Able,17.5,-137,-137.0,2026-12-06T18:51:03+00:00,11.0,32.0,under,17.0,8,17.87,0.37,over,,0,
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_rebounds,Matt Able,2.5,-137,-137.0,2026-12-06T18:51:03+00:00,2.0,32.0,under,2.25,8,3.61,1.11,over,2.5,1,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_assists,Terrence Brown,3.5,-137,-137.0,2026-12-06T18:51:03+00:00,1.0,31.0,under,2.62,8,3.4,-0.1,under,3.5,1,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points,Terrence Brown,18.5,-137,-137.0,2026-12-06T18:51:03+00:00,28.0,31.0,over,16.62,8,18.94,0.44,over,18.5,3,0.0
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_points_rebounds_assists,Terrence Brown,26.5,-137,-137.0,2026-12-06T18:51:03+00:00,35.0,31.0,over,22.88,8,25.56,-0.94,under,,0,
+2026-12-06,401902284,North Carolina Tar Heels,Butler Bulldogs,prizepicks,player_rebounds,Terrence Brown,3.5,-137,-137.0,2026-12-06T18:51:03+00:00,6.0,31.0,over,3.62,8,3.23,-0.27,under,3.5,1,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_points,Dai Dai Ames,11.5,-137,-137.0,2026-12-06T21:54:19+00:00,5.0,16.0,under,11.89,9,12.88,1.38,over,11.5,3,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_points_rebounds_assists,Dai Dai Ames,14.5,-137,-137.0,2026-12-06T21:54:19+00:00,7.0,16.0,under,14.44,9,16.3,1.8,over,,0,
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_rebounds,Dai Dai Ames,1.5,-137,-137.0,2026-12-06T21:54:19+00:00,2.0,16.0,over,1.22,9,1.62,0.12,over,1.5,1,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_points,DeWayne Brown II,11.0,-137,-137.0,2026-12-06T21:54:19+00:00,10.0,33.0,under,10.11,9,9.97,-1.03,under,10.5,3,0.5
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_rebounds,DeWayne Brown II,10.0,-137,-137.0,2026-12-06T21:54:19+00:00,14.0,33.0,over,9.78,9,7.69,-2.31,under,10.5,3,-0.5
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_points,Juke Harris,11.5,-137,-137.0,2026-12-06T21:54:19+00:00,8.0,21.0,under,9.44,9,14.75,3.25,over,11.5,3,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_rebounds,Juke Harris,5.5,-137,-137.0,2026-12-06T21:54:19+00:00,1.0,21.0,under,5.89,9,5.07,-0.43,under,5.5,1,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_threes,Juke Harris,1.5,-137,-137.0,2026-12-06T21:54:19+00:00,0.0,21.0,under,1.22,9,1.72,0.22,over,1.5,1,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_points,Paul McNeil Jr.,17.5,-137,-137.0,2026-12-06T21:54:19+00:00,19.0,36.0,over,18.78,9,17.67,0.17,over,17.5,3,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_points_rebounds_assists,Paul McNeil Jr.,23.5,-137,-137.0,2026-12-06T21:54:19+00:00,23.0,36.0,under,26.67,9,24.17,0.67,over,,0,
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_rebounds,Paul McNeil Jr.,4.0,-137,-137.0,2026-12-06T21:54:19+00:00,1.0,36.0,under,5.56,9,4.69,0.69,over,4.5,1,-0.5
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_threes,Paul McNeil Jr.,3.5,-137,-137.0,2026-12-06T21:54:19+00:00,5.0,36.0,over,3.89,9,3.61,0.11,over,3.5,1,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_assists,Terrence Hill Jr.,4.5,-137,-137.0,2026-12-06T21:54:19+00:00,6.0,31.0,over,4.33,9,3.43,-1.07,under,4.5,1,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_points,Terrence Hill Jr.,15.5,-137,-137.0,2026-12-06T21:54:19+00:00,17.0,31.0,over,13.67,9,15.16,-0.34,under,15.5,2,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_points_rebounds_assists,Terrence Hill Jr.,21.5,-137,-137.0,2026-12-06T21:54:19+00:00,24.0,31.0,over,20.22,9,21.23,-0.27,under,,0,
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_threes,Terrence Hill Jr.,1.5,-137,-137.0,2026-12-06T21:54:19+00:00,2.0,31.0,over,1.56,9,2.07,0.57,over,1.5,1,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_points,Ven-Allen Lubin,13.5,-137,-137.0,2026-12-06T21:54:19+00:00,14.0,36.0,over,15.56,9,15.17,1.67,over,13.5,3,0.0
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_points_rebounds_assists,Ven-Allen Lubin,22.5,-137,-137.0,2026-12-06T21:54:19+00:00,21.0,36.0,under,25.89,9,24.3,1.8,over,,0,
+2026-12-06,401906855,Tennessee Volunteers,NC State Wolfpack,prizepicks,player_rebounds,Ven-Allen Lubin,8.0,-137,-137.0,2026-12-06T21:54:19+00:00,6.0,36.0,under,8.56,9,7.93,-0.07,under,8.5,3,-0.5
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points,Bryson Tiller,11.5,-137,-137.0,2026-12-06T21:54:19+00:00,6.0,26.0,under,14.78,9,10.27,-1.23,under,11.5,3,0.0
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_rebounds,Bryson Tiller,6.0,-137,-137.0,2026-12-06T21:54:19+00:00,10.0,26.0,over,6.67,9,6.08,0.08,over,6.5,3,-0.5
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_assists,Jason Crowe Jr.,2.5,-137,-137.0,2026-12-06T18:51:03+00:00,2.0,31.0,under,3.11,9,3.15,0.65,over,2.5,1,0.0
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points,Jason Crowe Jr.,19.5,-137,-137.0,2026-12-06T21:54:19+00:00,17.0,31.0,under,21.22,9,20.49,0.99,over,19.5,3,0.0
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points_rebounds_assists,Jason Crowe Jr.,25.5,-137,-137.0,2026-12-06T21:54:19+00:00,21.0,31.0,under,27.44,9,27.29,1.79,over,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points,Leroy Blyden Jr.,13.5,-137,-137.0,2026-12-06T21:54:19+00:00,14.0,28.0,over,11.67,9,14.15,0.65,over,13.5,3,0.0
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points_rebounds_assists,Leroy Blyden Jr.,20.5,-137,-137.0,2026-12-06T21:54:19+00:00,19.0,28.0,under,17.0,9,21.21,0.71,over,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_rebounds,Leroy Blyden Jr.,2.5,-137,-137.0,2026-12-06T21:54:19+00:00,3.0,28.0,over,2.22,9,3.23,0.73,over,2.5,1,0.0
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points,Mark Mitchell,11.0,-137,-137.0,2026-12-06T21:54:19+00:00,11.0,23.0,push,10.12,8,12.82,1.82,over,11.5,3,-0.5
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points_rebounds_assists,Mark Mitchell,18.5,-137,-137.0,2026-12-06T18:51:03+00:00,14.0,23.0,under,18.12,8,19.57,1.07,over,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_assists,Tre White,1.5,-137,-137.0,2026-12-06T21:54:19+00:00,1.0,28.0,under,1.33,9,1.71,0.21,over,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points,Tre White,15.5,-137,-137.0,2026-12-06T21:54:19+00:00,24.0,28.0,over,16.33,9,14.93,-0.57,under,15.5,3,0.0
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points_rebounds_assists,Tre White,22.5,-137,-137.0,2026-12-06T21:54:19+00:00,28.0,28.0,over,21.67,9,22.38,-0.12,under,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_rebounds,Tre White,4.5,-137,-137.0,2026-12-06T21:54:19+00:00,3.0,28.0,under,4.0,9,5.74,1.24,over,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_threes,Tre White,1.5,-137,-137.0,2026-12-06T21:54:19+00:00,6.0,28.0,over,2.0,9,1.67,0.17,over,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points,Trey Kaufman-Renn,12.5,-137,-137.0,2026-12-06T21:54:19+00:00,12.0,24.0,under,12.22,9,14.77,2.27,over,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points_rebounds_assists,Trey Kaufman-Renn,21.5,-137,-137.0,2026-12-06T21:54:19+00:00,30.0,24.0,over,20.89,9,24.18,2.68,over,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_rebounds,Trey Kaufman-Renn,5.5,-137,-137.0,2026-12-06T21:54:19+00:00,15.0,24.0,over,5.11,9,6.72,1.22,over,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_assists,Tyran Stokes,1.5,-137,-137.0,2026-12-06T21:54:19+00:00,4.0,34.0,over,1.71,7,2.07,0.57,over,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points,Tyran Stokes,16.5,-137,-137.0,2026-12-06T21:54:19+00:00,21.0,34.0,over,15.14,7,15.87,-0.63,under,16.5,2,0.0
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_points_rebounds_assists,Tyran Stokes,24.5,-137,-137.0,2026-12-06T21:54:19+00:00,33.0,34.0,over,24.71,7,24.78,0.28,over,,0,
+2026-12-06,401909791,Missouri Tigers,Kansas Jayhawks,prizepicks,player_rebounds,Tyran Stokes,6.5,-137,-137.0,2026-12-06T21:54:19+00:00,8.0,34.0,over,7.86,7,6.83,0.33,over,7.5,1,-1.0
 2026-12-06,401912217,UCF Knights,American Eagles,prizepicks,player_assists,Arturo Dean,4.5,-137,-137.0,2026-12-06T16:50:58+00:00,2.0,27.0,under,3.67,9,3.09,-1.41,under,4.5,1,0.0
 2026-12-06,401912217,UCF Knights,American Eagles,prizepicks,player_points,Arturo Dean,12.5,-137,-137.0,2026-12-06T16:50:58+00:00,11.0,27.0,under,12.11,9,9.3,-3.2,under,12.0,2,0.5
 2026-12-06,401912217,UCF Knights,American Eagles,prizepicks,player_points_rebounds_assists,Arturo Dean,20.5,-137,-137.0,2026-12-06T16:50:58+00:00,22.0,27.0,over,18.56,9,14.99,-5.51,under,,0,
 2026-12-06,401912217,UCF Knights,American Eagles,prizepicks,player_points,Dior Johnson,22.5,-137,-137.0,2026-12-06T16:50:58+00:00,16.0,24.0,under,27.11,9,25.95,3.45,over,24.0,2,-1.5
 2026-12-06,401912217,UCF Knights,American Eagles,prizepicks,player_rebounds,Dior Johnson,3.5,-137,-137.0,2026-12-06T16:50:58+00:00,3.0,24.0,under,4.11,9,3.91,0.41,over,3.5,1,0.0
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points,Ace Glass,13.5,-137,-137.0,2026-12-06T21:54:19+00:00,18.0,33.0,over,14.89,9,14.44,0.94,over,14.0,2,-0.5
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points_rebounds_assists,Ace Glass,19.5,-137,-137.0,2026-12-06T21:54:19+00:00,24.0,33.0,over,20.56,9,19.61,0.11,over,,0,
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_threes,Ace Glass,2.5,-137,-137.0,2026-12-06T21:54:19+00:00,2.0,33.0,under,2.78,9,2.17,-0.33,under,2.5,1,0.0
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_assists,Berke Buyuktuncel,1.5,-137,-137.0,2026-12-06T21:54:19+00:00,2.0,30.0,over,1.78,9,1.8,0.3,over,,0,
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points,Berke Buyuktuncel,8.5,-137,-137.0,2026-12-06T21:54:19+00:00,10.0,30.0,over,9.0,9,7.59,-0.91,under,8.5,1,0.0
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points_rebounds_assists,Berke Buyuktuncel,16.5,-137,-137.0,2026-12-06T21:54:19+00:00,14.0,30.0,under,16.89,9,15.21,-1.29,under,,0,
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_rebounds,Berke Buyuktuncel,6.5,-137,-137.0,2026-12-06T21:54:19+00:00,2.0,30.0,under,6.11,9,5.82,-0.68,under,,0,
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points,Chandler Bing,11.5,-137,-137.0,2026-12-06T21:54:19+00:00,16.0,25.0,over,11.56,9,8.83,-2.67,under,11.5,2,0.0
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points_rebounds_assists,Chandler Bing,17.5,-137,-137.0,2026-12-06T21:54:19+00:00,21.0,25.0,over,18.56,9,14.09,-3.41,under,,0,
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points_rebounds_assists,Jake Wilkins,15.5,-137,-137.0,2026-12-06T21:54:19+00:00,25.0,29.0,over,16.33,9,14.55,-0.95,under,,0,
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_rebounds,Jake Wilkins,4.5,-137,-137.0,2026-12-06T21:54:19+00:00,4.0,29.0,under,5.11,9,4.19,-0.31,under,4.5,1,0.0
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points,Jordan Ross,8.5,-137,-137.0,2026-12-06T21:54:19+00:00,12.0,27.0,over,8.11,9,8.35,-0.15,under,8.5,1,0.0
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points_rebounds_assists,Jordan Ross,14.5,-137,-137.0,2026-12-06T21:54:19+00:00,18.0,27.0,over,16.44,9,14.83,0.33,over,,0,
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points,Sebastian Williams-Adams,7.5,-137,-137.0,2026-12-06T21:54:19+00:00,15.0,26.0,over,8.0,9,7.71,0.21,over,7.5,1,0.0
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_rebounds,Sebastian Williams-Adams,4.5,-137,-137.0,2026-12-06T21:54:19+00:00,4.0,26.0,under,4.33,9,3.94,-0.56,under,4.5,1,0.0
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points,Tyler Tanner,19.5,-137,-137.0,2026-12-06T21:54:19+00:00,16.0,34.0,under,17.89,9,18.38,-1.12,under,19.5,2,0.0
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_points_rebounds_assists,Tyler Tanner,27.5,-137,-137.0,2026-12-06T21:54:19+00:00,24.0,34.0,under,26.89,9,27.12,-0.38,under,,0,
+2026-12-06,401918059,California Golden Bears,Vanderbilt Commodores,prizepicks,player_rebounds,Tyler Tanner,4.5,-137,-137.0,2026-12-06T21:54:19+00:00,2.0,34.0,under,5.67,9,4.2,-0.3,under,,0,
+2026-12-06,401920800,Auburn Tigers,Eastern Kentucky Colonels,prizepicks,player_points,Adam Olsen,6.5,-137,-137.0,2026-12-06T18:51:08+00:00,18.0,20.0,over,7.88,8,12.44,5.94,over,6.5,1,0.0
+2026-12-06,401920800,Auburn Tigers,Eastern Kentucky Colonels,prizepicks,player_points_rebounds_assists,Adam Olsen,11.5,-137,-137.0,2026-12-06T18:51:08+00:00,19.0,20.0,over,11.38,8,16.66,5.16,over,,0,
+2026-12-06,401920800,Auburn Tigers,Eastern Kentucky Colonels,prizepicks,player_points,Kevin Overton,10.5,-137,-137.0,2026-12-06T18:51:08+00:00,11.0,20.0,over,8.0,8,9.88,-0.62,under,10.5,1,0.0
+2026-12-06,401920800,Auburn Tigers,Eastern Kentucky Colonels,prizepicks,player_points_rebounds_assists,Kevin Overton,14.5,-137,-137.0,2026-12-06T18:51:08+00:00,15.0,20.0,over,10.75,8,13.45,-1.05,under,,0,
+2026-12-06,401920800,Auburn Tigers,Eastern Kentucky Colonels,prizepicks,player_rebounds,Kevin Overton,2.5,-137,-137.0,2026-12-06T18:51:08+00:00,2.0,20.0,under,1.5,8,2.47,-0.03,under,2.5,1,0.0
+2026-12-06,401920800,Auburn Tigers,Eastern Kentucky Colonels,prizepicks,player_threes,Kevin Overton,1.5,-137,-137.0,2026-12-06T18:51:08+00:00,1.0,20.0,under,1.25,8,1.64,0.14,over,1.5,1,0.0
+2026-12-06,401920800,Auburn Tigers,Eastern Kentucky Colonels,prizepicks,player_points,Tahaad Pettiford,18.5,-137,-137.0,2026-12-06T18:51:08+00:00,5.0,15.0,under,16.75,8,14.83,-3.67,under,18.5,1,0.0
+2026-12-06,401920800,Auburn Tigers,Eastern Kentucky Colonels,prizepicks,player_points_rebounds_assists,Tahaad Pettiford,25.5,-137,-137.0,2026-12-06T18:51:08+00:00,15.0,15.0,under,22.75,8,20.99,-4.51,under,,0,
+2026-12-06,401920800,Auburn Tigers,Eastern Kentucky Colonels,prizepicks,player_threes,Tahaad Pettiford,1.5,-137,-137.0,2026-12-06T18:51:08+00:00,0.0,15.0,under,1.38,8,1.76,0.26,over,1.5,1,0.0
 2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_points,Aleksas Bieliauskas,12.5,-137,-137.0,2026-12-06T16:51:03+00:00,6.0,24.0,under,14.5,8,9.29,-3.21,under,,0,
 2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_rebounds,Aleksas Bieliauskas,7.0,-137,-137.0,2026-12-06T16:51:03+00:00,5.0,24.0,under,7.12,8,5.9,-1.1,under,,0,
 2026-12-06,401921822,South Carolina Gamecocks,UT Martin Skyhawks,prizepicks,player_threes,Aleksas Bieliauskas,1.5,-137,-137.0,2026-12-06T16:51:03+00:00,0.0,24.0,under,1.75,8,1.21,-0.29,under,,0,
