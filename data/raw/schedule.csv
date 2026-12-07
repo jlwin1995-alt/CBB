@@ -1,6 +1,6 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401926204,2026-12-07T23:00Z,2026-12-07,2678,VMI Keydets,low,Southern,111180,Christendom Crusaders,low,,0,0,STATUS_SCHEDULED
-401912235,2026-12-07T23:00Z,2026-12-07,349,Army Black Knights,low,Patriot League,122196,York (NY) Cardinals,low,,0,0,STATUS_SCHEDULED
+401926204,2026-12-07T23:00Z,2026-12-07,2678,VMI Keydets,low,Southern,111180,Christendom Crusaders,low,,0,0,STATUS_HALFTIME
+401912235,2026-12-07T23:00Z,2026-12-07,349,Army Black Knights,low,Patriot League,122196,York (NY) Cardinals,low,,0,0,STATUS_HALFTIME
 401921882,2026-12-08T00:00Z,2026-12-07,2294,Iowa Hawkeyes,power6,Big Ten,84,Indiana Hoosiers,power6,Big Ten,0,1,STATUS_SCHEDULED
 401921188,2026-12-08T00:00Z,2026-12-07,322,Lafayette Leopards,low,Patriot League,219,Pennsylvania Quakers,low,Ivy League,0,0,STATUS_SCHEDULED
 401920986,2026-12-08T00:00Z,2026-12-07,2320,Lamar Cardinals,low,Southland,2837,East Texas A&M Lions,low,Southland,0,0,STATUS_SCHEDULED
