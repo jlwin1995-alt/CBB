@@ -3656,3 +3656,67 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_rebounds,Pharrel Payne,7.5,-137,-137.0,2026-12-06T16:50:58+00:00,7.0,37.0,under,6.89,9,6.05,-1.45,under,7.5,3,0.0
 2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points,Tomislav Buljan,6.5,-137,-137.0,2026-12-06T16:50:58+00:00,8.0,25.0,over,6.33,9,9.74,3.24,over,6.5,1,0.0
 2026-12-06,401921881,Ohio State Buckeyes,Maryland Terrapins,prizepicks,player_points_rebounds_assists,Tomislav Buljan,13.5,-137,-137.0,2026-12-06T16:50:58+00:00,16.0,25.0,over,13.89,9,18.4,4.9,over,,0,
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_assists,Josh Hubbard,3.5,-137,-137.0,2026-12-07T23:50:57+00:00,6.0,30.0,over,3.44,9,3.83,0.33,over,3.5,1,0.0
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_points,Josh Hubbard,14.5,-137,-137.0,2026-12-07T23:50:57+00:00,23.0,30.0,over,15.78,9,21.67,7.17,over,15.5,1,-1.0
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_points_rebounds_assists,Josh Hubbard,19.5,-137,-137.0,2026-12-07T23:50:57+00:00,30.0,30.0,over,21.0,9,27.97,8.47,over,,0,
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_points,Kimani Hamilton,7.5,-137,-137.0,2026-12-07T23:50:57+00:00,9.0,17.0,over,7.0,9,12.01,4.51,over,7.5,1,0.0
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_points_rebounds_assists,Kimani Hamilton,15.5,-137,-137.0,2026-12-07T23:50:57+00:00,16.0,17.0,over,14.44,9,19.32,3.82,over,,0,
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_rebounds,Kimani Hamilton,6.0,-137,-137.0,2026-12-07T23:50:57+00:00,5.0,17.0,under,6.11,9,5.24,-0.76,under,6.5,1,-0.5
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_threes,Kimani Hamilton,0.5,-137,-137.0,2026-12-07T23:50:57+00:00,1.0,17.0,over,0.33,9,0.82,0.32,over,0.5,1,0.0
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_points,King Grace,15.5,-137,-137.0,2026-12-07T23:50:57+00:00,6.0,18.0,under,14.5,8,11.19,-4.31,under,,0,
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_points_rebounds_assists,King Grace,21.5,-137,-137.0,2026-12-07T23:50:57+00:00,7.0,18.0,under,20.62,8,15.62,-5.88,under,,0,
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_rebounds,King Grace,4.0,-137,-137.0,2026-12-07T23:50:57+00:00,1.0,18.0,under,4.25,8,2.99,-1.01,under,,0,
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_points,ND Okafor,4.5,-137,-137.0,2026-12-07T23:50:57+00:00,2.0,11.0,under,3.67,9,7.16,2.66,over,4.5,1,0.0
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_points_rebounds_assists,ND Okafor,9.5,-137,-137.0,2026-12-07T23:50:57+00:00,7.0,11.0,under,7.89,9,11.82,2.32,over,,0,
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_rebounds,ND Okafor,4.0,-137,-137.0,2026-12-07T23:50:57+00:00,5.0,11.0,over,3.67,9,4.04,0.04,over,4.5,1,-0.5
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_points_rebounds_assists,Tajuan Simpkins,12.5,-137,-137.0,2026-12-07T23:50:57+00:00,13.0,24.0,over,11.22,9,12.24,-0.26,under,,0,
+2026-12-07,401906796,Mississippi State Bulldogs,Alabama A&M Bulldogs,prizepicks,player_rebounds,Tajuan Simpkins,2.5,-137,-137.0,2026-12-07T23:50:57+00:00,2.0,24.0,under,2.0,9,2.27,-0.23,under,,0,
+2026-12-07,401906810,Oklahoma Sooners,Alabama St Hornets,prizepicks,player_assists,B.J. Edwards,2.5,-137,-137.0,2026-12-07T23:50:53+00:00,2.0,30.0,under,2.0,9,4.01,1.51,over,2.5,1,0.0
+2026-12-07,401906810,Oklahoma Sooners,Alabama St Hornets,prizepicks,player_points,B.J. Edwards,14.5,-137,-137.0,2026-12-07T23:50:53+00:00,6.0,30.0,under,13.33,9,13.36,-1.14,under,14.5,1,0.0
+2026-12-07,401906810,Oklahoma Sooners,Alabama St Hornets,prizepicks,player_points_rebounds_assists,B.J. Edwards,22.5,-137,-137.0,2026-12-07T23:50:53+00:00,10.0,30.0,under,20.22,9,22.61,0.11,over,,0,
+2026-12-07,401906810,Oklahoma Sooners,Alabama St Hornets,prizepicks,player_threes,B.J. Edwards,1.5,-137,-137.0,2026-12-07T23:50:53+00:00,0.0,30.0,under,1.78,9,1.56,0.06,over,1.5,1,0.0
+2026-12-07,401906810,Oklahoma Sooners,Alabama St Hornets,prizepicks,player_points,Derrion Reid,10.5,-137,-137.0,2026-12-07T23:50:53+00:00,14.0,21.0,over,11.0,9,12.25,1.75,over,10.5,1,0.0
+2026-12-07,401906810,Oklahoma Sooners,Alabama St Hornets,prizepicks,player_points_rebounds_assists,Derrion Reid,17.5,-137,-137.0,2026-12-07T23:50:53+00:00,17.0,21.0,under,17.67,9,18.44,0.94,over,,0,
+2026-12-07,401906810,Oklahoma Sooners,Alabama St Hornets,prizepicks,player_rebounds,Derrion Reid,5.5,-137,-137.0,2026-12-07T23:50:53+00:00,2.0,21.0,under,5.89,9,5.07,-0.43,under,5.5,1,0.0
+2026-12-07,401906810,Oklahoma Sooners,Alabama St Hornets,prizepicks,player_points,Pop Isaacs,11.5,-137,-137.0,2026-12-07T23:50:53+00:00,9.0,23.0,under,11.0,9,12.85,1.35,over,11.5,1,0.0
+2026-12-07,401906810,Oklahoma Sooners,Alabama St Hornets,prizepicks,player_points_rebounds_assists,Pop Isaacs,18.5,-137,-137.0,2026-12-07T23:50:53+00:00,17.0,23.0,under,17.78,9,19.69,1.19,over,,0,
+2026-12-07,401906810,Oklahoma Sooners,Alabama St Hornets,prizepicks,player_points,Xzayvier Brown,16.5,-137,-137.0,2026-12-07T23:50:53+00:00,,,nomatch,,0,,,,16.5,1,0.0
+2026-12-07,401906810,Oklahoma Sooners,Alabama St Hornets,prizepicks,player_points_rebounds_assists,Xzayvier Brown,25.5,-137,-137.0,2026-12-07T23:50:53+00:00,,,nomatch,,0,,,,,0,
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_assists,Adam Clark,5.5,-137,-137.0,2026-12-07T23:50:57+00:00,9.0,35.0,over,4.38,8,5.37,-0.13,under,5.5,1,0.0
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_points,Adam Clark,14.5,-137,-137.0,2026-12-07T23:50:57+00:00,8.0,35.0,under,16.75,8,16.58,2.08,over,14.5,1,0.0
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_points_rebounds_assists,Adam Clark,23.5,-137,-137.0,2026-12-07T23:50:57+00:00,21.0,35.0,under,24.5,8,25.48,1.98,over,,0,
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_points,Corey Stephenson,15.5,-137,-137.0,2026-12-07T23:50:57+00:00,17.0,29.0,over,13.12,8,16.22,0.72,over,15.5,1,0.0
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_points_rebounds_assists,Corey Stephenson,20.5,-137,-137.0,2026-12-07T23:50:57+00:00,31.0,29.0,over,17.5,8,22.9,2.4,over,,0,
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_threes,Corey Stephenson,1.5,-137,-137.0,2026-12-07T23:50:57+00:00,0.0,29.0,under,0.88,8,1.63,0.13,over,1.5,1,0.0
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_assists,Ilias Kamardine,4.0,-137,-137.0,2026-12-07T23:50:57+00:00,2.0,21.0,under,3.75,8,4.0,0.0,over,4.5,1,-0.5
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_points,Ilias Kamardine,8.5,-137,-137.0,2026-12-07T23:50:57+00:00,7.0,21.0,under,7.62,8,11.15,2.65,over,8.5,1,0.0
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_points_rebounds_assists,Ilias Kamardine,15.5,-137,-137.0,2026-12-07T23:50:57+00:00,11.0,21.0,under,14.5,8,18.59,3.09,over,,0,
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_assists,Patton Pinkins,1.5,-137,-137.0,2026-12-07T23:50:57+00:00,1.0,25.0,under,1.5,8,1.35,-0.15,under,1.5,1,0.0
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_points,Patton Pinkins,8.5,-137,-137.0,2026-12-07T23:50:57+00:00,12.0,25.0,over,8.38,8,10.2,1.7,over,8.5,1,0.0
+2026-12-07,401918458,Ole Miss Rebels,William & Mary Tribe,prizepicks,player_points_rebounds_assists,Patton Pinkins,12.5,-137,-137.0,2026-12-07T23:50:57+00:00,17.0,25.0,over,11.75,8,13.72,1.22,over,,0,
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points,Aiden Sherrell,11.5,-137,-137.0,2026-12-07T23:50:53+00:00,9.0,33.0,under,12.4,10,12.29,0.79,over,11.5,3,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points_rebounds_assists,Aiden Sherrell,18.5,-137,-137.0,2026-12-07T23:50:53+00:00,20.0,33.0,over,20.0,10,20.1,1.6,over,,0,
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_rebounds,Aiden Sherrell,6.5,-137,-137.0,2026-12-07T23:50:53+00:00,9.0,33.0,over,6.8,10,6.67,0.17,over,6.5,3,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points,Bryce Lindsay,10.5,-137,-137.0,2026-12-07T23:50:53+00:00,13.0,28.0,over,12.9,10,11.41,0.91,over,10.5,1,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points,Cooper Koch,13.5,-137,-137.0,2026-12-07T23:50:53+00:00,8.0,26.0,under,13.25,8,10.64,-2.86,under,13.5,3,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points_rebounds_assists,Cooper Koch,19.5,-137,-137.0,2026-12-07T23:50:53+00:00,12.0,26.0,under,20.88,8,16.55,-2.95,under,,0,
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_rebounds,Cooper Koch,5.0,-137,-137.0,2026-12-07T23:50:53+00:00,3.0,26.0,under,6.0,8,4.45,-0.55,under,5.5,3,-0.5
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points,Darren Harris,9.5,-137,-137.0,2026-12-07T23:50:53+00:00,24.0,30.0,over,12.4,10,9.92,0.42,over,9.5,3,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points_rebounds_assists,Darren Harris,14.5,-137,-137.0,2026-12-07T23:50:53+00:00,27.0,30.0,over,17.1,10,13.93,-0.57,under,,0,
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_rebounds,Darren Harris,2.5,-137,-137.0,2026-12-07T23:50:53+00:00,2.0,30.0,under,3.1,10,2.62,0.12,over,2.5,1,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points,Isaia Howard,8.0,-137,-137.0,2026-12-07T23:50:53+00:00,9.0,33.0,over,7.88,8,8.23,0.23,over,7.5,1,0.5
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points_rebounds_assists,Isaia Howard,14.5,-137,-137.0,2026-12-07T23:50:53+00:00,16.0,33.0,over,15.75,8,14.53,0.03,over,,0,
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_assists,Jaeden Mustaf,1.5,-137,-137.0,2026-12-07T23:50:53+00:00,6.0,35.0,over,1.8,10,2.03,0.53,over,1.5,1,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points,Jaeden Mustaf,7.0,-137,-137.0,2026-12-07T23:50:53+00:00,12.0,35.0,over,9.4,10,9.21,2.21,over,6.5,1,0.5
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points_rebounds_assists,Jaeden Mustaf,12.5,-137,-137.0,2026-12-07T23:50:53+00:00,21.0,35.0,over,15.6,10,14.92,2.42,over,,0,
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_rebounds,Jaeden Mustaf,3.5,-137,-137.0,2026-12-07T23:50:53+00:00,3.0,35.0,under,4.4,10,3.68,0.18,over,3.5,1,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_threes,Jaeden Mustaf,0.5,-137,-137.0,2026-12-07T23:50:53+00:00,1.0,35.0,over,0.5,10,0.63,0.13,over,,0,
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points,Kael Combs,6.5,-137,-137.0,2026-12-07T23:50:53+00:00,13.0,30.0,over,7.0,8,6.05,-0.45,under,6.5,1,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points_rebounds_assists,Kael Combs,10.5,-137,-137.0,2026-12-07T23:50:53+00:00,16.0,30.0,over,12.0,8,10.51,0.01,over,,0,
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_assists,Markus Burton,3.5,-137,-137.0,2026-12-07T23:50:53+00:00,1.0,30.0,under,4.3,10,3.39,-0.11,under,3.5,1,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points,Markus Burton,12.5,-137,-137.0,2026-12-07T23:50:53+00:00,9.0,30.0,under,13.2,10,14.49,1.99,over,11.5,3,1.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points_rebounds_assists,Markus Burton,18.5,-137,-137.0,2026-12-07T23:50:53+00:00,12.0,30.0,under,19.5,10,20.27,1.77,over,,0,
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_assists,Tate Sage,1.5,-137,-137.0,2026-12-07T23:50:53+00:00,2.0,24.0,over,1.88,8,1.31,-0.19,under,1.5,1,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points,Tate Sage,11.5,-137,-137.0,2026-12-07T23:50:53+00:00,11.0,24.0,under,9.0,8,8.12,-3.38,under,11.5,3,0.0
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_points_rebounds_assists,Tate Sage,17.5,-137,-137.0,2026-12-07T23:50:53+00:00,15.0,24.0,under,14.38,8,12.2,-5.3,under,,0,
+2026-12-07,401921882,Iowa Hawkeyes,Indiana Hoosiers,prizepicks,player_rebounds,Tate Sage,4.0,-137,-137.0,2026-12-07T23:50:53+00:00,2.0,24.0,under,3.5,8,2.77,-1.23,under,4.5,1,-0.5
