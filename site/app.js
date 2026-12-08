@@ -228,6 +228,16 @@ function unitBrief(id) {
 
 // ---------- Game: the matchup, the players' lines with projections and the consistency tag, all for one game ------------------------------
 const G = {ev: "", cmp: false, lines: true};
+// Every projected player in the game (PrizePicks line or not): minutes and per-game stat projections, one table per team. Display only.
+function playersHTML(g) {
+  const P = g.players || [];
+  if (!P.length) return "<p class='mut'>No projections logged for this game yet.</p>";
+  const cols = [["min", "Min"], ["pts", "PTS"], ["reb", "REB"], ["ast", "AST"], ["pra", "PRA"], ["fg3m", "3PM"], ["stl", "STL"], ["blk", "BLK"], ["tov", "TOV"]];
+  const lined = new Set((g.lines || []).map(l => l.pid));
+  const tbl = team => `<div><h4>${esc(team)}</h4><div class="tw"><table><thead><tr><th class="l">Player</th><th class="l">Pos</th>${cols.map(c => `<th>${c[1]}</th>`).join("")}</tr></thead><tbody>
+    ${P.filter(p => p.team === team).map(p => `<tr><td class="l">${esc(p.name)}${p.new ? ' <span class="flag" title="Newcomer or under 3 games: projection leans on the prior">new</span>' : ""}${lined.has(p.pid) ? ' <span class="mut" title="Has a PrizePicks line">•</span>' : ""}</td><td class="l mut">${esc(p.pos || "")}</td>${cols.map(c => `<td>${n1(p[c[0]])}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`;
+  return `<p class="sub">Model projection for every rostered player projected 4+ minutes, whether or not PrizePicks has a line (• = has a line). Availability is not modelled: a rostered player is assumed to play, so check injury news. Display only; same projections the edges use.</p><div class="two">${tbl(g.away)}${tbl(g.home)}</div>`;
+}
 function game() {
   CUR = game;
   const B = D.board;
@@ -244,6 +254,7 @@ function game() {
     ${hasT ? sect("cmp", "Team comparison", unitBrief(g.away_id) + " &nbsp;vs&nbsp; " + unitBrief(g.home_id) + " <span class='mut'>(click to open: scored and allowed, vs position, opponent mix)</span>", matchupHTML({embed: true, away: g.away_id, home: g.home_id}), G.cmp === true) : ""}
     <h3>Projected starters</h3><p class="note">Inferred from who has been starting, not announced; there is no injury feed on the college side, so a starter who is out tonight is not replaced here. Check the news before tip.</p>
     <div class="two">${startersStrip(g.away_id, g.away)}${startersStrip(g.home_id, g.home)}</div>
+    <h3>All player projections</h3>${playersHTML(g)}
     <h3>Lines and projections</h3>${lines.html || "<p class='mut'>No lines match.</p>"}
     <p class="note">Projection = expected minutes × shrunk per-minute rates × opponent × pace (points, threes), un-shrunk on points/assists/threes. A blank projection means the player is an unranked newcomer with under 3 games or is not on the ESPN roster. Availability is not modelled: a player with a line is assumed to play.</p>`;
   $("#gg").onchange = e => { G.ev = e.target.value; game(); };

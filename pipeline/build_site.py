@@ -94,6 +94,14 @@ def board(now):
                            "proj": num(pv), "edge": num(pv - float(r.point)) if pv is not None else None, "min": num(pr.min_p) if pr is not None else None,
                            "new": bool(pr.newcomer) if pr is not None else None, "pid": str(pr.pid) if pr is not None else None, "pulled": r.pulled_at})
     out = sorted(games.values(), key=lambda g: g["start_utc"])
+    for g in out:                                 # every projected player for the game (not only those with a PrizePicks line), display only
+        g["players"] = []
+        if not len(proj): continue
+        for r in proj[proj.event == g["event"]].sort_values("min_p", ascending=False).itertuples(index=False):
+            pts, reb, ast = num(r.pts_p), num(r.reb_p), num(r.ast_p)
+            g["players"].append({"pid": str(r.pid), "name": r.name, "team": g["home"] if int(r.is_home) == 1 else g["away"], "pos": r.pos if isinstance(r.pos, str) else None,
+                                 "min": num(r.min_p), "pts": pts, "reb": reb, "ast": ast, "pra": num(r.pts_p + r.reb_p + r.ast_p), "fg3m": num(r.fg3m_p), "stl": num(r.stl_p),
+                                 "blk": num(r.blk_p), "tov": num(r.tov_p), "new": bool(r.newcomer)})
     for g in out: g["lines"].sort(key=lambda l: (l["team"] or "", l["player"], l["market"]))
     return {"asof": now.isoformat(timespec="seconds"), "games": out}
 
