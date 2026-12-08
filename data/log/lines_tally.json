@@ -1,7 +1,7 @@
 {
  "through": "2026-12-07",
  "graded_rows": 3721,
- "pending_rows": 188,
+ "pending_rows": 201,
  "total": {
   "over": 1613,
   "under": 1997,
@@ -143,7 +143,7 @@
    "nomatch": 0,
    "decided": 9,
    "over_rate": 0.333,
-   "mean_actual_minus_line": -1.0
+   "mean_actual_minus_line": -0.94
   },
   "2026-11-13": {
    "over": 72,
@@ -473,14 +473,14 @@
   },
   "by_edge": {
    "under 10%": {
-    "n": 1483,
+    "n": 1482,
     "hit": 765,
     "hit_rate": 0.516
    },
    "10-20%": {
-    "n": 1089,
+    "n": 1090,
     "hit": 591,
-    "hit_rate": 0.543
+    "hit_rate": 0.542
    },
    "20%+": {
     "n": 918,
@@ -588,12 +588,12 @@
   "by_edge_side": {
    "under 10%": {
     "all": {
-     "n": 1483,
+     "n": 1482,
      "hit": 765,
      "hit_rate": 0.516
     },
     "over": {
-     "n": 633,
+     "n": 632,
      "hit": 303,
      "hit_rate": 0.479
     },
@@ -605,14 +605,14 @@
    },
    "10-20%": {
     "all": {
-     "n": 1089,
+     "n": 1090,
      "hit": 591,
-     "hit_rate": 0.543
+     "hit_rate": 0.542
     },
     "over": {
-     "n": 355,
+     "n": 356,
      "hit": 166,
-     "hit_rate": 0.468
+     "hit_rate": 0.466
     },
     "under": {
      "n": 734,
