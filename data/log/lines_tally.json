@@ -1,66 +1,66 @@
 {
- "through": "2026-12-07",
- "graded_rows": 3721,
- "pending_rows": 200,
+ "through": "2026-12-08",
+ "graded_rows": 3803,
+ "pending_rows": 118,
  "total": {
-  "over": 1613,
-  "under": 1997,
-  "push": 60,
+  "over": 1657,
+  "under": 2031,
+  "push": 63,
   "void": 0,
-  "nomatch": 51,
-  "decided": 3610,
-  "over_rate": 0.447,
-  "mean_actual_minus_line": -0.37
+  "nomatch": 52,
+  "decided": 3688,
+  "over_rate": 0.449,
+  "mean_actual_minus_line": -0.35
  },
  "by_market": {
   "player_assists": {
-   "over": 194,
-   "under": 214,
-   "push": 7,
+   "over": 198,
+   "under": 219,
+   "push": 8,
    "void": 0,
    "nomatch": 6,
-   "decided": 408,
+   "decided": 417,
    "over_rate": 0.475,
    "mean_actual_minus_line": 0.02
   },
   "player_points": {
-   "over": 648,
-   "under": 790,
-   "push": 10,
+   "over": 663,
+   "under": 802,
+   "push": 11,
    "void": 0,
-   "nomatch": 21,
-   "decided": 1438,
-   "over_rate": 0.451,
-   "mean_actual_minus_line": -0.34
+   "nomatch": 22,
+   "decided": 1465,
+   "over_rate": 0.453,
+   "mean_actual_minus_line": -0.32
   },
   "player_points_rebounds_assists": {
-   "over": 320,
-   "under": 428,
+   "over": 336,
+   "under": 436,
    "push": 2,
    "void": 0,
    "nomatch": 13,
-   "decided": 748,
-   "over_rate": 0.428,
-   "mean_actual_minus_line": -1.09
+   "decided": 772,
+   "over_rate": 0.435,
+   "mean_actual_minus_line": -1.01
   },
   "player_rebounds": {
-   "over": 347,
-   "under": 427,
-   "push": 41,
+   "over": 353,
+   "under": 434,
+   "push": 42,
    "void": 0,
    "nomatch": 7,
-   "decided": 774,
-   "over_rate": 0.448,
+   "decided": 787,
+   "over_rate": 0.449,
    "mean_actual_minus_line": -0.06
   },
   "player_threes": {
-   "over": 104,
-   "under": 138,
+   "over": 107,
+   "under": 140,
    "push": 0,
    "void": 0,
    "nomatch": 4,
-   "decided": 242,
-   "over_rate": 0.43,
+   "decided": 247,
+   "over_rate": 0.433,
    "mean_actual_minus_line": 0.05
   }
  },
@@ -394,247 +394,257 @@
    "decided": 62,
    "over_rate": 0.452,
    "mean_actual_minus_line": 0.0
+  },
+  "2026-12-08": {
+   "over": 44,
+   "under": 34,
+   "push": 3,
+   "void": 0,
+   "nomatch": 1,
+   "decided": 78,
+   "over_rate": 0.564,
+   "mean_actual_minus_line": 0.62
   }
  },
  "by_consensus_gap": {
   "pp below consensus": {
-   "over": 83,
-   "under": 106,
-   "push": 17,
+   "over": 89,
+   "under": 111,
+   "push": 19,
    "void": 0,
    "nomatch": 0,
-   "decided": 189,
-   "over_rate": 0.439,
-   "mean_actual_minus_line": -0.38
+   "decided": 200,
+   "over_rate": 0.445,
+   "mean_actual_minus_line": -0.31
   },
   "pp equal to consensus": {
-   "over": 287,
-   "under": 397,
+   "over": 299,
+   "under": 406,
    "push": 1,
    "void": 0,
    "nomatch": 8,
-   "decided": 684,
-   "over_rate": 0.42,
-   "mean_actual_minus_line": -0.6
+   "decided": 705,
+   "over_rate": 0.424,
+   "mean_actual_minus_line": -0.56
   },
   "pp above consensus": {
-   "over": 43,
-   "under": 60,
-   "push": 6,
+   "over": 49,
+   "under": 66,
+   "push": 7,
    "void": 0,
    "nomatch": 0,
-   "decided": 103,
-   "over_rate": 0.417,
-   "mean_actual_minus_line": -0.19
+   "decided": 115,
+   "over_rate": 0.426,
+   "mean_actual_minus_line": -0.17
   },
   "no sportsbook line": {
-   "over": 1200,
-   "under": 1434,
+   "over": 1220,
+   "under": 1448,
    "push": 36,
    "void": 0,
-   "nomatch": 43,
-   "decided": 2634,
-   "over_rate": 0.456,
-   "mean_actual_minus_line": -0.31
+   "nomatch": 44,
+   "decided": 2668,
+   "over_rate": 0.457,
+   "mean_actual_minus_line": -0.3
   }
  },
  "model": {
   "all": {
-   "n": 3490,
-   "hit": 1852,
-   "hit_rate": 0.531
+   "n": 3568,
+   "hit": 1891,
+   "hit_rate": 0.53
   },
   "by_market": {
    "player_assists": {
-    "n": 394,
-    "hit": 215,
-    "hit_rate": 0.546
+    "n": 403,
+    "hit": 218,
+    "hit_rate": 0.541
    },
    "player_points": {
-    "n": 1373,
-    "hit": 714,
-    "hit_rate": 0.52
+    "n": 1400,
+    "hit": 727,
+    "hit_rate": 0.519
    },
    "player_points_rebounds_assists": {
-    "n": 747,
-    "hit": 395,
+    "n": 771,
+    "hit": 408,
     "hit_rate": 0.529
    },
    "player_rebounds": {
-    "n": 741,
-    "hit": 408,
-    "hit_rate": 0.551
+    "n": 754,
+    "hit": 415,
+    "hit_rate": 0.55
    },
    "player_threes": {
-    "n": 235,
-    "hit": 120,
-    "hit_rate": 0.511
+    "n": 240,
+    "hit": 123,
+    "hit_rate": 0.512
    }
   },
   "by_edge": {
    "under 10%": {
-    "n": 1482,
-    "hit": 765,
-    "hit_rate": 0.516
+    "n": 1513,
+    "hit": 779,
+    "hit_rate": 0.515
    },
    "10-20%": {
-    "n": 1090,
-    "hit": 591,
-    "hit_rate": 0.542
+    "n": 1124,
+    "hit": 608,
+    "hit_rate": 0.541
    },
    "20%+": {
-    "n": 918,
-    "hit": 496,
-    "hit_rate": 0.54
+    "n": 931,
+    "hit": 504,
+    "hit_rate": 0.541
    }
   },
   "overs_picked": {
-   "n": 1423,
-   "hit": 669,
-   "hit_rate": 0.47
+   "n": 1452,
+   "hit": 686,
+   "hit_rate": 0.472
   },
   "unders_picked": {
-   "n": 2067,
-   "hit": 1183,
-   "hit_rate": 0.572
+   "n": 2116,
+   "hit": 1205,
+   "hit_rate": 0.569
   },
   "by_market_side": {
    "player_assists": {
     "all": {
-     "n": 394,
-     "hit": 215,
-     "hit_rate": 0.546
+     "n": 403,
+     "hit": 218,
+     "hit_rate": 0.541
     },
     "over": {
-     "n": 172,
+     "n": 174,
      "hit": 91,
-     "hit_rate": 0.529
+     "hit_rate": 0.523
     },
     "under": {
-     "n": 222,
-     "hit": 124,
-     "hit_rate": 0.559
+     "n": 229,
+     "hit": 127,
+     "hit_rate": 0.555
     }
    },
    "player_points": {
     "all": {
-     "n": 1373,
-     "hit": 714,
-     "hit_rate": 0.52
+     "n": 1400,
+     "hit": 727,
+     "hit_rate": 0.519
     },
     "over": {
-     "n": 556,
-     "hit": 255,
-     "hit_rate": 0.459
+     "n": 567,
+     "hit": 261,
+     "hit_rate": 0.46
     },
     "under": {
-     "n": 817,
-     "hit": 459,
-     "hit_rate": 0.562
+     "n": 833,
+     "hit": 466,
+     "hit_rate": 0.559
     }
    },
    "player_points_rebounds_assists": {
     "all": {
-     "n": 747,
-     "hit": 395,
+     "n": 771,
+     "hit": 408,
      "hit_rate": 0.529
     },
     "over": {
-     "n": 312,
-     "hit": 140,
-     "hit_rate": 0.449
+     "n": 321,
+     "hit": 147,
+     "hit_rate": 0.458
     },
     "under": {
-     "n": 435,
-     "hit": 255,
-     "hit_rate": 0.586
+     "n": 450,
+     "hit": 261,
+     "hit_rate": 0.58
     }
    },
    "player_rebounds": {
     "all": {
-     "n": 741,
-     "hit": 408,
-     "hit_rate": 0.551
+     "n": 754,
+     "hit": 415,
+     "hit_rate": 0.55
     },
     "over": {
-     "n": 260,
-     "hit": 129,
+     "n": 264,
+     "hit": 131,
      "hit_rate": 0.496
     },
     "under": {
-     "n": 481,
-     "hit": 279,
+     "n": 490,
+     "hit": 284,
      "hit_rate": 0.58
     }
    },
    "player_threes": {
     "all": {
-     "n": 235,
-     "hit": 120,
-     "hit_rate": 0.511
+     "n": 240,
+     "hit": 123,
+     "hit_rate": 0.512
     },
     "over": {
-     "n": 123,
-     "hit": 54,
-     "hit_rate": 0.439
+     "n": 126,
+     "hit": 56,
+     "hit_rate": 0.444
     },
     "under": {
-     "n": 112,
-     "hit": 66,
-     "hit_rate": 0.589
+     "n": 114,
+     "hit": 67,
+     "hit_rate": 0.588
     }
    }
   },
   "by_edge_side": {
    "under 10%": {
     "all": {
-     "n": 1482,
-     "hit": 765,
-     "hit_rate": 0.516
+     "n": 1513,
+     "hit": 779,
+     "hit_rate": 0.515
     },
     "over": {
-     "n": 632,
-     "hit": 303,
-     "hit_rate": 0.479
+     "n": 645,
+     "hit": 308,
+     "hit_rate": 0.478
     },
     "under": {
-     "n": 850,
-     "hit": 462,
-     "hit_rate": 0.544
+     "n": 868,
+     "hit": 471,
+     "hit_rate": 0.543
     }
    },
    "10-20%": {
     "all": {
-     "n": 1090,
-     "hit": 591,
-     "hit_rate": 0.542
+     "n": 1124,
+     "hit": 608,
+     "hit_rate": 0.541
     },
     "over": {
-     "n": 356,
-     "hit": 166,
-     "hit_rate": 0.466
+     "n": 365,
+     "hit": 173,
+     "hit_rate": 0.474
     },
     "under": {
-     "n": 734,
-     "hit": 425,
-     "hit_rate": 0.579
+     "n": 759,
+     "hit": 435,
+     "hit_rate": 0.573
     }
    },
    "20%+": {
     "all": {
-     "n": 918,
-     "hit": 496,
-     "hit_rate": 0.54
+     "n": 931,
+     "hit": 504,
+     "hit_rate": 0.541
     },
     "over": {
-     "n": 435,
-     "hit": 200,
-     "hit_rate": 0.46
+     "n": 442,
+     "hit": 205,
+     "hit_rate": 0.464
     },
     "under": {
-     "n": 483,
-     "hit": 296,
-     "hit_rate": 0.613
+     "n": 489,
+     "hit": 299,
+     "hit_rate": 0.611
     }
    }
   }
