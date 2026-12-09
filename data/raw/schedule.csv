@@ -1,5 +1,5 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401923326,2026-12-09T16:00Z,2026-12-09,2529,Sacred Heart Pioneers,low,Metro,2349,UMass Lowell River Hawks,low,America East,0,0,STATUS_SCHEDULED
+401923326,2026-12-09T16:00Z,2026-12-09,2529,Sacred Heart Pioneers,low,Metro,2349,UMass Lowell River Hawks,low,America East,0,0,STATUS_IN_PROGRESS
 401925951,2026-12-09T19:00Z,2026-12-09,2692,Weber State Wildcats,low,Big Sky,265,Washington State Cougars,power6,Pac-12,0,1,STATUS_SCHEDULED
 401926230,2026-12-09T21:00Z,2026-12-09,2172,Denver Pioneers,mid,West Coast,2534,Sam Houston Bearkats,mid,Conference USA,1,1,STATUS_SCHEDULED
 401919010,2026-12-09T22:00Z,2026-12-09,2655,Tulane Green Wave,mid,American,2176,Dillard Blue Devils,low,,0,1,STATUS_SCHEDULED
