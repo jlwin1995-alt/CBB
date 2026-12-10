@@ -1,5 +1,5 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401917565,2026-12-10T21:00Z,2026-12-10,2501,Portland Pilots,mid,West Coast,2320,Lamar Cardinals,low,Southland,0,1,STATUS_SCHEDULED
+401917565,2026-12-10T21:00Z,2026-12-10,2501,Portland Pilots,mid,West Coast,2320,Lamar Cardinals,low,Southland,0,1,STATUS_IN_PROGRESS
 401926205,2026-12-10T23:00Z,2026-12-10,2678,VMI Keydets,low,Southern,495,Bluefield Ramblin' Rams,low,,0,0,STATUS_SCHEDULED
 401924269,2026-12-11T00:00Z,2026-12-10,2287,Illinois State Redbirds,mid,Missouri Valley,299,Long Beach State Beach,mid,Big West,0,1,STATUS_SCHEDULED
 401921110,2026-12-11T00:00Z,2026-12-10,91,Bellarmine Knights,low,Atlantic Sun,2589,Spalding Pelicans,low,,0,0,STATUS_SCHEDULED
