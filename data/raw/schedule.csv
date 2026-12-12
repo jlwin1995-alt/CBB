@@ -1,7 +1,7 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
 401920313,2026-12-12T17:00Z,2026-12-12,57,Florida Gators,power6,Southeastern,59,Georgia Tech Yellow Jackets,power6,Atlantic Coast,1,1,STATUS_SCHEDULED
 401916293,2026-12-12T17:00Z,2026-12-12,84,Indiana Hoosiers,power6,Big Ten,2116,UCF Knights,power6,Big 12,0,1,STATUS_SCHEDULED
-401920897,2026-12-12T17:00Z,2026-12-12,275,Wisconsin Badgers,power6,Big Ten,222,Villanova Wildcats,power6,Big East,1,1,STATUS_SCHEDULED
+401920897,2026-12-12T17:00Z,2026-12-12,222,Villanova Wildcats,power6,Big East,275,Wisconsin Badgers,power6,Big Ten,1,1,STATUS_SCHEDULED
 401909559,2026-12-12T17:00Z,2026-12-12,103,Boston College Eagles,power6,Atlantic Coast,45,George Washington Revolutionaries,mid,Atlantic 10,0,1,STATUS_SCHEDULED
 401909520,2026-12-12T17:00Z,2026-12-12,46,Georgetown Hoyas,power6,Big East,153,North Carolina Tar Heels,power6,Atlantic Coast,0,1,STATUS_SCHEDULED
 401920080,2026-12-12T17:30Z,2026-12-12,2244,George Mason Patriots,mid,Atlantic 10,295,Old Dominion Monarchs,mid,Sun Belt,0,1,STATUS_SCHEDULED
