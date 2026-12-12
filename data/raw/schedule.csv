@@ -1,10 +1,10 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401929375,2026-12-12T00:00Z,2026-12-11,2453,North Alabama Lions,low,United Athletic,2161,Cumberland Phoenix,low,,0,0,STATUS_SCHEDULED
-401926798,2026-12-12T00:00Z,2026-12-11,2335,Liberty Flames,mid,Conference USA,3077,Kentucky Christian Knights,low,,0,1,STATUS_SCHEDULED
-401925928,2026-12-12T00:00Z,2026-12-11,94,Northern Kentucky Norse,low,Horizon League,2569,South Carolina State Bulldogs,low,Mid-Eastern Athletic,0,0,STATUS_SCHEDULED
-401918963,2026-12-12T00:00Z,2026-12-11,152,NC State Wolfpack,power6,Atlantic Coast,2430,UNC Greensboro Spartans,low,Southern,0,1,STATUS_SCHEDULED
-401912236,2026-12-12T00:00Z,2026-12-11,171,Columbia Lions,low,Ivy League,349,Army Black Knights,low,Patriot League,0,0,STATUS_SCHEDULED
-401911710,2026-12-12T00:00Z,2026-12-11,2710,Western Illinois Leathernecks,low,Ohio Valley,2634,Tennessee State Tigers,low,Ohio Valley,0,0,STATUS_SCHEDULED
+401929375,2026-12-12T00:00Z,2026-12-11,2453,North Alabama Lions,low,United Athletic,2161,Cumberland Phoenix,low,,0,0,STATUS_IN_PROGRESS
+401926798,2026-12-12T00:00Z,2026-12-11,2335,Liberty Flames,mid,Conference USA,3077,Kentucky Christian Knights,low,,0,1,STATUS_IN_PROGRESS
+401925928,2026-12-12T00:00Z,2026-12-11,94,Northern Kentucky Norse,low,Horizon League,2569,South Carolina State Bulldogs,low,Mid-Eastern Athletic,0,0,STATUS_IN_PROGRESS
+401918963,2026-12-12T00:00Z,2026-12-11,152,NC State Wolfpack,power6,Atlantic Coast,2430,UNC Greensboro Spartans,low,Southern,0,1,STATUS_IN_PROGRESS
+401912236,2026-12-12T00:00Z,2026-12-11,171,Columbia Lions,low,Ivy League,349,Army Black Knights,low,Patriot League,0,0,STATUS_IN_PROGRESS
+401911710,2026-12-12T00:00Z,2026-12-11,2710,Western Illinois Leathernecks,low,Ohio Valley,2634,Tennessee State Tigers,low,Ohio Valley,0,0,STATUS_IN_PROGRESS
 401927355,2026-12-12T00:30Z,2026-12-11,2181,Drake Bulldogs,mid,Missouri Valley,2428,North Carolina Central Eagles,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
 401906856,2026-12-12T01:00Z,2026-12-11,2509,Purdue Boilermakers,power6,Big Ten,2633,Tennessee Volunteers,power6,Southeastern,0,1,STATUS_SCHEDULED
 401924923,2026-12-12T01:00Z,2026-12-11,36,Colorado State Rams,power6,Pac-12,2751,Wyoming Cowboys,mid,Mountain West,0,1,STATUS_SCHEDULED
