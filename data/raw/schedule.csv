@@ -1,19 +1,4 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401929375,2026-12-12T00:00Z,2026-12-11,2453,North Alabama Lions,low,United Athletic,2161,Cumberland Phoenix,low,,0,0,STATUS_IN_PROGRESS
-401926798,2026-12-12T00:00Z,2026-12-11,2335,Liberty Flames,mid,Conference USA,3077,Kentucky Christian Knights,low,,0,1,STATUS_IN_PROGRESS
-401925928,2026-12-12T00:00Z,2026-12-11,94,Northern Kentucky Norse,low,Horizon League,2569,South Carolina State Bulldogs,low,Mid-Eastern Athletic,0,0,STATUS_IN_PROGRESS
-401918963,2026-12-12T00:00Z,2026-12-11,152,NC State Wolfpack,power6,Atlantic Coast,2430,UNC Greensboro Spartans,low,Southern,0,1,STATUS_IN_PROGRESS
-401912236,2026-12-12T00:00Z,2026-12-11,171,Columbia Lions,low,Ivy League,349,Army Black Knights,low,Patriot League,0,0,STATUS_IN_PROGRESS
-401911710,2026-12-12T00:00Z,2026-12-11,2710,Western Illinois Leathernecks,low,Ohio Valley,2634,Tennessee State Tigers,low,Ohio Valley,0,0,STATUS_IN_PROGRESS
-401927355,2026-12-12T00:30Z,2026-12-11,2181,Drake Bulldogs,mid,Missouri Valley,2428,North Carolina Central Eagles,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
-401906856,2026-12-12T01:00Z,2026-12-11,2509,Purdue Boilermakers,power6,Big Ten,2633,Tennessee Volunteers,power6,Southeastern,0,1,STATUS_SCHEDULED
-401924923,2026-12-12T01:00Z,2026-12-11,36,Colorado State Rams,power6,Pac-12,2751,Wyoming Cowboys,mid,Mountain West,0,1,STATUS_SCHEDULED
-401911402,2026-12-12T01:00Z,2026-12-11,235,Memphis Tigers,mid,American,2253,Grand Canyon Lopes,mid,Mountain West,0,1,STATUS_SCHEDULED
-401909803,2026-12-12T01:30Z,2026-12-11,2306,Kansas State Wildcats,power6,Big 12,2724,Wichita State Shockers,mid,American,1,1,STATUS_SCHEDULED
-401925016,2026-12-12T02:30Z,2026-12-11,204,Oregon State Beavers,power6,Pac-12,2320,Lamar Cardinals,low,Southland,0,1,STATUS_SCHEDULED
-401917566,2026-12-12T02:30Z,2026-12-11,301,San Diego Toreros,mid,West Coast,2504,Prairie View A&M Panthers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
-401927391,2026-12-12T03:00Z,2026-12-11,300,UC Irvine Anteaters,mid,Big West,2460,Northern Iowa Panthers,mid,Missouri Valley,0,1,STATUS_SCHEDULED
-401925883,2026-12-12T03:00Z,2026-12-11,21,San Diego State Aztecs,power6,Pac-12,147,Montana State Bobcats,low,Big Sky,0,1,STATUS_SCHEDULED
 401920313,2026-12-12T17:00Z,2026-12-12,57,Florida Gators,power6,Southeastern,59,Georgia Tech Yellow Jackets,power6,Atlantic Coast,1,1,STATUS_SCHEDULED
 401916293,2026-12-12T17:00Z,2026-12-12,84,Indiana Hoosiers,power6,Big Ten,2116,UCF Knights,power6,Big 12,0,1,STATUS_SCHEDULED
 401920897,2026-12-12T17:00Z,2026-12-12,275,Wisconsin Badgers,power6,Big Ten,222,Villanova Wildcats,power6,Big East,1,1,STATUS_SCHEDULED
@@ -116,3 +101,39 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401909498,2026-12-13T03:00Z,2026-12-12,156,Creighton Bluejays,power6,Big East,2250,Gonzaga Bulldogs,power6,Pac-12,0,1,STATUS_SCHEDULED
 401929007,2026-12-13T04:59Z,2026-12-12,62,Hawai'i Rainbow Warriors,mid,Mountain West,2545,SE Louisiana Lions,low,Southland,0,1,STATUS_SCHEDULED
 401917570,2026-12-13T04:59Z,2026-12-12,93,Murray State Racers,mid,Missouri Valley,2541,Santa Clara Broncos,mid,West Coast,1,1,STATUS_SCHEDULED
+401920432,2026-12-13T17:00Z,2026-12-13,258,Virginia Cavaliers,power6,Atlantic Coast,2717,Western Carolina Catamounts,low,Southern,0,1,STATUS_SCHEDULED
+401922214,2026-12-13T17:00Z,2026-12-13,526,Florida Gulf Coast Eagles,low,Atlantic Sun,2016,Alcorn State Braves,low,Southwestern Athletic,0,0,STATUS_SCHEDULED
+401921246,2026-12-13T18:00Z,2026-12-13,2697,West Florida Argonauts,low,Atlantic Sun,2426,Navy Midshipmen,low,Patriot League,0,0,STATUS_SCHEDULED
+401920386,2026-12-13T18:00Z,2026-12-13,259,Virginia Tech Hokies,power6,Atlantic Coast,2515,Radford Highlanders,low,Big South,0,1,STATUS_SCHEDULED
+401918983,2026-12-13T18:00Z,2026-12-13,2026,App State Mountaineers,mid,Sun Belt,151,East Carolina Pirates,mid,American,0,1,STATUS_SCHEDULED
+401921136,2026-12-13T19:00Z,2026-12-13,2641,Texas Tech Red Raiders,power6,Big 12,30,USC Trojans,power6,Big Ten,1,1,STATUS_SCHEDULED
+401928837,2026-12-13T19:00Z,2026-12-13,2006,Akron Zips,mid,Mid-American,341,Frostburg State Bobcats,low,,0,1,STATUS_SCHEDULED
+401926832,2026-12-13T19:00Z,2026-12-13,2523,Robert Morris Colonials,low,Horizon League,2405,Monmouth Hawks,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
+401924847,2026-12-13T19:00Z,2026-12-13,315,Niagara Purple Eagles,low,Metro,2365,Mansfield Mountaineers,low,,0,0,STATUS_SCHEDULED
+401921171,2026-12-13T19:00Z,2026-12-13,325,Cleveland State Vikings,low,Horizon League,478,Penn State Altoona Nittany Lions,low,,0,0,STATUS_SCHEDULED
+401912218,2026-12-13T19:00Z,2026-12-13,2379,Maryland Eastern Shore Hawks,low,Mid-Eastern Athletic,44,American University Eagles,low,Patriot League,0,0,STATUS_SCHEDULED
+401906787,2026-12-13T19:00Z,2026-12-13,61,Georgia Bulldogs,power6,Southeastern,2010,Alabama A&M Bulldogs,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
+401929448,2026-12-13T20:00Z,2026-12-13,324,Coastal Carolina Chanticleers,mid,Sun Belt,108942,Carolina University Bruins,low,,0,1,STATUS_SCHEDULED
+401925824,2026-12-13T20:00Z,2026-12-13,2429,Charlotte 49ers,mid,American,2304,Johnson C. Smith Golden Bulls,low,,0,1,STATUS_SCHEDULED
+401925053,2026-12-13T20:00Z,2026-12-13,2755,Grambling Tigers,low,Southwestern Athletic,2443,LSU New Orleans Privateers,low,Southland,0,0,STATUS_SCHEDULED
+401921769,2026-12-13T20:00Z,2026-12-13,277,West Virginia Mountaineers,power6,Big 12,2154,Coppin State Eagles,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
+401917972,2026-12-13T20:00Z,2026-12-13,254,Utah Utes,power6,Big 12,2000,Abilene Christian Wildcats,low,United Athletic,0,1,STATUS_SCHEDULED
+401921705,2026-12-13T20:30Z,2026-12-13,248,Houston Cougars,power6,Big 12,99,LSU Tigers,power6,Southeastern,1,1,STATUS_SCHEDULED
+401928846,2026-12-13T21:00Z,2026-12-13,195,Ohio Bobcats,mid,Mid-American,134939,Kent State Tuscarawas Golden Eagles,low,,0,1,STATUS_SCHEDULED
+401928805,2026-12-13T21:00Z,2026-12-13,2174,Detroit Mercy Titans,low,Horizon League,128438,Cleary University Cougars,low,,0,0,STATUS_SCHEDULED
+401926149,2026-12-13T21:00Z,2026-12-13,2565,SIU Edwardsville Cougars,low,Ohio Valley,2880,Missouri Baptist Spartans,low,,0,0,STATUS_SCHEDULED
+401920873,2026-12-13T21:00Z,2026-12-13,2885,NJIT Highlanders,low,America East,2182,Drexel Dragons,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
+401920801,2026-12-13T21:00Z,2026-12-13,2,Auburn Tigers,power6,Southeastern,2011,Alabama State Hornets,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
+401920712,2026-12-13T21:00Z,2026-12-13,2198,Eastern Kentucky Colonels,low,United Athletic,288,Lipscomb Bisons,low,Atlantic Sun,0,0,STATUS_SCHEDULED
+401920698,2026-12-13T21:00Z,2026-12-13,261,Vermont Catamounts,low,America East,111,Northeastern Huskies,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
+401917572,2026-12-13T21:00Z,2026-12-13,2501,Portland Pilots,mid,West Coast,331,Eastern Washington Eagles,low,Big Sky,0,1,STATUS_SCHEDULED
+401921421,2026-12-13T21:30Z,2026-12-13,249,North Texas Mean Green,mid,American,326,Texas State Bobcats,power6,Pac-12,1,1,STATUS_SCHEDULED
+401929360,2026-12-13T22:00Z,2026-12-13,8,Arkansas Razorbacks,power6,Southeastern,250,UT Arlington Mavericks,low,United Athletic,0,1,STATUS_SCHEDULED
+401927376,2026-12-13T22:00Z,2026-12-13,2287,Illinois State Redbirds,mid,Missouri Valley,2449,North Dakota State Bison,low,Summit League,0,1,STATUS_SCHEDULED
+401921270,2026-12-13T22:00Z,2026-12-13,2352,Loyola Maryland Greyhounds,low,Patriot League,2115,Central Connecticut Blue Devils,low,Northeast,0,0,STATUS_SCHEDULED
+401920352,2026-12-13T22:00Z,2026-12-13,16,Sacramento State Hornets,mid,Big West,2492,Pepperdine Waves,mid,West Coast,0,1,STATUS_SCHEDULED
+401919789,2026-12-13T22:00Z,2026-12-13,2217,Fairfield Stags,low,Metro,2330,Le Moyne Dolphins,low,Northeast,0,0,STATUS_SCHEDULED
+401920729,2026-12-13T23:00Z,2026-12-13,2294,Iowa Hawkeyes,power6,Big Ten,2710,Western Illinois Leathernecks,low,Ohio Valley,0,1,STATUS_SCHEDULED
+401909779,2026-12-13T23:00Z,2026-12-13,66,Iowa State Cyclones,power6,Big 12,2428,North Carolina Central Eagles,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
+401917571,2026-12-14T00:00Z,2026-12-13,2377,McNeese Cowboys,low,Southland,2351,Loyola Marymount Lions,mid,West Coast,1,1,STATUS_SCHEDULED
+401921890,2026-12-14T01:00Z,2026-12-13,264,Washington Huskies,power6,Big Ten,26,UCLA Bruins,power6,Big Ten,0,1,STATUS_SCHEDULED
