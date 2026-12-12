@@ -33,7 +33,7 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401911048,2026-12-12T19:00Z,2026-12-12,2084,Buffalo Bulls,mid,Mid-American,2870,Purdue Fort Wayne Mastodons,low,Horizon League,0,1,STATUS_SCHEDULED
 401909746,2026-12-12T19:30Z,2026-12-12,12,Arizona Wildcats,power6,Big 12,2635,Tennessee Tech Golden Eagles,low,Southern,0,1,STATUS_SCHEDULED
 401925101,2026-12-12T19:30Z,2026-12-12,68,Boise State Broncos,power6,Pac-12,357,Texas A&M-Corpus Christi Islanders,low,Southland,0,1,STATUS_SCHEDULED
-401920205,2026-12-12T19:30Z,2026-12-12,2226,Florida Atlantic Owls,mid,American,2670,VCU Rams,mid,Atlantic 10,1,1,STATUS_SCHEDULED
+401920205,2026-12-12T19:30Z,2026-12-12,2670,VCU Rams,mid,Atlantic 10,2226,Florida Atlantic Owls,mid,American,1,1,STATUS_SCHEDULED
 401916321,2026-12-12T19:30Z,2026-12-12,87,Notre Dame Fighting Irish,power6,Atlantic Coast,194,Ohio State Buckeyes,power6,Big Ten,0,1,STATUS_SCHEDULED
 401906811,2026-12-12T19:30Z,2026-12-12,201,Oklahoma Sooners,power6,Southeastern,197,Oklahoma State Cowboys,power6,Big 12,1,1,STATUS_SCHEDULED
 401929415,2026-12-12T20:00Z,2026-12-12,2247,Georgia State Panthers,mid,Sun Belt,2640,Texas Southern Tigers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
