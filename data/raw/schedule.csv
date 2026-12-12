@@ -1,19 +1,19 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401920313,2026-12-12T17:00Z,2026-12-12,57,Florida Gators,power6,Southeastern,59,Georgia Tech Yellow Jackets,power6,Atlantic Coast,1,1,STATUS_SCHEDULED
-401916293,2026-12-12T17:00Z,2026-12-12,84,Indiana Hoosiers,power6,Big Ten,2116,UCF Knights,power6,Big 12,0,1,STATUS_SCHEDULED
-401920897,2026-12-12T17:00Z,2026-12-12,222,Villanova Wildcats,power6,Big East,275,Wisconsin Badgers,power6,Big Ten,1,1,STATUS_SCHEDULED
-401909559,2026-12-12T17:00Z,2026-12-12,103,Boston College Eagles,power6,Atlantic Coast,45,George Washington Revolutionaries,mid,Atlantic 10,0,1,STATUS_SCHEDULED
-401909520,2026-12-12T17:00Z,2026-12-12,46,Georgetown Hoyas,power6,Big East,153,North Carolina Tar Heels,power6,Atlantic Coast,0,1,STATUS_SCHEDULED
-401920080,2026-12-12T17:30Z,2026-12-12,2244,George Mason Patriots,mid,Atlantic 10,295,Old Dominion Monarchs,mid,Sun Belt,0,1,STATUS_SCHEDULED
-401928627,2026-12-12T18:00Z,2026-12-12,2627,Tarleton State Texans,low,United Athletic,2623,Missouri State Bears,mid,Conference USA,0,1,STATUS_SCHEDULED
-401926213,2026-12-12T18:00Z,2026-12-12,2747,Wofford Terriers,low,Southern,3229,Virginia Lynchburg Dragons,low,,0,0,STATUS_SCHEDULED
-401923309,2026-12-12T18:00Z,2026-12-12,311,Maine Black Bears,low,America East,104,Boston University Terriers,low,Patriot League,0,0,STATUS_SCHEDULED
-401921091,2026-12-12T18:00Z,2026-12-12,2681,Wagner Seahawks,low,Northeast,2378,UMBC Retrievers,low,America East,0,0,STATUS_SCHEDULED
-401920241,2026-12-12T18:00Z,2026-12-12,160,New Hampshire Wildcats,low,America East,159,Dartmouth Big Green,low,Ivy League,0,0,STATUS_SCHEDULED
-401919813,2026-12-12T18:00Z,2026-12-12,112358,Long Island University Sharks,low,Northeast,163,Princeton Tigers,low,Ivy League,0,0,STATUS_SCHEDULED
-401911398,2026-12-12T18:00Z,2026-12-12,2241,Gardner-Webb Runnin' Bulldogs,low,Big South,2097,Campbell Fighting Camels,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
-401911052,2026-12-12T18:00Z,2026-12-12,2272,High Point Panthers,low,Big South,193,Miami (OH) RedHawks,mid,Mid-American,1,1,STATUS_SCHEDULED
-401916309,2026-12-12T18:30Z,2026-12-12,2567,SMU Mustangs,power6,Atlantic Coast,135,Minnesota Golden Gophers,power6,Big Ten,1,1,STATUS_SCHEDULED
+401920313,2026-12-12T17:00Z,2026-12-12,57,Florida Gators,power6,Southeastern,59,Georgia Tech Yellow Jackets,power6,Atlantic Coast,1,1,STATUS_IN_PROGRESS
+401916293,2026-12-12T17:00Z,2026-12-12,84,Indiana Hoosiers,power6,Big Ten,2116,UCF Knights,power6,Big 12,0,1,STATUS_IN_PROGRESS
+401920897,2026-12-12T17:00Z,2026-12-12,222,Villanova Wildcats,power6,Big East,275,Wisconsin Badgers,power6,Big Ten,1,1,STATUS_IN_PROGRESS
+401909559,2026-12-12T17:00Z,2026-12-12,103,Boston College Eagles,power6,Atlantic Coast,45,George Washington Revolutionaries,mid,Atlantic 10,0,1,STATUS_IN_PROGRESS
+401909520,2026-12-12T17:00Z,2026-12-12,46,Georgetown Hoyas,power6,Big East,153,North Carolina Tar Heels,power6,Atlantic Coast,0,1,STATUS_IN_PROGRESS
+401920080,2026-12-12T17:30Z,2026-12-12,2244,George Mason Patriots,mid,Atlantic 10,295,Old Dominion Monarchs,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
+401928627,2026-12-12T18:00Z,2026-12-12,2627,Tarleton State Texans,low,United Athletic,2623,Missouri State Bears,mid,Conference USA,0,1,STATUS_HALFTIME
+401926213,2026-12-12T18:00Z,2026-12-12,2747,Wofford Terriers,low,Southern,3229,Virginia Lynchburg Dragons,low,,0,0,STATUS_HALFTIME
+401923309,2026-12-12T18:00Z,2026-12-12,311,Maine Black Bears,low,America East,104,Boston University Terriers,low,Patriot League,0,0,STATUS_HALFTIME
+401921091,2026-12-12T18:00Z,2026-12-12,2681,Wagner Seahawks,low,Northeast,2378,UMBC Retrievers,low,America East,0,0,STATUS_HALFTIME
+401920241,2026-12-12T18:00Z,2026-12-12,160,New Hampshire Wildcats,low,America East,159,Dartmouth Big Green,low,Ivy League,0,0,STATUS_HALFTIME
+401919813,2026-12-12T18:00Z,2026-12-12,112358,Long Island University Sharks,low,Northeast,163,Princeton Tigers,low,Ivy League,0,0,STATUS_IN_PROGRESS
+401911398,2026-12-12T18:00Z,2026-12-12,2241,Gardner-Webb Runnin' Bulldogs,low,Big South,2097,Campbell Fighting Camels,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
+401911052,2026-12-12T18:00Z,2026-12-12,2272,High Point Panthers,low,Big South,193,Miami (OH) RedHawks,mid,Mid-American,1,1,STATUS_HALFTIME
+401916309,2026-12-12T18:30Z,2026-12-12,2567,SMU Mustangs,power6,Atlantic Coast,135,Minnesota Golden Gophers,power6,Big Ten,1,1,STATUS_IN_PROGRESS
 401921888,2026-12-12T19:00Z,2026-12-12,356,Illinois Fighting Illini,power6,Big Ten,213,Penn State Nittany Lions,power6,Big Ten,0,1,STATUS_SCHEDULED
 401924813,2026-12-12T19:00Z,2026-12-12,127,Michigan State Spartans,power6,Big Ten,2771,Merrimack Warriors,low,Metro,0,1,STATUS_SCHEDULED
 401917908,2026-12-12T19:00Z,2026-12-12,238,Vanderbilt Commodores,power6,Southeastern,2698,West Georgia Wolves,low,United Athletic,0,1,STATUS_SCHEDULED
