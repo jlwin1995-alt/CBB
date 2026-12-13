@@ -1,6 +1,6 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401920432,2026-12-13T17:00Z,2026-12-13,258,Virginia Cavaliers,power6,Atlantic Coast,2717,Western Carolina Catamounts,low,Southern,0,1,STATUS_SCHEDULED
-401922214,2026-12-13T17:00Z,2026-12-13,526,Florida Gulf Coast Eagles,low,Atlantic Sun,2016,Alcorn State Braves,low,Southwestern Athletic,0,0,STATUS_SCHEDULED
+401920432,2026-12-13T17:00Z,2026-12-13,258,Virginia Cavaliers,power6,Atlantic Coast,2717,Western Carolina Catamounts,low,Southern,0,1,STATUS_IN_PROGRESS
+401922214,2026-12-13T17:00Z,2026-12-13,526,Florida Gulf Coast Eagles,low,Atlantic Sun,2016,Alcorn State Braves,low,Southwestern Athletic,0,0,STATUS_IN_PROGRESS
 401921246,2026-12-13T18:00Z,2026-12-13,2697,West Florida Argonauts,low,Atlantic Sun,2426,Navy Midshipmen,low,Patriot League,0,0,STATUS_SCHEDULED
 401920386,2026-12-13T18:00Z,2026-12-13,259,Virginia Tech Hokies,power6,Atlantic Coast,2515,Radford Highlanders,low,Big South,0,1,STATUS_SCHEDULED
 401918983,2026-12-13T18:00Z,2026-12-13,2026,App State Mountaineers,mid,Sun Belt,151,East Carolina Pirates,mid,American,0,1,STATUS_SCHEDULED
