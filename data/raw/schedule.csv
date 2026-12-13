@@ -1,23 +1,16 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401925824,2026-12-13T20:00Z,2026-12-13,2429,Charlotte 49ers,mid,American,2304,Johnson C. Smith Golden Bulls,low,,0,1,STATUS_IN_PROGRESS
-401925053,2026-12-13T20:00Z,2026-12-13,2755,Grambling Tigers,low,Southwestern Athletic,2443,LSU New Orleans Privateers,low,Southland,0,0,STATUS_IN_PROGRESS
-401921769,2026-12-13T20:00Z,2026-12-13,277,West Virginia Mountaineers,power6,Big 12,2154,Coppin State Eagles,low,Mid-Eastern Athletic,0,1,STATUS_IN_PROGRESS
-401917972,2026-12-13T20:00Z,2026-12-13,254,Utah Utes,power6,Big 12,2000,Abilene Christian Wildcats,low,United Athletic,0,1,STATUS_IN_PROGRESS
-401921705,2026-12-13T20:30Z,2026-12-13,248,Houston Cougars,power6,Big 12,99,LSU Tigers,power6,Southeastern,1,1,STATUS_IN_PROGRESS
-401928846,2026-12-13T21:00Z,2026-12-13,195,Ohio Bobcats,mid,Mid-American,134939,Kent State Tuscarawas Golden Eagles,low,,0,1,STATUS_HALFTIME
-401928805,2026-12-13T21:00Z,2026-12-13,2174,Detroit Mercy Titans,low,Horizon League,128438,Cleary University Cougars,low,,0,0,STATUS_HALFTIME
-401926149,2026-12-13T21:00Z,2026-12-13,2565,SIU Edwardsville Cougars,low,Ohio Valley,2880,Missouri Baptist Spartans,low,,0,0,STATUS_HALFTIME
+401928846,2026-12-13T21:00Z,2026-12-13,195,Ohio Bobcats,mid,Mid-American,134939,Kent State Tuscarawas Golden Eagles,low,,0,1,STATUS_IN_PROGRESS
 401920873,2026-12-13T21:00Z,2026-12-13,2885,NJIT Highlanders,low,America East,2182,Drexel Dragons,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
-401920801,2026-12-13T21:00Z,2026-12-13,2,Auburn Tigers,power6,Southeastern,2011,Alabama State Hornets,low,Southwestern Athletic,0,1,STATUS_HALFTIME
-401920712,2026-12-13T21:00Z,2026-12-13,2198,Eastern Kentucky Colonels,low,United Athletic,288,Lipscomb Bisons,low,Atlantic Sun,0,0,STATUS_HALFTIME
+401920801,2026-12-13T21:00Z,2026-12-13,2,Auburn Tigers,power6,Southeastern,2011,Alabama State Hornets,low,Southwestern Athletic,0,1,STATUS_IN_PROGRESS
+401920712,2026-12-13T21:00Z,2026-12-13,2198,Eastern Kentucky Colonels,low,United Athletic,288,Lipscomb Bisons,low,Atlantic Sun,0,0,STATUS_IN_PROGRESS
 401920698,2026-12-13T21:00Z,2026-12-13,261,Vermont Catamounts,low,America East,111,Northeastern Huskies,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
 401917572,2026-12-13T21:00Z,2026-12-13,2501,Portland Pilots,mid,West Coast,331,Eastern Washington Eagles,low,Big Sky,0,1,STATUS_IN_PROGRESS
-401921421,2026-12-13T21:30Z,2026-12-13,249,North Texas Mean Green,mid,American,326,Texas State Bobcats,power6,Pac-12,1,1,STATUS_IN_PROGRESS
-401929360,2026-12-13T22:00Z,2026-12-13,8,Arkansas Razorbacks,power6,Southeastern,250,UT Arlington Mavericks,low,United Athletic,0,1,STATUS_SCHEDULED
-401927376,2026-12-13T22:00Z,2026-12-13,2287,Illinois State Redbirds,mid,Missouri Valley,2449,North Dakota State Bison,low,Summit League,0,1,STATUS_SCHEDULED
-401921270,2026-12-13T22:00Z,2026-12-13,2352,Loyola Maryland Greyhounds,low,Patriot League,2115,Central Connecticut Blue Devils,low,Northeast,0,0,STATUS_SCHEDULED
-401920352,2026-12-13T22:00Z,2026-12-13,16,Sacramento State Hornets,mid,Big West,2492,Pepperdine Waves,mid,West Coast,0,1,STATUS_SCHEDULED
-401919789,2026-12-13T22:00Z,2026-12-13,2217,Fairfield Stags,low,Metro,2330,Le Moyne Dolphins,low,Northeast,0,0,STATUS_SCHEDULED
+401921421,2026-12-13T21:30Z,2026-12-13,249,North Texas Mean Green,mid,American,326,Texas State Bobcats,power6,Pac-12,1,1,STATUS_HALFTIME
+401929360,2026-12-13T22:00Z,2026-12-13,8,Arkansas Razorbacks,power6,Southeastern,250,UT Arlington Mavericks,low,United Athletic,0,1,STATUS_HALFTIME
+401927376,2026-12-13T22:00Z,2026-12-13,2287,Illinois State Redbirds,mid,Missouri Valley,2449,North Dakota State Bison,low,Summit League,0,1,STATUS_HALFTIME
+401921270,2026-12-13T22:00Z,2026-12-13,2352,Loyola Maryland Greyhounds,low,Patriot League,2115,Central Connecticut Blue Devils,low,Northeast,0,0,STATUS_HALFTIME
+401920352,2026-12-13T22:00Z,2026-12-13,16,Sacramento State Hornets,mid,Big West,2492,Pepperdine Waves,mid,West Coast,0,1,STATUS_IN_PROGRESS
+401919789,2026-12-13T22:00Z,2026-12-13,2217,Fairfield Stags,low,Metro,2330,Le Moyne Dolphins,low,Northeast,0,0,STATUS_HALFTIME
 401920729,2026-12-13T23:00Z,2026-12-13,2294,Iowa Hawkeyes,power6,Big Ten,2710,Western Illinois Leathernecks,low,Ohio Valley,0,1,STATUS_SCHEDULED
 401909779,2026-12-13T23:00Z,2026-12-13,66,Iowa State Cyclones,power6,Big 12,2428,North Carolina Central Eagles,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
 401917571,2026-12-14T00:00Z,2026-12-13,2377,McNeese Cowboys,low,Southland,2351,Loyola Marymount Lions,mid,West Coast,1,1,STATUS_SCHEDULED
