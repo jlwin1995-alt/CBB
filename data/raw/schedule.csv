@@ -1,5 +1,4 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401919833,2026-12-14T17:00Z,2026-12-14,2385,Mercyhurst Lakers,low,Northeast,111943,Mount Aloysius Mounties,low,,0,0,STATUS_IN_PROGRESS
 401926860,2026-12-15T00:00Z,2026-12-14,47,Howard Bison,low,Mid-Eastern Athletic,119,Towson Tigers,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
 401926737,2026-12-15T00:00Z,2026-12-14,2630,UT Martin Skyhawks,low,Ohio Valley,2466,Northwestern State Demons,low,Southland,0,0,STATUS_SCHEDULED
 401921750,2026-12-15T00:00Z,2026-12-14,2132,Cincinnati Bearcats,power6,Big 12,56,Stetson Hatters,low,Atlantic Sun,0,1,STATUS_SCHEDULED
