@@ -1,6 +1,5 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401926121,2026-12-15T22:00Z,2026-12-15,2504,Prairie View A&M Panthers,low,Southwestern Athletic,2637,Texas College Steers,low,,0,0,STATUS_IN_PROGRESS
-401924885,2026-12-15T22:00Z,2026-12-15,2405,Monmouth Hawks,mid,Coastal Athletic Association,2561,Siena Saints,low,Metro,0,1,STATUS_HALFTIME
+401924885,2026-12-15T22:00Z,2026-12-15,2405,Monmouth Hawks,mid,Coastal Athletic Association,2561,Siena Saints,low,Metro,0,1,STATUS_IN_PROGRESS
 401920968,2026-12-15T22:00Z,2026-12-15,2413,Morehead State Eagles,low,Ohio Valley,2453,North Alabama Lions,low,United Athletic,0,0,STATUS_IN_PROGRESS
 401916322,2026-12-15T23:00Z,2026-12-15,194,Ohio State Buckeyes,power6,Big Ten,2619,Stony Brook Seawolves,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
 401909570,2026-12-16T00:00Z,2026-12-15,150,Duke Blue Devils,power6,Atlantic Coast,2097,Campbell Fighting Camels,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
