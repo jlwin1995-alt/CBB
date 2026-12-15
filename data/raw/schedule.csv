@@ -1,7 +1,4 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401929361,2026-12-15T17:00Z,2026-12-15,250,UT Arlington Mavericks,low,United Athletic,2326,LeTourneau Yellow Jackets,low,,0,0,STATUS_IN_PROGRESS
-401928349,2026-12-15T17:00Z,2026-12-15,2506,Presbyterian Blue Hose,low,Big South,2019,Allen Yellow Jackets,low,,0,0,STATUS_HALFTIME
-401926119,2026-12-15T17:00Z,2026-12-15,2535,Samford Bulldogs,low,Southern,2081,Bryan Lions,low,,0,0,STATUS_IN_PROGRESS
 401926121,2026-12-15T22:00Z,2026-12-15,2504,Prairie View A&M Panthers,low,Southwestern Athletic,2637,Texas College Steers,low,,0,0,STATUS_SCHEDULED
 401924885,2026-12-15T22:00Z,2026-12-15,2405,Monmouth Hawks,mid,Coastal Athletic Association,2561,Siena Saints,low,Metro,0,1,STATUS_SCHEDULED
 401920968,2026-12-15T22:00Z,2026-12-15,2413,Morehead State Eagles,low,Ohio Valley,2453,North Alabama Lions,low,United Athletic,0,0,STATUS_SCHEDULED
