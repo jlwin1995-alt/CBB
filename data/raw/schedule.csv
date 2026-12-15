@@ -1,8 +1,7 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401919854,2026-12-15T16:00Z,2026-12-15,284,Stonehill Skyhawks,low,Northeast,2517,Regis College Pride,low,,0,0,STATUS_HALFTIME
-401929361,2026-12-15T17:00Z,2026-12-15,250,UT Arlington Mavericks,low,United Athletic,2326,LeTourneau Yellow Jackets,low,,0,0,STATUS_SCHEDULED
-401928349,2026-12-15T17:00Z,2026-12-15,2506,Presbyterian Blue Hose,low,Big South,2019,Allen Yellow Jackets,low,,0,0,STATUS_SCHEDULED
-401926119,2026-12-15T17:00Z,2026-12-15,2535,Samford Bulldogs,low,Southern,2081,Bryan Lions,low,,0,0,STATUS_SCHEDULED
+401929361,2026-12-15T17:00Z,2026-12-15,250,UT Arlington Mavericks,low,United Athletic,2326,LeTourneau Yellow Jackets,low,,0,0,STATUS_IN_PROGRESS
+401928349,2026-12-15T17:00Z,2026-12-15,2506,Presbyterian Blue Hose,low,Big South,2019,Allen Yellow Jackets,low,,0,0,STATUS_HALFTIME
+401926119,2026-12-15T17:00Z,2026-12-15,2535,Samford Bulldogs,low,Southern,2081,Bryan Lions,low,,0,0,STATUS_IN_PROGRESS
 401926121,2026-12-15T22:00Z,2026-12-15,2504,Prairie View A&M Panthers,low,Southwestern Athletic,2637,Texas College Steers,low,,0,0,STATUS_SCHEDULED
 401924885,2026-12-15T22:00Z,2026-12-15,2405,Monmouth Hawks,mid,Coastal Athletic Association,2561,Siena Saints,low,Metro,0,1,STATUS_SCHEDULED
 401920968,2026-12-15T22:00Z,2026-12-15,2413,Morehead State Eagles,low,Ohio Valley,2453,North Alabama Lions,low,United Athletic,0,0,STATUS_SCHEDULED
@@ -36,11 +35,11 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401916300,2026-12-16T01:00Z,2026-12-15,120,Maryland Terrapins,power6,Big Ten,2415,Morgan State Bears,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
 401911258,2026-12-16T01:00Z,2026-12-15,139,Saint Louis Billikens,mid,Atlantic 10,50,Florida A&M Rattlers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
 401909499,2026-12-16T01:00Z,2026-12-15,156,Creighton Bluejays,power6,Big East,116,Mount St. Mary's Mountaineers,low,Metro,0,1,STATUS_SCHEDULED
-401917575,2026-12-16T01:30Z,2026-12-15,166,New Mexico State Aggies,mid,Conference USA,279,Pacific Tigers,mid,West Coast,0,1,STATUS_SCHEDULED
 401928798,2026-12-16T01:45Z,2026-12-15,2437,Omaha Mavericks,low,Summit League,2534,Sam Houston Bearkats,mid,Conference USA,0,1,STATUS_SCHEDULED
 401921744,2026-12-16T02:00Z,2026-12-15,252,BYU Cougars,power6,Big 12,2692,Weber State Wildcats,low,Big Sky,0,1,STATUS_SCHEDULED
 401924900,2026-12-16T02:00Z,2026-12-15,167,New Mexico Lobos,mid,Mountain West,2382,Mercer Bears,low,Southern,0,1,STATUS_SCHEDULED
 401918080,2026-12-16T02:00Z,2026-12-15,2579,South Carolina Gamecocks,power6,Southeastern,228,Clemson Tigers,power6,Atlantic Coast,0,1,STATUS_SCHEDULED
+401917575,2026-12-16T02:00Z,2026-12-15,166,New Mexico State Aggies,mid,Conference USA,279,Pacific Tigers,mid,West Coast,0,1,STATUS_SCHEDULED
 401909767,2026-12-16T02:00Z,2026-12-15,38,Colorado Buffaloes,power6,Big 12,13,Cal Poly Mustangs,mid,Big West,0,1,STATUS_SCHEDULED
 401909734,2026-12-16T02:00Z,2026-12-15,154,Wake Forest Demon Deacons,power6,Atlantic Coast,2241,Gardner-Webb Runnin' Bulldogs,low,Big South,0,1,STATUS_SCHEDULED
 401917574,2026-12-16T03:00Z,2026-12-15,2547,Seattle U Redhawks,mid,West Coast,2046,Austin Peay Governors,low,United Athletic,0,1,STATUS_SCHEDULED
