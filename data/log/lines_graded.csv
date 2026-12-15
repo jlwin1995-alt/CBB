@@ -4742,3 +4742,30 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-13,401921890,Washington Huskies,UCLA Bruins,prizepicks,player_rebounds,Trent Perry,3.5,-137,-137.0,2026-12-13T22:50:52+00:00,4.0,34.0,over,4.0,10,3.5,0.0,over,3.5,1,0.0
 2026-12-13,401921890,Washington Huskies,UCLA Bruins,prizepicks,player_points,Xavier Booker,11.5,-137,-137.0,2026-12-13T22:50:52+00:00,13.0,28.0,over,11.71,7,9.25,-2.25,under,11.5,2,0.0
 2026-12-13,401921890,Washington Huskies,UCLA Bruins,prizepicks,player_points_rebounds_assists,Xavier Booker,17.5,-137,-137.0,2026-12-13T22:50:52+00:00,17.0,28.0,under,18.29,7,14.57,-2.93,under,,0,
+2026-12-14,401921730,Stanford Cardinal,Northern Colorado Bears,prizepicks,player_points,Julius Price,16.5,-137,-137.0,2026-12-14T23:51:07+00:00,21.0,32.0,over,16.36,11,15.43,-1.07,under,,0,
+2026-12-14,401921737,Oregon St Beavers,Arizona St Sun Devils,prizepicks,player_points,Dillan Shaw,14.0,-137,-137.0,2026-12-14T23:51:04+00:00,10.0,38.0,under,12.6,10,12.14,-1.86,under,13.5,3,0.5
+2026-12-14,401921737,Oregon St Beavers,Arizona St Sun Devils,prizepicks,player_points_rebounds_assists,Dillan Shaw,24.5,-137,-137.0,2026-12-14T23:51:04+00:00,28.0,38.0,over,24.4,10,22.21,-2.29,under,,0,
+2026-12-14,401921737,Oregon St Beavers,Arizona St Sun Devils,prizepicks,player_rebounds,Dillan Shaw,8.5,-137,-137.0,2026-12-14T22:42:51+00:00,13.0,38.0,over,9.7,10,7.77,-0.73,under,8.5,3,0.0
+2026-12-14,401921737,Oregon St Beavers,Arizona St Sun Devils,prizepicks,player_points,Josiah Lake II,13.5,-137,-137.0,2026-12-14T23:51:04+00:00,20.0,29.0,over,15.36,11,13.63,0.13,over,,0,
+2026-12-14,401921737,Oregon St Beavers,Arizona St Sun Devils,prizepicks,player_points_rebounds_assists,Josiah Lake II,20.5,-137,-137.0,2026-12-14T23:51:04+00:00,24.0,29.0,over,24.36,11,21.98,1.48,over,,0,
+2026-12-14,401921737,Oregon St Beavers,Arizona St Sun Devils,prizepicks,player_rebounds,Josiah Lake II,3.5,-137,-137.0,2026-12-14T23:51:04+00:00,3.0,29.0,under,3.82,11,3.94,0.44,over,,0,
+2026-12-14,401921737,Oregon St Beavers,Arizona St Sun Devils,prizepicks,player_points,Paulius Murauskas,24.5,-137,-137.0,2026-12-14T23:51:04+00:00,25.0,37.0,over,26.4,10,23.92,-0.58,under,23.5,3,1.0
+2026-12-14,401921737,Oregon St Beavers,Arizona St Sun Devils,prizepicks,player_points_rebounds_assists,Paulius Murauskas,34.5,-137,-137.0,2026-12-14T23:51:04+00:00,39.0,37.0,over,38.8,10,36.07,1.57,over,,0,
+2026-12-14,401921737,Oregon St Beavers,Arizona St Sun Devils,prizepicks,player_rebounds,Paulius Murauskas,9.0,-137,-137.0,2026-12-14T23:51:04+00:00,8.0,37.0,under,9.6,10,9.47,0.47,over,9.5,3,-0.5
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points,Adlan Elamin,6.5,-137,-137.0,2026-12-14T23:51:07+00:00,2.0,9.0,under,4.8,10,4.19,-2.31,under,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points_rebounds_assists,Adlan Elamin,10.5,-137,-137.0,2026-12-14T23:51:07+00:00,4.0,9.0,under,7.2,10,6.72,-3.78,under,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_threes,Adlan Elamin,0.5,-137,-137.0,2026-12-14T23:51:07+00:00,0.0,9.0,under,0.4,10,0.45,-0.05,under,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_assists,Elijah Perryman,5.5,-137,-137.0,2026-12-14T23:51:07+00:00,8.0,23.0,over,4.5,10,4.38,-1.12,under,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points,Elijah Perryman,5.5,-137,-137.0,2026-12-14T23:51:07+00:00,2.0,23.0,under,4.9,10,6.57,1.07,over,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points_rebounds_assists,Elijah Perryman,12.5,-137,-137.0,2026-12-14T23:51:07+00:00,11.0,23.0,under,10.9,10,13.03,0.53,over,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_rebounds,Elijah Perryman,1.5,-137,-137.0,2026-12-14T23:51:07+00:00,1.0,23.0,under,1.5,10,2.08,0.58,over,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points,Eric Mahaffey,4.5,-137,-137.0,2026-12-14T23:51:07+00:00,3.0,10.0,under,4.4,10,5.3,0.8,over,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points_rebounds_assists,Eric Mahaffey,9.5,-137,-137.0,2026-12-14T23:51:07+00:00,7.0,10.0,under,8.3,10,9.67,0.17,over,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points,MJ Collins Jr.,10.5,-137,-137.0,2026-12-14T23:51:07+00:00,19.0,28.0,over,11.6,10,14.91,4.41,over,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points_rebounds_assists,MJ Collins Jr.,15.5,-137,-137.0,2026-12-14T23:51:07+00:00,38.0,28.0,over,16.1,10,19.14,3.64,over,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points,Myles Colvin,6.5,-137,-137.0,2026-12-14T23:51:07+00:00,15.0,19.0,over,7.6,10,7.7,1.2,over,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_assists,Tylen Riley,3.5,-137,-137.0,2026-12-14T23:51:07+00:00,1.0,20.0,under,3.22,9,3.08,-0.42,under,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points,Tylen Riley,10.5,-137,-137.0,2026-12-14T23:51:07+00:00,10.0,20.0,under,11.89,9,11.08,0.58,over,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points_rebounds_assists,Tylen Riley,16.5,-137,-137.0,2026-12-14T23:51:07+00:00,12.0,20.0,under,17.44,9,16.78,0.28,over,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points,Tyler Tejada,16.5,-137,-137.0,2026-12-14T23:51:07+00:00,12.0,34.0,under,16.1,10,16.65,0.15,over,,0,
+2026-12-14,401921750,Cincinnati Bearcats,Stetson Hatters,prizepicks,player_points_rebounds_assists,Tyler Tejada,24.5,-137,-137.0,2026-12-14T23:51:07+00:00,19.0,34.0,under,23.0,10,23.11,-1.39,under,,0,
