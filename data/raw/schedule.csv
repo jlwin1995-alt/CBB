@@ -4,7 +4,6 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401921101,2026-12-16T17:00Z,2026-12-16,242,Rice Owls,mid,American,128256,College of Biblical Studies Ambassadors,low,,0,1,STATUS_SCHEDULED
 401924708,2026-12-16T23:00Z,2026-12-16,171,Columbia Lions,low,Ivy League,2450,Norfolk State Spartans,low,Mid-Eastern Athletic,0,0,STATUS_SCHEDULED
 401923450,2026-12-16T23:00Z,2026-12-16,2349,UMass Lowell River Hawks,low,America East,524,Fisher Eagles,low,,0,0,STATUS_SCHEDULED
-401922256,2026-12-16T23:00Z,2026-12-16,2697,West Florida Argonauts,low,Atlantic Sun,2011,Alabama State Hornets,low,Southwestern Athletic,0,0,STATUS_SCHEDULED
 401906788,2026-12-16T23:00Z,2026-12-16,61,Georgia Bulldogs,power6,Southeastern,2698,West Georgia Wolves,low,United Athletic,0,1,STATUS_SCHEDULED
 401926136,2026-12-16T23:30Z,2026-12-16,164,Rutgers Scarlet Knights,power6,Big Ten,2612,Saint Peter's Peacocks,low,Metro,0,1,STATUS_SCHEDULED
 401926115,2026-12-16T23:30Z,2026-12-16,231,Furman Paladins,low,Southern,2632,Tennessee Wesleyan Bulldogs,low,,0,0,STATUS_SCHEDULED
@@ -17,6 +16,7 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401928816,2026-12-17T00:00Z,2026-12-16,2649,Toledo Rockets,mid,Mid-American,2473,Oakland Golden Grizzlies,low,Horizon League,0,1,STATUS_SCHEDULED
 401926828,2026-12-17T00:00Z,2026-12-16,2261,Hampton Pirates,mid,Coastal Athletic Association,108806,Mid Atlantic Christian Mustangs,low,,0,1,STATUS_SCHEDULED
 401926163,2026-12-17T00:00Z,2026-12-16,2643,The Citadel Bulldogs,low,Southern,2648,Toccoa Falls Eagles,low,,0,0,STATUS_SCHEDULED
+401922256,2026-12-17T00:00Z,2026-12-16,2697,West Florida Argonauts,low,Atlantic Sun,2011,Alabama State Hornets,low,Southwestern Athletic,0,0,STATUS_SCHEDULED
 401922243,2026-12-17T00:00Z,2026-12-16,2750,Wright State Raiders,low,Horizon League,56,Stetson Hatters,low,Atlantic Sun,0,0,STATUS_SCHEDULED
 401922236,2026-12-17T00:00Z,2026-12-16,2511,Queens University Royals,low,,2427,UNC Asheville Bulldogs,low,Big South,0,0,STATUS_SCHEDULED
 401921758,2026-12-17T00:00Z,2026-12-16,2116,UCF Knights,power6,Big 12,2229,Florida International Panthers,mid,Conference USA,0,1,STATUS_SCHEDULED
