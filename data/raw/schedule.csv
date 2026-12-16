@@ -1,7 +1,4 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401928400,2026-12-16T17:00Z,2026-12-16,2029,Arkansas-Pine Bluff Golden Lions,low,Southwestern Athletic,3120,Ecclesia Royals,low,,0,0,STATUS_IN_PROGRESS
-401926786,2026-12-16T17:00Z,2026-12-16,55,Jacksonville State Gamecocks,mid,Conference USA,2890,Reinhardt Eagles,low,,0,1,STATUS_HALFTIME
-401921101,2026-12-16T17:00Z,2026-12-16,242,Rice Owls,mid,American,128256,College of Biblical Studies Ambassadors,low,,0,1,STATUS_IN_PROGRESS
 401924708,2026-12-16T23:00Z,2026-12-16,171,Columbia Lions,low,Ivy League,2450,Norfolk State Spartans,low,Mid-Eastern Athletic,0,0,STATUS_SCHEDULED
 401923450,2026-12-16T23:00Z,2026-12-16,2349,UMass Lowell River Hawks,low,America East,524,Fisher Eagles,low,,0,0,STATUS_SCHEDULED
 401906788,2026-12-16T23:00Z,2026-12-16,61,Georgia Bulldogs,power6,Southeastern,2698,West Georgia Wolves,low,United Athletic,0,1,STATUS_SCHEDULED
