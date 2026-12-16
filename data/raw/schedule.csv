@@ -1,13 +1,13 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401924708,2026-12-16T23:00Z,2026-12-16,171,Columbia Lions,low,Ivy League,2450,Norfolk State Spartans,low,Mid-Eastern Athletic,0,0,STATUS_SCHEDULED
-401923450,2026-12-16T23:00Z,2026-12-16,2349,UMass Lowell River Hawks,low,America East,524,Fisher Eagles,low,,0,0,STATUS_SCHEDULED
-401906788,2026-12-16T23:00Z,2026-12-16,61,Georgia Bulldogs,power6,Southeastern,2698,West Georgia Wolves,low,United Athletic,0,1,STATUS_SCHEDULED
-401926136,2026-12-16T23:30Z,2026-12-16,164,Rutgers Scarlet Knights,power6,Big Ten,2612,Saint Peter's Peacocks,low,Metro,0,1,STATUS_SCHEDULED
-401926115,2026-12-16T23:30Z,2026-12-16,231,Furman Paladins,low,Southern,2632,Tennessee Wesleyan Bulldogs,low,,0,0,STATUS_SCHEDULED
-401920242,2026-12-16T23:30Z,2026-12-16,218,Temple Owls,mid,American,159,Dartmouth Big Green,low,Ivy League,0,1,STATUS_SCHEDULED
-401917180,2026-12-16T23:30Z,2026-12-16,213,Penn State Nittany Lions,power6,Big Ten,2630,UT Martin Skyhawks,low,Ohio Valley,0,1,STATUS_SCHEDULED
-401911053,2026-12-16T23:30Z,2026-12-16,2084,Buffalo Bulls,mid,Mid-American,2006,Akron Zips,mid,Mid-American,0,1,STATUS_SCHEDULED
-401909521,2026-12-16T23:30Z,2026-12-16,46,Georgetown Hoyas,power6,Big East,2529,Sacred Heart Pioneers,low,Metro,0,1,STATUS_SCHEDULED
+401924708,2026-12-16T23:00Z,2026-12-16,171,Columbia Lions,low,Ivy League,2450,Norfolk State Spartans,low,Mid-Eastern Athletic,0,0,STATUS_HALFTIME
+401923450,2026-12-16T23:00Z,2026-12-16,2349,UMass Lowell River Hawks,low,America East,524,Fisher Eagles,low,,0,0,STATUS_HALFTIME
+401906788,2026-12-16T23:00Z,2026-12-16,61,Georgia Bulldogs,power6,Southeastern,2698,West Georgia Wolves,low,United Athletic,0,1,STATUS_IN_PROGRESS
+401926136,2026-12-16T23:30Z,2026-12-16,164,Rutgers Scarlet Knights,power6,Big Ten,2612,Saint Peter's Peacocks,low,Metro,0,1,STATUS_IN_PROGRESS
+401926115,2026-12-16T23:30Z,2026-12-16,231,Furman Paladins,low,Southern,2632,Tennessee Wesleyan Bulldogs,low,,0,0,STATUS_IN_PROGRESS
+401920242,2026-12-16T23:30Z,2026-12-16,218,Temple Owls,mid,American,159,Dartmouth Big Green,low,Ivy League,0,1,STATUS_IN_PROGRESS
+401917180,2026-12-16T23:30Z,2026-12-16,213,Penn State Nittany Lions,power6,Big Ten,2630,UT Martin Skyhawks,low,Ohio Valley,0,1,STATUS_IN_PROGRESS
+401911053,2026-12-16T23:30Z,2026-12-16,2084,Buffalo Bulls,mid,Mid-American,2006,Akron Zips,mid,Mid-American,0,1,STATUS_IN_PROGRESS
+401909521,2026-12-16T23:30Z,2026-12-16,46,Georgetown Hoyas,power6,Big East,2529,Sacred Heart Pioneers,low,Metro,0,1,STATUS_IN_PROGRESS
 401921725,2026-12-17T00:00Z,2026-12-16,2390,Miami Hurricanes,power6,Atlantic Coast,2016,Alcorn State Braves,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
 401921770,2026-12-17T00:00Z,2026-12-16,277,West Virginia Mountaineers,power6,Big 12,2464,Northern Arizona Lumberjacks,low,Big Sky,0,1,STATUS_SCHEDULED
 401928816,2026-12-17T00:00Z,2026-12-16,2649,Toledo Rockets,mid,Mid-American,2473,Oakland Golden Grizzlies,low,Horizon League,0,1,STATUS_SCHEDULED
