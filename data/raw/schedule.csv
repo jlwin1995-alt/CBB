@@ -1,5 +1,5 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401921179,2026-12-17T19:00Z,2026-12-17,85,IU Indianapolis Jaguars,low,Horizon League,546,Judson Eagles,low,,0,0,STATUS_SCHEDULED
+401921179,2026-12-17T19:00Z,2026-12-17,85,IU Indianapolis Jaguars,low,Horizon League,546,Judson Eagles,low,,0,0,STATUS_IN_PROGRESS
 401922513,2026-12-17T23:00Z,2026-12-17,93,Murray State Racers,mid,Missouri Valley,2287,Illinois State Redbirds,mid,Missouri Valley,0,1,STATUS_SCHEDULED
 401920927,2026-12-18T00:00Z,2026-12-17,158,Nebraska Cornhuskers,power6,Big Ten,116,Mount St. Mary's Mountaineers,low,Metro,0,1,STATUS_SCHEDULED
 401920813,2026-12-18T00:00Z,2026-12-17,245,Texas A&M Aggies,power6,Southeastern,107,Holy Cross Crusaders,low,Patriot League,0,1,STATUS_SCHEDULED
