@@ -4897,6 +4897,30 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_assists,Sonny Wilson,6.5,-137,-137.0,2026-12-16T22:51:09+00:00,5.0,38.0,under,6.64,11,5.55,-0.95,under,6.5,3,0.0
 2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points,Sonny Wilson,17.0,-137,-137.0,2026-12-16T22:51:09+00:00,18.0,38.0,over,16.27,11,18.75,1.75,over,17.5,3,-0.5
 2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points_rebounds_assists,Sonny Wilson,27.5,-137,-137.0,2026-12-16T22:51:09+00:00,27.0,38.0,under,25.73,11,28.25,0.75,over,,0,
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points,Austin Goosby,7.5,-137,-137.0,2026-12-17T01:21:00+00:00,7.0,33.0,under,6.64,11,8.42,0.92,over,7.5,1,0.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points_rebounds_assists,Austin Goosby,16.5,-137,-137.0,2026-12-17T01:21:00+00:00,19.0,33.0,over,15.55,11,17.22,0.72,over,,0,
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points,David Punch,11.5,-137,-137.0,2026-12-17T01:21:00+00:00,9.0,27.0,under,11.64,11,14.05,2.55,over,11.5,1,0.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points_rebounds_assists,David Punch,21.5,-137,-137.0,2026-12-17T01:21:00+00:00,15.0,27.0,under,20.36,11,23.1,1.6,over,,0,
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_rebounds,David Punch,8.0,-137,-137.0,2026-12-17T01:21:00+00:00,5.0,27.0,under,6.82,11,7.05,-0.95,under,8.5,1,-0.5
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_assists,Elyjah Freeman,1.5,-137,-137.0,2026-12-17T01:21:00+00:00,4.0,30.0,over,1.55,11,1.5,0.0,over,1.5,1,0.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points,Elyjah Freeman,10.5,-137,-137.0,2026-12-17T01:21:00+00:00,11.0,30.0,over,10.55,11,10.4,-0.1,under,10.5,1,0.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points_rebounds_assists,Elyjah Freeman,17.5,-137,-137.0,2026-12-17T01:21:00+00:00,20.0,30.0,over,16.55,11,16.73,-0.77,under,,0,
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points,Isaiah Johnson,15.5,-137,-137.0,2026-12-17T01:21:00+00:00,4.0,35.0,under,14.91,11,16.77,1.27,over,16.5,3,-1.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points_rebounds_assists,Isaiah Johnson,23.5,-137,-137.0,2026-12-17T01:21:00+00:00,9.0,35.0,under,20.55,11,22.84,-0.66,under,,0,
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_assists,Jayden Reid,5.5,-137,-137.0,2026-12-17T01:21:00+00:00,3.0,33.0,under,5.55,11,6.2,0.7,over,5.5,3,0.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points,Jayden Reid,17.5,-137,-137.0,2026-12-17T01:21:00+00:00,12.0,33.0,under,21.45,11,17.87,0.37,over,17.5,3,0.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points_rebounds_assists,Jayden Reid,26.5,-137,-137.0,2026-12-17T01:21:00+00:00,15.0,33.0,under,30.64,11,27.05,0.55,over,,0,
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points,Luke Almodovar,14.0,-137,-137.0,2026-12-17T01:21:00+00:00,22.0,36.0,over,15.0,9,15.17,1.17,over,14.5,3,-0.5
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points_rebounds_assists,Luke Almodovar,17.5,-137,-137.0,2026-12-17T01:21:00+00:00,26.0,36.0,over,18.56,9,19.48,1.98,over,,0,
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points,Matas Vokietaitis,17.5,-137,-137.0,2026-12-17T01:21:00+00:00,27.0,30.0,over,18.64,11,17.41,-0.09,under,17.5,3,0.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points_rebounds_assists,Matas Vokietaitis,29.5,-137,-137.0,2026-12-17T01:21:00+00:00,40.0,30.0,over,28.64,11,26.08,-3.42,under,,0,
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_rebounds,Matas Vokietaitis,8.5,-137,-137.0,2026-12-17T01:21:00+00:00,13.0,30.0,over,9.18,11,7.93,-0.57,under,8.5,3,0.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points,Rihards Vavers,7.5,-137,-137.0,2026-12-16T22:51:09+00:00,14.0,21.0,over,9.55,11,10.9,3.4,over,8.5,1,-1.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points_rebounds_assists,Rihards Vavers,12.5,-137,-137.0,2026-12-17T01:21:00+00:00,21.0,21.0,over,15.91,11,16.42,3.92,over,,0,
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_rebounds,Rihards Vavers,3.5,-137,-137.0,2026-12-17T01:21:00+00:00,5.0,21.0,over,4.36,11,4.3,0.8,over,3.5,1,0.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points,Tylik Weeks,11.5,-137,-137.0,2026-12-17T01:21:00+00:00,18.0,38.0,over,13.45,11,16.39,4.89,over,12.5,1,-1.0
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_points_rebounds_assists,Tylik Weeks,17.5,-137,-137.0,2026-12-17T01:21:00+00:00,33.0,38.0,over,20.36,11,23.49,5.99,over,,0,
+2026-12-16,401906873,Texas Longhorns,Memphis Tigers,prizepicks,player_rebounds,Tylik Weeks,3.5,-137,-137.0,2026-12-17T01:21:00+00:00,12.0,38.0,over,3.91,11,4.64,1.14,over,3.5,1,0.0
 2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_points,Amarri Monroe,11.5,-137,-137.0,2026-12-16T23:50:50+00:00,23.0,18.0,over,10.3,10,13.08,1.58,over,,0,
 2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_points_rebounds_assists,Amarri Monroe,18.5,-137,-137.0,2026-12-16T23:50:50+00:00,26.0,18.0,over,15.7,10,20.68,2.18,over,,0,
 2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_rebounds,Amarri Monroe,5.5,-137,-137.0,2026-12-16T23:50:50+00:00,3.0,18.0,under,3.8,10,5.93,0.43,over,,0,
@@ -4905,6 +4929,25 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_points,Sadiq White Jr.,11.5,-137,-137.0,2026-12-16T23:50:50+00:00,16.0,25.0,over,11.3,10,9.81,-1.69,under,,0,
 2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_points_rebounds_assists,Sadiq White Jr.,20.5,-137,-137.0,2026-12-16T23:50:50+00:00,24.0,25.0,over,19.6,10,16.06,-4.44,under,,0,
 2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_rebounds,Sadiq White Jr.,7.5,-137,-137.0,2026-12-16T23:50:50+00:00,5.0,25.0,under,7.5,10,5.52,-1.98,under,,0,
+2026-12-16,401919834,Northwestern Wildcats,Mercyhurst Lakers,prizepicks,player_points,Angelo Ciaravino,10.5,-137,-137.0,2026-12-16T23:50:50+00:00,6.0,37.0,under,9.91,11,8.3,-2.2,under,,0,
+2026-12-16,401919834,Northwestern Wildcats,Mercyhurst Lakers,prizepicks,player_points_rebounds_assists,Angelo Ciaravino,17.5,-137,-137.0,2026-12-16T23:50:50+00:00,13.0,37.0,under,16.55,11,14.06,-3.44,under,,0,
+2026-12-16,401919834,Northwestern Wildcats,Mercyhurst Lakers,prizepicks,player_rebounds,Angelo Ciaravino,4.0,-137,-137.0,2026-12-16T23:50:50+00:00,7.0,37.0,over,4.82,11,4.14,0.14,over,,0,
+2026-12-16,401919834,Northwestern Wildcats,Mercyhurst Lakers,prizepicks,player_points,Jake West,18.5,-137,-137.0,2026-12-16T23:50:50+00:00,,,nomatch,,0,,,,,0,
+2026-12-16,401919834,Northwestern Wildcats,Mercyhurst Lakers,prizepicks,player_points_rebounds_assists,Jake West,26.5,-137,-137.0,2026-12-16T23:50:50+00:00,,,nomatch,,0,,,,,0,
+2026-12-16,401919834,Northwestern Wildcats,Mercyhurst Lakers,prizepicks,player_threes,Jake West,1.5,-137,-137.0,2026-12-16T23:50:50+00:00,,,nomatch,,0,,,,,0,
+2026-12-16,401919834,Northwestern Wildcats,Mercyhurst Lakers,prizepicks,player_points,LA Pratt,14.5,-137,-137.0,2026-12-16T23:50:50+00:00,25.0,45.0,over,14.82,11,12.38,-2.12,under,,0,
+2026-12-16,401919834,Northwestern Wildcats,Mercyhurst Lakers,prizepicks,player_points_rebounds_assists,LA Pratt,21.5,-137,-137.0,2026-12-16T23:50:50+00:00,31.0,45.0,over,21.09,11,17.79,-3.71,under,,0,
+2026-12-16,401926075,Oregon Ducks,Southern Jaguars,prizepicks,player_points,Andrew Meadow,13.5,-137,-137.0,2026-12-17T02:29:47+00:00,7.0,23.0,under,12.36,11,13.94,0.44,over,13.5,1,0.0
+2026-12-16,401926075,Oregon Ducks,Southern Jaguars,prizepicks,player_points_rebounds_assists,Andrew Meadow,17.5,-137,-137.0,2026-12-17T02:29:47+00:00,10.0,23.0,under,15.45,11,18.52,1.02,over,,0,
+2026-12-16,401926075,Oregon Ducks,Southern Jaguars,prizepicks,player_points,Dwayne Aristode,6.5,-137,-137.0,2026-12-17T02:29:47+00:00,9.0,20.0,over,5.89,9,5.68,-0.82,under,6.5,1,0.0
+2026-12-16,401926075,Oregon Ducks,Southern Jaguars,prizepicks,player_points_rebounds_assists,Dwayne Aristode,11.5,-137,-137.0,2026-12-17T02:29:47+00:00,15.0,20.0,over,9.78,9,9.51,-1.99,under,,0,
+2026-12-16,401926075,Oregon Ducks,Southern Jaguars,prizepicks,player_rebounds,Dwayne Aristode,3.5,-137,-137.0,2026-12-17T02:29:47+00:00,3.0,20.0,under,2.78,9,2.81,-0.69,under,,0,
+2026-12-16,401926075,Oregon Ducks,Southern Jaguars,prizepicks,player_points,Fred Payne,14.5,-137,-137.0,2026-12-17T02:29:47+00:00,18.0,27.0,over,13.73,11,14.65,0.15,over,15.5,1,-1.0
+2026-12-16,401926075,Oregon Ducks,Southern Jaguars,prizepicks,player_points_rebounds_assists,Fred Payne,21.5,-137,-137.0,2026-12-17T02:29:47+00:00,22.0,27.0,over,19.64,11,21.0,-0.5,under,,0,
+2026-12-16,401926075,Oregon Ducks,Southern Jaguars,prizepicks,player_points,Malique Ewin,14.0,-137,-137.0,2026-12-17T02:29:47+00:00,13.0,22.0,under,11.45,11,11.63,-2.37,under,13.5,1,0.5
+2026-12-16,401926075,Oregon Ducks,Southern Jaguars,prizepicks,player_points_rebounds_assists,Malique Ewin,24.5,-137,-137.0,2026-12-17T02:29:47+00:00,30.0,22.0,over,22.64,11,20.26,-4.24,under,,0,
+2026-12-16,401926075,Oregon Ducks,Southern Jaguars,prizepicks,player_rebounds,Malique Ewin,8.5,-137,-137.0,2026-12-17T02:29:47+00:00,13.0,22.0,over,8.55,11,6.89,-1.61,under,,0,
+2026-12-16,401926075,Oregon Ducks,Southern Jaguars,prizepicks,player_points_rebounds_assists,Tajh Ariza,12.5,-137,-137.0,2026-12-17T02:29:47+00:00,12.0,22.0,under,10.18,11,11.93,-0.57,under,,0,
 2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_rebounds,Darren Buchanan Jr.,5.5,-137,-137.0,2026-12-16T22:51:24+00:00,5.0,22.0,under,5.0,10,4.45,-1.05,under,6.5,1,-1.0
 2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_points,Lino Mark,12.5,-137,-137.0,2026-12-16T22:51:24+00:00,,,nomatch,,0,,,,13.5,1,-1.0
 2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_points_rebounds_assists,Lino Mark,20.5,-137,-137.0,2026-12-16T22:51:24+00:00,,,nomatch,,0,,,,,0,
