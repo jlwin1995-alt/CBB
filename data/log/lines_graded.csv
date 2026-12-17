@@ -4878,3 +4878,39 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-15,401920802,Auburn Tigers,Middle Tennessee Blue Raiders,prizepicks,player_points,Tahaad Pettiford,14.5,-137,-137.0,2026-12-15T23:51:07+00:00,15.0,24.0,over,15.0,10,12.98,-1.52,under,14.5,1,0.0
 2026-12-15,401920802,Auburn Tigers,Middle Tennessee Blue Raiders,prizepicks,player_points_rebounds_assists,Tahaad Pettiford,20.5,-137,-137.0,2026-12-15T23:51:07+00:00,21.0,24.0,over,21.7,10,18.71,-1.79,under,,0,
 2026-12-15,401920802,Auburn Tigers,Middle Tennessee Blue Raiders,prizepicks,player_rebounds,Tahaad Pettiford,2.5,-137,-137.0,2026-12-15T23:51:07+00:00,2.0,24.0,under,2.7,10,2.42,-0.08,under,,0,
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_assists,Aden Holloway,4.0,-137,-137.0,2026-12-16T22:51:09+00:00,2.0,34.0,under,3.56,9,4.16,0.16,over,4.5,1,-0.5
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points,Aden Holloway,16.5,-137,-137.0,2026-12-16T22:51:09+00:00,24.0,34.0,over,15.89,9,19.04,2.54,over,17.5,3,-1.0
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points_rebounds_assists,Aden Holloway,23.5,-137,-137.0,2026-12-16T22:51:09+00:00,30.0,34.0,over,21.67,9,26.23,2.73,over,,0,
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_assists,Amari Allen,5.0,-137,-137.0,2026-12-16T22:51:09+00:00,7.0,38.0,over,5.18,11,4.96,-0.04,under,5.5,3,-0.5
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points,Amari Allen,16.5,-137,-137.0,2026-12-16T22:51:09+00:00,22.0,38.0,over,15.18,11,16.25,-0.25,under,17.5,3,-1.0
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points_rebounds_assists,Amari Allen,29.5,-137,-137.0,2026-12-16T22:51:09+00:00,37.0,38.0,over,26.55,11,28.77,-0.73,under,,0,
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_threes,Amari Allen,1.5,-137,-137.0,2026-12-16T22:51:09+00:00,4.0,38.0,over,1.45,11,1.83,0.33,over,1.5,1,0.0
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points,Brandon Garrison,11.5,-137,-137.0,2026-12-16T22:51:09+00:00,6.0,24.0,under,9.18,11,7.0,-4.5,under,11.5,1,0.0
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points_rebounds_assists,Brandon Garrison,17.5,-137,-137.0,2026-12-16T22:51:09+00:00,13.0,24.0,under,14.36,11,12.7,-4.8,under,,0,
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_rebounds,Brandon Garrison,5.0,-137,-137.0,2026-12-16T22:51:09+00:00,3.0,24.0,under,4.36,11,4.44,-0.56,under,5.5,1,-0.5
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points,Chris Davis Jr.,16.0,-137,-137.0,2026-12-16T22:51:09+00:00,24.0,35.0,over,16.27,11,15.98,-0.02,under,15.5,3,0.5
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points_rebounds_assists,Chris Davis Jr.,22.5,-137,-137.0,2026-12-16T22:51:09+00:00,32.0,35.0,over,21.36,11,21.72,-0.78,under,,0,
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_rebounds,Chris Davis Jr.,3.5,-137,-137.0,2026-12-16T22:51:09+00:00,8.0,35.0,over,3.82,11,4.24,0.74,over,3.5,1,0.0
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points,Drew Fielder,10.5,-137,-137.0,2026-12-16T22:51:09+00:00,24.0,26.0,over,9.18,11,12.26,1.76,over,10.5,1,0.0
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points_rebounds_assists,Drew Fielder,17.5,-137,-137.0,2026-12-16T22:51:09+00:00,33.0,26.0,over,15.45,11,19.14,1.64,over,,0,
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_rebounds,Drew Fielder,5.5,-137,-137.0,2026-12-16T22:51:09+00:00,6.0,26.0,over,4.27,11,5.35,-0.15,under,5.5,1,0.0
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_assists,Sonny Wilson,6.5,-137,-137.0,2026-12-16T22:51:09+00:00,5.0,38.0,under,6.64,11,5.55,-0.95,under,6.5,3,0.0
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points,Sonny Wilson,17.0,-137,-137.0,2026-12-16T22:51:09+00:00,18.0,38.0,over,16.27,11,18.75,1.75,over,17.5,3,-0.5
+2026-12-16,401906766,South Florida Bulls,Alabama Crimson Tide,prizepicks,player_points_rebounds_assists,Sonny Wilson,27.5,-137,-137.0,2026-12-16T22:51:09+00:00,27.0,38.0,under,25.73,11,28.25,0.75,over,,0,
+2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_points,Amarri Monroe,11.5,-137,-137.0,2026-12-16T23:50:50+00:00,23.0,18.0,over,10.3,10,13.08,1.58,over,,0,
+2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_points_rebounds_assists,Amarri Monroe,18.5,-137,-137.0,2026-12-16T23:50:50+00:00,26.0,18.0,over,15.7,10,20.68,2.18,over,,0,
+2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_rebounds,Amarri Monroe,5.5,-137,-137.0,2026-12-16T23:50:50+00:00,3.0,18.0,under,3.8,10,5.93,0.43,over,,0,
+2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_points,Ryan Moesch,12.5,-137,-137.0,2026-12-16T23:50:50+00:00,15.0,29.0,over,9.9,10,9.84,-2.66,under,,0,
+2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_points_rebounds_assists,Ryan Moesch,24.5,-137,-137.0,2026-12-16T23:50:50+00:00,27.0,29.0,over,19.8,10,18.64,-5.86,under,,0,
+2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_points,Sadiq White Jr.,11.5,-137,-137.0,2026-12-16T23:50:50+00:00,16.0,25.0,over,11.3,10,9.81,-1.69,under,,0,
+2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_points_rebounds_assists,Sadiq White Jr.,20.5,-137,-137.0,2026-12-16T23:50:50+00:00,24.0,25.0,over,19.6,10,16.06,-4.44,under,,0,
+2026-12-16,401909723,Syracuse Orange,Canisius Golden Griffins,prizepicks,player_rebounds,Sadiq White Jr.,7.5,-137,-137.0,2026-12-16T23:50:50+00:00,5.0,25.0,under,7.5,10,5.52,-1.98,under,,0,
+2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_rebounds,Darren Buchanan Jr.,5.5,-137,-137.0,2026-12-16T22:51:24+00:00,5.0,22.0,under,5.0,10,4.45,-1.05,under,6.5,1,-1.0
+2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_points,Lino Mark,12.5,-137,-137.0,2026-12-16T22:51:24+00:00,,,nomatch,,0,,,,13.5,1,-1.0
+2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_points_rebounds_assists,Lino Mark,20.5,-137,-137.0,2026-12-16T22:51:24+00:00,,,nomatch,,0,,,,,0,
+2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_rebounds,Lino Mark,4.0,-137,-137.0,2026-12-16T22:51:24+00:00,,,nomatch,,0,,,,4.5,1,-0.5
+2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_threes,Lino Mark,0.5,-137,-137.0,2026-12-16T22:51:24+00:00,,,nomatch,,0,,,,0.5,1,0.0
+2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_assists,Tariq Francis,2.5,-137,-137.0,2026-12-16T22:51:24+00:00,2.0,32.0,under,2.6,10,3.02,0.52,over,3.5,1,-1.0
+2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_points,Tariq Francis,14.5,-137,-137.0,2026-12-16T22:51:24+00:00,17.0,32.0,over,15.0,10,16.95,2.45,over,15.5,1,-1.0
+2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_points_rebounds_assists,Tariq Francis,19.5,-137,-137.0,2026-12-16T22:51:24+00:00,22.0,32.0,over,19.3,10,22.45,2.95,over,,0,
+2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_threes,Tariq Francis,1.5,-137,-137.0,2026-12-16T22:51:24+00:00,3.0,32.0,over,1.6,10,1.74,0.24,over,1.5,1,0.0
