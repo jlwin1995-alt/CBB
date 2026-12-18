@@ -4957,6 +4957,32 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_points,Tariq Francis,14.5,-137,-137.0,2026-12-16T22:51:24+00:00,17.0,32.0,over,15.0,10,16.95,2.45,over,15.5,1,-1.0
 2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_points_rebounds_assists,Tariq Francis,19.5,-137,-137.0,2026-12-16T22:51:24+00:00,22.0,32.0,over,19.3,10,22.45,2.95,over,,0,
 2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_threes,Tariq Francis,1.5,-137,-137.0,2026-12-16T22:51:24+00:00,3.0,32.0,over,1.6,10,1.74,0.24,over,1.5,1,0.0
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_assists,Cayden Boozer,4.0,-137,-137.0,2026-12-17T22:53:09+00:00,4.0,27.0,push,4.18,11,3.85,-0.15,under,,0,
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_points,Cayden Boozer,9.5,-137,-137.0,2026-12-17T22:53:09+00:00,11.0,27.0,over,9.0,11,9.44,-0.06,under,,0,
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_points_rebounds_assists,Cayden Boozer,17.5,-137,-137.0,2026-12-17T22:53:09+00:00,21.0,27.0,over,17.27,11,16.51,-0.99,under,,0,
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_rebounds,Cayden Boozer,3.5,-137,-137.0,2026-12-17T22:53:09+00:00,6.0,27.0,over,4.09,11,3.22,-0.28,under,,0,
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_assists,Dame Sarr,2.5,-137,-137.0,2026-12-17T22:53:09+00:00,0.0,21.0,under,2.18,11,1.88,-0.62,under,,0,
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_points,Dame Sarr,10.5,-137,-137.0,2026-12-17T22:53:09+00:00,12.0,21.0,over,9.91,11,9.91,-0.59,under,10.5,2,0.0
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_points_rebounds_assists,Dame Sarr,19.5,-137,-137.0,2026-12-17T22:53:09+00:00,14.0,21.0,under,16.18,11,16.69,-2.81,under,,0,
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_rebounds,Dame Sarr,5.0,-137,-137.0,2026-12-17T22:53:09+00:00,2.0,21.0,under,4.09,11,4.9,-0.1,under,,0,
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_threes,Dame Sarr,1.5,-137,-137.0,2026-12-17T19:01:56+00:00,2.0,21.0,over,0.91,11,1.27,-0.23,under,,0,
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_points,Joaquim Boumtje Boumtje,13.5,-137,-137.0,2026-12-17T22:53:09+00:00,7.0,23.0,under,11.27,11,10.25,-3.25,under,13.5,1,0.0
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_assists,John Blackwell,1.5,-137,-137.0,2026-12-17T22:53:09+00:00,3.0,25.0,over,1.09,11,2.08,0.58,over,,0,
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_points,John Blackwell,13.5,-137,-137.0,2026-12-17T22:53:09+00:00,18.0,25.0,over,11.91,11,16.77,3.27,over,13.5,2,0.0
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_points_rebounds_assists,John Blackwell,19.5,-137,-137.0,2026-12-17T22:53:09+00:00,24.0,25.0,over,17.0,11,23.47,3.97,over,,0,
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_rebounds,John Blackwell,5.0,-137,-137.0,2026-12-17T22:53:09+00:00,3.0,25.0,under,4.0,11,4.62,-0.38,under,,0,
+2026-12-17,401909691,Duke Blue Devils,Grambling St Tigers,prizepicks,player_threes,John Blackwell,2.5,-137,-137.0,2026-12-17T22:53:09+00:00,4.0,25.0,over,2.18,11,2.4,-0.1,under,,0,
+2026-12-17,401919026,UAB Blazers,Middle Tennessee Blue Raiders,prizepicks,player_points,Deuce Jones,13.5,-137,-137.0,2026-12-17T22:53:09+00:00,15.0,33.0,over,13.82,11,14.59,1.09,over,,0,
+2026-12-17,401919026,UAB Blazers,Middle Tennessee Blue Raiders,prizepicks,player_points_rebounds_assists,Deuce Jones,19.5,-137,-137.0,2026-12-17T22:53:09+00:00,21.0,33.0,over,20.55,11,21.48,1.98,over,,0,
+2026-12-17,401920730,Iowa Hawkeyes,Bethune-Cookman Wildcats,prizepicks,player_points,Cooper Koch,13.5,-137,-137.0,2026-12-17T22:53:09+00:00,15.0,34.0,over,13.45,11,10.28,-3.22,under,14.5,1,-1.0
+2026-12-17,401920730,Iowa Hawkeyes,Bethune-Cookman Wildcats,prizepicks,player_points_rebounds_assists,Cooper Koch,20.5,-137,-137.0,2026-12-17T22:53:09+00:00,23.0,34.0,over,20.36,11,15.64,-4.86,under,,0,
+2026-12-17,401920730,Iowa Hawkeyes,Bethune-Cookman Wildcats,prizepicks,player_rebounds,Cooper Koch,5.0,-137,-137.0,2026-12-17T22:53:09+00:00,8.0,34.0,over,5.55,11,4.09,-0.91,under,5.5,1,-0.5
+2026-12-17,401920730,Iowa Hawkeyes,Bethune-Cookman Wildcats,prizepicks,player_points,Isaia Howard,7.5,-137,-137.0,2026-12-17T22:53:09+00:00,3.0,31.0,under,8.09,11,7.87,0.37,over,7.5,1,0.0
+2026-12-17,401920730,Iowa Hawkeyes,Bethune-Cookman Wildcats,prizepicks,player_points_rebounds_assists,Isaia Howard,14.5,-137,-137.0,2026-12-17T22:53:09+00:00,12.0,31.0,under,15.82,11,13.87,-0.63,under,,0,
+2026-12-17,401920730,Iowa Hawkeyes,Bethune-Cookman Wildcats,prizepicks,player_rebounds,Isaia Howard,4.5,-137,-137.0,2026-12-17T22:53:09+00:00,6.0,31.0,over,5.73,11,4.21,-0.29,under,4.5,1,0.0
+2026-12-17,401920730,Iowa Hawkeyes,Bethune-Cookman Wildcats,prizepicks,player_points,Tate Sage,10.5,-137,-137.0,2026-12-17T22:53:09+00:00,13.0,27.0,over,9.18,11,9.48,-1.02,under,11.5,1,-1.0
+2026-12-17,401920730,Iowa Hawkeyes,Bethune-Cookman Wildcats,prizepicks,player_points_rebounds_assists,Tate Sage,18.5,-137,-137.0,2026-12-17T22:53:09+00:00,22.0,27.0,over,15.0,11,14.36,-4.14,under,,0,
+2026-12-17,401920730,Iowa Hawkeyes,Bethune-Cookman Wildcats,prizepicks,player_rebounds,Tate Sage,5.5,-137,-137.0,2026-12-17T22:53:09+00:00,8.0,27.0,over,4.0,11,3.36,-2.14,under,5.5,1,0.0
 2026-12-17,401920927,Nebraska Cornhuskers,Mount St. Mary's Mountaineers,prizepicks,player_points,Braden Frager,15.5,-137,-137.0,2026-12-17T22:53:14+00:00,28.0,27.0,over,17.0,11,16.07,0.57,over,,0,
 2026-12-17,401920927,Nebraska Cornhuskers,Mount St. Mary's Mountaineers,prizepicks,player_points_rebounds_assists,Braden Frager,20.5,-137,-137.0,2026-12-17T22:53:14+00:00,29.0,27.0,over,22.36,11,21.97,1.47,over,,0,
 2026-12-17,401920927,Nebraska Cornhuskers,Mount St. Mary's Mountaineers,prizepicks,player_assists,Pryce Sandfort,2.5,-137,-137.0,2026-12-17T22:53:14+00:00,3.0,26.0,over,2.73,11,2.34,-0.16,under,,0,
