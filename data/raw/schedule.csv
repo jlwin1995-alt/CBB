@@ -1,9 +1,9 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
 401911463,2026-12-18T21:30Z,2026-12-18,2440,Nevada Wolf Pack,mid,Mountain West,36,Colorado State Rams,power6,Pac-12,1,1,STATUS_IN_PROGRESS
-401921828,2026-12-18T22:00Z,2026-12-18,238,Vanderbilt Commodores,power6,Southeastern,88,Southern Indiana Screaming Eagles,low,,0,1,STATUS_HALFTIME
-401916294,2026-12-18T22:30Z,2026-12-18,84,Indiana Hoosiers,power6,Big Ten,142,Missouri Tigers,power6,Southeastern,0,1,STATUS_IN_PROGRESS
-401911353,2026-12-18T23:00Z,2026-12-18,57,Florida Gators,power6,Southeastern,2253,Grand Canyon Lopes,mid,Mountain West,1,1,STATUS_SCHEDULED
-401911399,2026-12-18T23:00Z,2026-12-18,2241,Gardner-Webb Runnin' Bulldogs,low,Big South,2648,Toccoa Falls Eagles,low,,0,0,STATUS_SCHEDULED
+401921828,2026-12-18T22:00Z,2026-12-18,238,Vanderbilt Commodores,power6,Southeastern,88,Southern Indiana Screaming Eagles,low,,0,1,STATUS_IN_PROGRESS
+401916294,2026-12-18T22:30Z,2026-12-18,84,Indiana Hoosiers,power6,Big Ten,142,Missouri Tigers,power6,Southeastern,0,1,STATUS_HALFTIME
+401911353,2026-12-18T23:00Z,2026-12-18,57,Florida Gators,power6,Southeastern,2253,Grand Canyon Lopes,mid,Mountain West,1,1,STATUS_IN_PROGRESS
+401911399,2026-12-18T23:00Z,2026-12-18,2241,Gardner-Webb Runnin' Bulldogs,low,Big South,2648,Toccoa Falls Eagles,low,,0,0,STATUS_IN_PROGRESS
 401926837,2026-12-18T23:30Z,2026-12-18,2619,Stony Brook Seawolves,mid,Coastal Athletic Association,2441,New Haven Chargers,low,Northeast,0,1,STATUS_SCHEDULED
 401911284,2026-12-18T23:30Z,2026-12-18,315,Niagara Purple Eagles,low,Metro,2066,Binghamton Bearcats,low,America East,0,0,STATUS_SCHEDULED
 401929388,2026-12-19T00:00Z,2026-12-18,2198,Eastern Kentucky Colonels,low,United Athletic,2571,South Dakota State Jackrabbits,low,Summit League,0,0,STATUS_SCHEDULED
