@@ -4957,3 +4957,8 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_points,Tariq Francis,14.5,-137,-137.0,2026-12-16T22:51:24+00:00,17.0,32.0,over,15.0,10,16.95,2.45,over,15.5,1,-1.0
 2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_points_rebounds_assists,Tariq Francis,19.5,-137,-137.0,2026-12-16T22:51:24+00:00,22.0,32.0,over,19.3,10,22.45,2.95,over,,0,
 2026-12-16,401926136,Rutgers Scarlet Knights,Saint Peter's Peacocks,prizepicks,player_threes,Tariq Francis,1.5,-137,-137.0,2026-12-16T22:51:24+00:00,3.0,32.0,over,1.6,10,1.74,0.24,over,1.5,1,0.0
+2026-12-17,401920927,Nebraska Cornhuskers,Mount St. Mary's Mountaineers,prizepicks,player_points,Braden Frager,15.5,-137,-137.0,2026-12-17T22:53:14+00:00,28.0,27.0,over,17.0,11,16.07,0.57,over,,0,
+2026-12-17,401920927,Nebraska Cornhuskers,Mount St. Mary's Mountaineers,prizepicks,player_points_rebounds_assists,Braden Frager,20.5,-137,-137.0,2026-12-17T22:53:14+00:00,29.0,27.0,over,22.36,11,21.97,1.47,over,,0,
+2026-12-17,401920927,Nebraska Cornhuskers,Mount St. Mary's Mountaineers,prizepicks,player_assists,Pryce Sandfort,2.5,-137,-137.0,2026-12-17T22:53:14+00:00,3.0,26.0,over,2.73,11,2.34,-0.16,under,,0,
+2026-12-17,401920927,Nebraska Cornhuskers,Mount St. Mary's Mountaineers,prizepicks,player_points,Pryce Sandfort,18.5,-137,-137.0,2026-12-17T22:53:14+00:00,21.0,26.0,over,19.09,11,18.69,0.19,over,,0,
+2026-12-17,401920927,Nebraska Cornhuskers,Mount St. Mary's Mountaineers,prizepicks,player_points_rebounds_assists,Pryce Sandfort,25.5,-137,-137.0,2026-12-17T22:53:14+00:00,29.0,26.0,over,26.91,11,26.06,0.56,over,,0,

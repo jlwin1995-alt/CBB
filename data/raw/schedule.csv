@@ -1,20 +1,15 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401922513,2026-12-17T23:00Z,2026-12-17,93,Murray State Racers,mid,Missouri Valley,2287,Illinois State Redbirds,mid,Missouri Valley,0,1,STATUS_SCHEDULED
-401920927,2026-12-18T00:00Z,2026-12-17,158,Nebraska Cornhuskers,power6,Big Ten,116,Mount St. Mary's Mountaineers,low,Metro,0,1,STATUS_SCHEDULED
-401920813,2026-12-18T00:00Z,2026-12-17,245,Texas A&M Aggies,power6,Southeastern,107,Holy Cross Crusaders,low,Patriot League,0,1,STATUS_SCHEDULED
-401925634,2026-12-18T00:00Z,2026-12-17,2335,Liberty Flames,mid,Conference USA,2154,Coppin State Eagles,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
-401924782,2026-12-18T00:00Z,2026-12-17,2681,Wagner Seahawks,low,Northeast,2363,Manhattan Jaspers,low,Metro,0,0,STATUS_SCHEDULED
-401919026,2026-12-18T00:30Z,2026-12-17,5,UAB Blazers,mid,American,2393,Middle Tennessee Blue Raiders,mid,Conference USA,0,1,STATUS_SCHEDULED
-401909691,2026-12-18T01:00Z,2026-12-17,150,Duke Blue Devils,power6,Atlantic Coast,2755,Grambling Tigers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
-401928809,2026-12-18T01:00Z,2026-12-17,155,North Dakota Fighting Hawks,low,Summit League,2739,Green Bay Phoenix,low,Horizon League,0,0,STATUS_SCHEDULED
-401921163,2026-12-18T01:00Z,2026-12-17,47,Howard Bison,low,Mid-Eastern Athletic,2448,North Carolina A&T Aggies,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
-401928792,2026-12-18T01:30Z,2026-12-17,166,New Mexico State Aggies,mid,Conference USA,3154,Southwest Mustangs,low,,0,1,STATUS_SCHEDULED
-401924957,2026-12-18T01:30Z,2026-12-17,2277,Houston Christian Huskies,low,Southland,2447,Nicholls Colonels,low,Southland,0,0,STATUS_SCHEDULED
-401917944,2026-12-18T01:30Z,2026-12-17,2110,Central Arkansas Bears,low,United Athletic,3134,Champion Christian Tigers,low,,0,0,STATUS_SCHEDULED
-401920730,2026-12-18T02:00Z,2026-12-17,2294,Iowa Hawkeyes,power6,Big Ten,2065,Bethune-Cookman Wildcats,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
-401920724,2026-12-18T02:00Z,2026-12-17,331,Eastern Washington Eagles,low,Big Sky,2548,Seattle Pacific Falcons,low,,0,0,STATUS_SCHEDULED
-401911528,2026-12-18T02:00Z,2026-12-17,302,UC Davis Aggies,mid,Mountain West,304,Idaho State Bengals,low,Big Sky,0,1,STATUS_SCHEDULED
-401906812,2026-12-18T02:00Z,2026-12-17,201,Oklahoma Sooners,power6,Southeastern,2296,Jackson State Tigers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
+401919026,2026-12-18T00:30Z,2026-12-17,5,UAB Blazers,mid,American,2393,Middle Tennessee Blue Raiders,mid,Conference USA,0,1,STATUS_IN_PROGRESS
+401909691,2026-12-18T01:00Z,2026-12-17,150,Duke Blue Devils,power6,Atlantic Coast,2755,Grambling Tigers,low,Southwestern Athletic,0,1,STATUS_IN_PROGRESS
+401928809,2026-12-18T01:00Z,2026-12-17,155,North Dakota Fighting Hawks,low,Summit League,2739,Green Bay Phoenix,low,Horizon League,0,0,STATUS_IN_PROGRESS
+401921163,2026-12-18T01:00Z,2026-12-17,47,Howard Bison,low,Mid-Eastern Athletic,2448,North Carolina A&T Aggies,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
+401928792,2026-12-18T01:30Z,2026-12-17,166,New Mexico State Aggies,mid,Conference USA,3154,Southwest Mustangs,low,,0,1,STATUS_HALFTIME
+401924957,2026-12-18T01:30Z,2026-12-17,2277,Houston Christian Huskies,low,Southland,2447,Nicholls Colonels,low,Southland,0,0,STATUS_HALFTIME
+401917944,2026-12-18T01:30Z,2026-12-17,2110,Central Arkansas Bears,low,United Athletic,3134,Champion Christian Tigers,low,,0,0,STATUS_HALFTIME
+401920730,2026-12-18T02:00Z,2026-12-17,2294,Iowa Hawkeyes,power6,Big Ten,2065,Bethune-Cookman Wildcats,low,Southwestern Athletic,0,1,STATUS_IN_PROGRESS
+401920724,2026-12-18T02:00Z,2026-12-17,331,Eastern Washington Eagles,low,Big Sky,2548,Seattle Pacific Falcons,low,,0,0,STATUS_IN_PROGRESS
+401911528,2026-12-18T02:00Z,2026-12-17,302,UC Davis Aggies,mid,Mountain West,304,Idaho State Bengals,low,Big Sky,0,1,STATUS_IN_PROGRESS
+401906812,2026-12-18T02:00Z,2026-12-17,201,Oklahoma Sooners,power6,Southeastern,2296,Jackson State Tigers,low,Southwestern Athletic,0,1,STATUS_IN_PROGRESS
 401921172,2026-12-18T02:30Z,2026-12-17,204,Oregon State Beavers,power6,Pac-12,325,Cleveland State Vikings,low,Horizon League,0,1,STATUS_SCHEDULED
 401920755,2026-12-18T16:00Z,2026-12-18,2754,Youngstown State Penguins,low,Horizon League,130195,Penn State Shenango Nittany Lions,low,,0,0,STATUS_SCHEDULED
 401928401,2026-12-18T17:00Z,2026-12-18,2029,Arkansas-Pine Bluff Golden Lions,low,Southwestern Athletic,3134,Champion Christian Tigers,low,,0,0,STATUS_SCHEDULED
