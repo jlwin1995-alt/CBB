@@ -1,8 +1,6 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401928401,2026-12-18T17:00Z,2026-12-18,2029,Arkansas-Pine Bluff Golden Lions,low,Southwestern Athletic,3134,Champion Christian Tigers,low,,0,0,STATUS_IN_PROGRESS
-401925825,2026-12-18T17:00Z,2026-12-18,82,UIC Flames,mid,Missouri Valley,2429,Charlotte 49ers,mid,American,0,1,STATUS_IN_PROGRESS
-401911386,2026-12-18T19:00Z,2026-12-18,2127,Charleston Southern Buccaneers,low,Big South,2496,Piedmont Lions,low,,0,0,STATUS_SCHEDULED
-401911235,2026-12-18T19:00Z,2026-12-18,2350,Loyola Chicago Ramblers,mid,Atlantic 10,2226,Florida Atlantic Owls,mid,American,1,1,STATUS_SCHEDULED
+401911386,2026-12-18T19:00Z,2026-12-18,2127,Charleston Southern Buccaneers,low,Big South,2496,Piedmont Lions,low,,0,0,STATUS_IN_PROGRESS
+401911235,2026-12-18T19:00Z,2026-12-18,2350,Loyola Chicago Ramblers,mid,Atlantic 10,2226,Florida Atlantic Owls,mid,American,1,1,STATUS_IN_PROGRESS
 401911463,2026-12-18T21:30Z,2026-12-18,2440,Nevada Wolf Pack,mid,Mountain West,36,Colorado State Rams,power6,Pac-12,1,1,STATUS_SCHEDULED
 401921828,2026-12-18T22:00Z,2026-12-18,238,Vanderbilt Commodores,power6,Southeastern,88,Southern Indiana Screaming Eagles,low,,0,1,STATUS_SCHEDULED
 401916294,2026-12-18T22:30Z,2026-12-18,84,Indiana Hoosiers,power6,Big Ten,142,Missouri Tigers,power6,Southeastern,0,1,STATUS_SCHEDULED
