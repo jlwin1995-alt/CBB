@@ -1,12 +1,6 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401921015,2026-12-19T20:00Z,2026-12-19,140,Kansas City Roos,low,Summit League,2815,Lindenwood Lions,low,,0,0,STATUS_IN_PROGRESS
-401920207,2026-12-19T20:00Z,2026-12-19,344,Mississippi State Bulldogs,power6,Southeastern,2670,VCU Rams,mid,Atlantic 10,1,1,STATUS_IN_PROGRESS
-401902286,2026-12-19T20:00Z,2026-12-19,2086,Butler Bulldogs,power6,Big East,59,Georgia Tech Yellow Jackets,power6,Atlantic Coast,1,1,STATUS_IN_PROGRESS
-401920081,2026-12-19T20:30Z,2026-12-19,119,Towson Tigers,mid,Coastal Athletic Association,2244,George Mason Patriots,mid,Atlantic 10,1,1,STATUS_IN_PROGRESS
 401918975,2026-12-19T20:30Z,2026-12-19,2439,UNLV Rebels,mid,Mountain West,2567,SMU Mustangs,power6,Atlantic Coast,1,1,STATUS_IN_PROGRESS
-401909735,2026-12-19T20:45Z,2026-12-19,154,Wake Forest Demon Deacons,power6,Atlantic Coast,277,West Virginia Mountaineers,power6,Big 12,1,1,STATUS_IN_PROGRESS
-401924748,2026-12-19T21:00Z,2026-12-19,43,Yale Bulldogs,low,Ivy League,2990,St. Joseph's Brooklyn Bears,low,,0,0,STATUS_IN_PROGRESS
-401923320,2026-12-19T21:00Z,2026-12-19,2182,Drexel Dragons,mid,Coastal Athletic Association,399,UAlbany Great Danes,low,America East,0,1,STATUS_HALFTIME
+401923320,2026-12-19T21:00Z,2026-12-19,2182,Drexel Dragons,mid,Coastal Athletic Association,399,UAlbany Great Danes,low,America East,0,1,STATUS_IN_PROGRESS
 401922237,2026-12-19T21:00Z,2026-12-19,2453,North Alabama Lions,low,United Athletic,2511,Queens University Royals,low,,0,0,STATUS_IN_PROGRESS
 401920803,2026-12-19T21:00Z,2026-12-19,2,Auburn Tigers,power6,Southeastern,275,Wisconsin Badgers,power6,Big Ten,1,1,STATUS_IN_PROGRESS
 401911955,2026-12-19T21:00Z,2026-12-19,309,Louisiana Ragin' Cajuns,mid,Sun Belt,276,Marshall Thundering Herd,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
@@ -23,13 +17,13 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401920407,2026-12-19T21:30Z,2026-12-19,2116,UCF Knights,power6,Big 12,259,Virginia Tech Hokies,power6,Atlantic Coast,1,1,STATUS_IN_PROGRESS
 401920353,2026-12-19T21:30Z,2026-12-19,278,Fresno State Bulldogs,power6,Pac-12,16,Sacramento State Hornets,mid,Big West,0,1,STATUS_IN_PROGRESS
 401911952,2026-12-19T21:30Z,2026-12-19,2653,Troy Trojans,mid,Sun Belt,324,Coastal Carolina Chanticleers,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
-401924995,2026-12-19T22:00Z,2026-12-19,2916,Incarnate Word Cardinals,low,Southland,2447,Nicholls Colonels,low,Southland,0,0,STATUS_IN_PROGRESS
-401919053,2026-12-19T22:00Z,2026-12-19,2628,TCU Horned Frogs,power6,Big 12,107,Holy Cross Crusaders,low,Patriot League,0,1,STATUS_IN_PROGRESS
-401911829,2026-12-19T22:00Z,2026-12-19,2535,Samford Bulldogs,low,Southern,2747,Wofford Terriers,low,Southern,0,0,STATUS_IN_PROGRESS
-401921675,2026-12-19T22:00Z,2026-12-19,127,Michigan State Spartans,power6,Big Ten,2250,Gonzaga Bulldogs,power6,Pac-12,1,1,STATUS_SCHEDULED
-401920714,2026-12-19T22:00Z,2026-12-19,288,Lipscomb Bisons,low,Atlantic Sun,2546,Southeast Missouri State Redhawks,low,Ohio Valley,0,0,STATUS_SCHEDULED
-401925092,2026-12-19T22:30Z,2026-12-19,292,UT Rio Grande Valley Vaqueros,low,Southland,2617,Stephen F. Austin Lumberjacks,low,Southland,0,0,STATUS_SCHEDULED
-401911956,2026-12-19T22:30Z,2026-12-19,6,South Alabama Jaguars,mid,Sun Belt,295,Old Dominion Monarchs,mid,Sun Belt,0,1,STATUS_SCHEDULED
+401921675,2026-12-19T22:00Z,2026-12-19,127,Michigan State Spartans,power6,Big Ten,2250,Gonzaga Bulldogs,power6,Pac-12,1,1,STATUS_IN_PROGRESS
+401924995,2026-12-19T22:00Z,2026-12-19,2916,Incarnate Word Cardinals,low,Southland,2447,Nicholls Colonels,low,Southland,0,0,STATUS_HALFTIME
+401920714,2026-12-19T22:00Z,2026-12-19,288,Lipscomb Bisons,low,Atlantic Sun,2546,Southeast Missouri State Redhawks,low,Ohio Valley,0,0,STATUS_IN_PROGRESS
+401919053,2026-12-19T22:00Z,2026-12-19,2628,TCU Horned Frogs,power6,Big 12,107,Holy Cross Crusaders,low,Patriot League,0,1,STATUS_HALFTIME
+401911829,2026-12-19T22:00Z,2026-12-19,2535,Samford Bulldogs,low,Southern,2747,Wofford Terriers,low,Southern,0,0,STATUS_HALFTIME
+401925092,2026-12-19T22:30Z,2026-12-19,292,UT Rio Grande Valley Vaqueros,low,Southland,2617,Stephen F. Austin Lumberjacks,low,Southland,0,0,STATUS_IN_PROGRESS
+401911956,2026-12-19T22:30Z,2026-12-19,6,South Alabama Jaguars,mid,Sun Belt,295,Old Dominion Monarchs,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
 401909768,2026-12-19T22:30Z,2026-12-19,2509,Purdue Boilermakers,power6,Big Ten,38,Colorado Buffaloes,power6,Big 12,1,1,STATUS_SCHEDULED
 401922228,2026-12-19T23:00Z,2026-12-19,250,UT Arlington Mavericks,low,United Athletic,2454,North Florida Ospreys,low,Atlantic Sun,0,0,STATUS_SCHEDULED
 401920822,2026-12-19T23:00Z,2026-12-19,2837,East Texas A&M Lions,low,Southland,2545,SE Louisiana Lions,low,Southland,0,0,STATUS_SCHEDULED
