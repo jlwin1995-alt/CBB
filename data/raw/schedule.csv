@@ -3,7 +3,7 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401920571,2026-12-19T17:00Z,2026-12-19,46,Georgetown Hoyas,power6,Big East,2550,Seton Hall Pirates,power6,Big East,0,1,STATUS_SCHEDULED
 401919741,2026-12-19T17:00Z,2026-12-19,233,South Dakota Coyotes,low,Summit League,2130,Chicago State Cougars,low,Northeast,0,0,STATUS_SCHEDULED
 401911268,2026-12-19T17:00Z,2026-12-19,179,St. Bonaventure Bonnies,mid,Atlantic 10,2385,Mercyhurst Lakers,low,Northeast,0,1,STATUS_SCHEDULED
-401909540,2026-12-19T17:00Z,2026-12-19,2507,Providence Friars,power6,Big East,183,Syracuse Orange,power6,Atlantic Coast,1,1,STATUS_SCHEDULED
+401909540,2026-12-19T17:00Z,2026-12-19,183,Syracuse Orange,power6,Atlantic Coast,2507,Providence Friars,power6,Big East,1,1,STATUS_SCHEDULED
 401927344,2026-12-19T18:00Z,2026-12-19,2169,Delaware State Hornets,low,Mid-Eastern Athletic,144,Franklin Pierce Ravens,low,,0,0,STATUS_SCHEDULED
 401922516,2026-12-19T18:00Z,2026-12-19,282,Indiana State Sycamores,mid,Missouri Valley,93,Murray State Racers,mid,Missouri Valley,0,1,STATUS_SCHEDULED
 401921189,2026-12-19T18:00Z,2026-12-19,219,Pennsylvania Quakers,low,Ivy League,2405,Monmouth Hawks,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
