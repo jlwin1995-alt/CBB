@@ -59,7 +59,6 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401920969,2026-12-19T21:30Z,2026-12-19,2427,UNC Asheville Bulldogs,low,Big South,2413,Morehead State Eagles,low,Ohio Valley,0,0,STATUS_SCHEDULED
 401920407,2026-12-19T21:30Z,2026-12-19,2116,UCF Knights,power6,Big 12,259,Virginia Tech Hokies,power6,Atlantic Coast,1,1,STATUS_SCHEDULED
 401920353,2026-12-19T21:30Z,2026-12-19,278,Fresno State Bulldogs,power6,Pac-12,16,Sacramento State Hornets,mid,Big West,0,1,STATUS_SCHEDULED
-401911956,2026-12-19T21:30Z,2026-12-19,6,South Alabama Jaguars,mid,Sun Belt,295,Old Dominion Monarchs,mid,Sun Belt,0,1,STATUS_SCHEDULED
 401911952,2026-12-19T21:30Z,2026-12-19,2653,Troy Trojans,mid,Sun Belt,324,Coastal Carolina Chanticleers,mid,Sun Belt,0,1,STATUS_SCHEDULED
 401921675,2026-12-19T22:00Z,2026-12-19,127,Michigan State Spartans,power6,Big Ten,2250,Gonzaga Bulldogs,power6,Pac-12,1,1,STATUS_SCHEDULED
 401924995,2026-12-19T22:00Z,2026-12-19,2916,Incarnate Word Cardinals,low,Southland,2447,Nicholls Colonels,low,Southland,0,0,STATUS_SCHEDULED
@@ -67,6 +66,7 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401919053,2026-12-19T22:00Z,2026-12-19,2628,TCU Horned Frogs,power6,Big 12,107,Holy Cross Crusaders,low,Patriot League,0,1,STATUS_SCHEDULED
 401911829,2026-12-19T22:00Z,2026-12-19,2535,Samford Bulldogs,low,Southern,2747,Wofford Terriers,low,Southern,0,0,STATUS_SCHEDULED
 401925092,2026-12-19T22:30Z,2026-12-19,292,UT Rio Grande Valley Vaqueros,low,Southland,2617,Stephen F. Austin Lumberjacks,low,Southland,0,0,STATUS_SCHEDULED
+401911956,2026-12-19T22:30Z,2026-12-19,6,South Alabama Jaguars,mid,Sun Belt,295,Old Dominion Monarchs,mid,Sun Belt,0,1,STATUS_SCHEDULED
 401909768,2026-12-19T22:30Z,2026-12-19,2509,Purdue Boilermakers,power6,Big Ten,38,Colorado Buffaloes,power6,Big 12,1,1,STATUS_SCHEDULED
 401922228,2026-12-19T23:00Z,2026-12-19,250,UT Arlington Mavericks,low,United Athletic,2454,North Florida Ospreys,low,Atlantic Sun,0,0,STATUS_SCHEDULED
 401920822,2026-12-19T23:00Z,2026-12-19,2837,East Texas A&M Lions,low,Southland,2545,SE Louisiana Lions,low,Southland,0,0,STATUS_SCHEDULED
