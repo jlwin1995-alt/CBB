@@ -4995,6 +4995,28 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-18,401911235,Loyola Chicago Ramblers,Florida Atlantic Owls,prizepicks,player_rebounds,Jason Schofield,5.5,-137,-137.0,2026-12-18T18:57:13+00:00,4.0,22.0,under,5.82,11,4.98,-0.52,under,,0,
 2026-12-18,401911235,Loyola Chicago Ramblers,Florida Atlantic Owls,prizepicks,player_points,Jayden Dawson,9.5,-137,-137.0,2026-12-18T18:57:13+00:00,23.0,30.0,over,8.36,11,9.23,-0.27,under,,0,
 2026-12-18,401911235,Loyola Chicago Ramblers,Florida Atlantic Owls,prizepicks,player_points,Ryan Agarwal,9.5,-137,-137.0,2026-12-18T18:57:13+00:00,8.0,23.0,under,9.64,11,8.12,-1.38,under,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_assists,Alex Condon,4.5,-137,-137.0,2026-12-18T22:50:02+00:00,4.0,30.0,under,4.55,11,4.06,-0.44,under,4.5,3,0.0
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points,Alex Condon,12.5,-137,-137.0,2026-12-18T22:50:02+00:00,22.0,30.0,over,12.18,11,14.96,2.46,over,12.5,3,0.0
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points_rebounds_assists,Alex Condon,24.5,-137,-137.0,2026-12-18T22:50:02+00:00,36.0,30.0,over,24.55,11,27.17,2.67,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_rebounds,Alex Condon,7.5,-137,-137.0,2026-12-18T22:50:02+00:00,10.0,30.0,over,7.82,11,8.15,0.65,over,7.5,3,0.0
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points,Blake Barkley,4.5,-137,-137.0,2026-12-18T22:50:02+00:00,20.0,25.0,over,6.18,11,9.88,5.38,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_assists,Denzel Aberdeen,2.5,-137,-137.0,2026-12-18T22:50:02+00:00,1.0,36.0,under,2.18,11,3.25,0.75,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points,Denzel Aberdeen,11.5,-137,-137.0,2026-12-18T22:50:02+00:00,17.0,36.0,over,11.45,11,14.1,2.6,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points_rebounds_assists,Denzel Aberdeen,16.5,-137,-137.0,2026-12-18T22:50:02+00:00,18.0,36.0,over,15.45,11,19.96,3.46,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_threes,Denzel Aberdeen,1.5,-137,-137.0,2026-12-18T22:50:02+00:00,0.0,36.0,under,2.09,11,1.98,0.48,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_assists,Dylan Darling,2.5,-137,-137.0,2026-12-18T22:50:02+00:00,5.0,37.0,over,3.73,11,3.88,1.38,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points,Dylan Darling,8.5,-137,-137.0,2026-12-18T22:50:02+00:00,11.0,37.0,over,9.82,11,11.24,2.74,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points,Efe Demirel,11.5,-137,-137.0,2026-12-18T22:50:02+00:00,16.0,33.0,over,13.09,11,12.91,1.41,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points,Jaden Henley,15.5,-137,-137.0,2026-12-18T22:50:02+00:00,12.0,29.0,under,17.18,11,17.07,1.57,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_rebounds,Jaden Henley,4.5,-137,-137.0,2026-12-18T22:50:02+00:00,5.0,29.0,over,4.45,11,4.87,0.37,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points,Rueben Chinyelu,9.5,-137,-137.0,2026-12-18T22:50:02+00:00,17.0,34.0,over,11.0,11,11.01,1.51,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points_rebounds_assists,Rueben Chinyelu,20.5,-137,-137.0,2026-12-18T22:50:02+00:00,33.0,34.0,over,22.27,11,22.31,1.81,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_rebounds,Rueben Chinyelu,9.5,-137,-137.0,2026-12-18T22:50:02+00:00,14.0,34.0,over,9.45,11,10.15,0.65,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points,Thomas Haugh,15.5,-137,-137.0,2026-12-18T22:50:02+00:00,12.0,37.0,under,15.36,11,17.41,1.91,over,15.5,3,0.0
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points_rebounds_assists,Thomas Haugh,23.5,-137,-137.0,2026-12-18T22:50:02+00:00,20.0,37.0,under,24.82,11,27.27,3.77,over,,0,
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_rebounds,Thomas Haugh,6.5,-137,-137.0,2026-12-18T22:50:02+00:00,7.0,37.0,over,6.91,11,7.18,0.68,over,6.5,3,0.0
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points,Urban Klavzar,12.5,-137,-137.0,2026-12-18T22:50:02+00:00,7.0,19.0,under,13.0,11,12.97,0.47,over,12.5,3,0.0
+2026-12-18,401911353,Florida Gators,Grand Canyon Antelopes,prizepicks,player_points_rebounds_assists,Urban Klavzar,17.5,-137,-137.0,2026-12-18T22:50:02+00:00,10.0,19.0,under,15.36,11,16.55,-0.95,under,,0,
 2026-12-18,401911463,Nevada Wolf Pack,Colorado St Rams,prizepicks,player_assists,Carey Booth,0.5,-137,-137.0,2026-12-18T21:21:17+00:00,2.0,25.0,over,0.67,12,0.76,0.26,over,,0,
 2026-12-18,401911463,Nevada Wolf Pack,Colorado St Rams,prizepicks,player_points,Carey Booth,11.5,-137,-137.0,2026-12-18T21:21:17+00:00,13.0,25.0,over,13.5,12,12.53,1.03,over,,0,
 2026-12-18,401911463,Nevada Wolf Pack,Colorado St Rams,prizepicks,player_points_rebounds_assists,Carey Booth,18.5,-137,-137.0,2026-12-18T21:21:17+00:00,23.0,25.0,over,20.67,12,19.42,0.92,over,,0,
@@ -5022,5 +5044,30 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-18,401911463,Nevada Wolf Pack,Colorado St Rams,prizepicks,player_rebounds,Styles Phipps,3.5,-137,-137.0,2026-12-18T21:21:17+00:00,3.0,29.0,under,3.73,11,4.41,0.91,over,,0,
 2026-12-18,401911463,Nevada Wolf Pack,Colorado St Rams,prizepicks,player_points,Vaughn Weems,14.5,-137,-137.0,2026-12-18T21:21:17+00:00,23.0,29.0,over,13.91,11,12.23,-2.27,under,,0,
 2026-12-18,401911463,Nevada Wolf Pack,Colorado St Rams,prizepicks,player_points_rebounds_assists,Vaughn Weems,20.5,-137,-137.0,2026-12-18T21:21:17+00:00,30.0,29.0,over,19.27,11,17.4,-3.1,under,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points,Aiden Sherrell,12.5,-137,-137.0,2026-12-18T21:21:17+00:00,10.0,25.0,under,12.42,12,13.55,1.05,over,12.5,3,0.0
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points_rebounds_assists,Aiden Sherrell,21.5,-137,-137.0,2026-12-18T21:21:17+00:00,22.0,25.0,over,20.33,12,22.16,0.66,over,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_rebounds,Aiden Sherrell,7.5,-137,-137.0,2026-12-18T21:21:17+00:00,9.0,25.0,over,6.92,12,7.31,-0.19,under,7.5,3,0.0
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points,Bryce Lindsay,12.5,-137,-137.0,2026-12-18T21:21:17+00:00,10.0,27.0,under,13.42,12,12.08,-0.42,under,12.5,3,0.0
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points,Bryson Tiller,10.5,-137,-137.0,2026-12-18T21:21:17+00:00,10.0,28.0,under,13.55,11,10.25,-0.25,under,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points_rebounds_assists,Bryson Tiller,17.5,-137,-137.0,2026-12-18T21:21:17+00:00,17.0,28.0,under,21.73,11,17.54,0.04,over,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_rebounds,Bryson Tiller,6.0,-137,-137.0,2026-12-18T21:21:17+00:00,5.0,28.0,under,7.18,11,6.25,0.25,over,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points,Darren Harris,13.5,-137,-137.0,2026-12-18T21:21:17+00:00,9.0,30.0,under,13.33,12,10.84,-2.66,under,13.0,2,0.5
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points_rebounds_assists,Darren Harris,18.5,-137,-137.0,2026-12-18T21:21:17+00:00,11.0,30.0,under,18.17,12,15.02,-3.48,under,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_assists,Jaeden Mustaf,2.5,-137,-137.0,2026-12-18T21:21:17+00:00,1.0,23.0,under,2.17,12,2.37,-0.13,under,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points,Jaeden Mustaf,10.5,-137,-137.0,2026-12-18T21:21:17+00:00,8.0,23.0,under,9.75,12,10.36,-0.14,under,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points_rebounds_assists,Jaeden Mustaf,17.5,-137,-137.0,2026-12-18T21:21:17+00:00,13.0,23.0,under,16.25,12,16.78,-0.72,under,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_rebounds,Jaeden Mustaf,4.5,-137,-137.0,2026-12-18T21:21:17+00:00,4.0,23.0,under,4.33,12,4.05,-0.45,under,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_threes,Jaeden Mustaf,0.5,-137,-137.0,2026-12-18T21:21:17+00:00,1.0,23.0,over,0.58,12,0.72,0.22,over,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_assists,Jason Crowe Jr.,2.5,-137,-137.0,2026-12-18T21:21:17+00:00,2.0,23.0,under,3.09,11,3.17,0.67,over,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points,Jason Crowe Jr.,17.5,-137,-137.0,2026-12-18T21:21:17+00:00,5.0,23.0,under,19.73,11,19.92,2.42,over,17.5,3,0.0
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points_rebounds_assists,Jason Crowe Jr.,23.5,-137,-137.0,2026-12-18T21:21:17+00:00,8.0,23.0,under,25.73,11,26.51,3.01,over,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_rebounds,Jason Crowe Jr.,2.5,-137,-137.0,2026-12-18T21:21:17+00:00,1.0,23.0,under,2.91,11,3.42,0.92,over,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_threes,Jason Crowe Jr.,1.5,-137,-137.0,2026-12-18T18:57:06+00:00,0.0,23.0,under,2.18,11,2.08,0.58,over,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_assists,Markus Burton,4.0,-137,-137.0,2026-12-18T21:21:17+00:00,1.0,23.0,under,4.0,12,3.5,-0.5,under,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points,Markus Burton,13.5,-137,-137.0,2026-12-18T21:21:17+00:00,18.0,23.0,over,13.0,12,15.13,1.63,over,14.5,3,-1.0
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points_rebounds_assists,Markus Burton,20.5,-137,-137.0,2026-12-18T21:21:17+00:00,20.0,23.0,under,19.0,12,21.09,0.59,over,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points,Toni Bryant,8.5,-137,-137.0,2026-12-18T19:21:07+00:00,12.0,21.0,over,10.64,11,11.32,2.82,over,8.5,1,0.0
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_points_rebounds_assists,Toni Bryant,12.5,-137,-137.0,2026-12-18T21:21:17+00:00,14.0,21.0,over,16.64,11,17.45,4.95,over,,0,
+2026-12-18,401916294,Indiana Hoosiers,Missouri Tigers,prizepicks,player_rebounds,Toni Bryant,4.0,-137,-137.0,2026-12-18T21:21:17+00:00,2.0,21.0,under,4.73,11,4.56,0.56,over,,0,
 2026-12-18,401921828,Vanderbilt Commodores,Southern Indiana Screaming Eagles,prizepicks,player_points,Ace Glass,13.5,-137,-137.0,2026-12-18T21:21:23+00:00,5.0,21.0,under,14.73,11,14.87,1.37,over,13.5,2,0.0
 2026-12-18,401921828,Vanderbilt Commodores,Southern Indiana Screaming Eagles,prizepicks,player_points,Tyler Tanner,17.5,-137,-137.0,2026-12-18T21:21:23+00:00,20.0,28.0,over,18.0,11,18.96,1.46,over,17.5,2,0.0
