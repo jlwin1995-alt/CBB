@@ -1,22 +1,16 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401921675,2026-12-19T22:00Z,2026-12-19,127,Michigan State Spartans,power6,Big Ten,2250,Gonzaga Bulldogs,power6,Pac-12,1,1,STATUS_IN_PROGRESS
-401924995,2026-12-19T22:00Z,2026-12-19,2916,Incarnate Word Cardinals,low,Southland,2447,Nicholls Colonels,low,Southland,0,0,STATUS_IN_PROGRESS
-401920714,2026-12-19T22:00Z,2026-12-19,288,Lipscomb Bisons,low,Atlantic Sun,2546,Southeast Missouri State Redhawks,low,Ohio Valley,0,0,STATUS_IN_PROGRESS
-401919053,2026-12-19T22:00Z,2026-12-19,2628,TCU Horned Frogs,power6,Big 12,107,Holy Cross Crusaders,low,Patriot League,0,1,STATUS_IN_PROGRESS
-401911829,2026-12-19T22:00Z,2026-12-19,2535,Samford Bulldogs,low,Southern,2747,Wofford Terriers,low,Southern,0,0,STATUS_IN_PROGRESS
-401925092,2026-12-19T22:30Z,2026-12-19,292,UT Rio Grande Valley Vaqueros,low,Southland,2617,Stephen F. Austin Lumberjacks,low,Southland,0,0,STATUS_HALFTIME
-401911956,2026-12-19T22:30Z,2026-12-19,6,South Alabama Jaguars,mid,Sun Belt,295,Old Dominion Monarchs,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
-401909768,2026-12-19T22:30Z,2026-12-19,2509,Purdue Boilermakers,power6,Big Ten,38,Colorado Buffaloes,power6,Big 12,1,1,STATUS_HALFTIME
+401925092,2026-12-19T22:30Z,2026-12-19,292,UT Rio Grande Valley Vaqueros,low,Southland,2617,Stephen F. Austin Lumberjacks,low,Southland,0,0,STATUS_IN_PROGRESS
+401909768,2026-12-19T22:30Z,2026-12-19,2509,Purdue Boilermakers,power6,Big Ten,38,Colorado Buffaloes,power6,Big 12,1,1,STATUS_IN_PROGRESS
 401922228,2026-12-19T23:00Z,2026-12-19,250,UT Arlington Mavericks,low,United Athletic,2454,North Florida Ospreys,low,Atlantic Sun,0,0,STATUS_IN_PROGRESS
-401920822,2026-12-19T23:00Z,2026-12-19,2837,East Texas A&M Lions,low,Southland,2545,SE Louisiana Lions,low,Southland,0,0,STATUS_HALFTIME
-401911215,2026-12-19T23:00Z,2026-12-19,45,George Washington Revolutionaries,mid,Atlantic 10,2539,San Francisco Dons,mid,West Coast,1,1,STATUS_HALFTIME
-401911193,2026-12-19T23:00Z,2026-12-19,2335,Liberty Flames,mid,Conference USA,2168,Dayton Flyers,mid,Atlantic 10,0,1,STATUS_HALFTIME
+401920822,2026-12-19T23:00Z,2026-12-19,2837,East Texas A&M Lions,low,Southland,2545,SE Louisiana Lions,low,Southland,0,0,STATUS_IN_PROGRESS
+401911215,2026-12-19T23:00Z,2026-12-19,45,George Washington Revolutionaries,mid,Atlantic 10,2539,San Francisco Dons,mid,West Coast,1,1,STATUS_IN_PROGRESS
+401911193,2026-12-19T23:00Z,2026-12-19,2335,Liberty Flames,mid,Conference USA,2168,Dayton Flyers,mid,Atlantic 10,0,1,STATUS_IN_PROGRESS
 401909747,2026-12-19T23:30Z,2026-12-19,12,Arizona Wildcats,power6,Big 12,8,Arkansas Razorbacks,power6,Southeastern,1,1,STATUS_IN_PROGRESS
 401920573,2026-12-19T23:30Z,2026-12-19,269,Marquette Golden Eagles,power6,Big East,2752,Xavier Musketeers,power6,Big East,0,1,STATUS_IN_PROGRESS
-401918964,2026-12-20T00:00Z,2026-12-19,145,Ole Miss Rebels,power6,Southeastern,152,NC State Wolfpack,power6,Atlantic Coast,1,1,STATUS_SCHEDULED
-401921761,2026-12-20T00:00Z,2026-12-19,254,Utah Utes,power6,Big 12,2534,Sam Houston Bearkats,mid,Conference USA,0,1,STATUS_SCHEDULED
-401921146,2026-12-20T00:00Z,2026-12-19,2210,Elon Phoenix,mid,Coastal Athletic Association,2410,Montreat Cavaliers,low,,0,1,STATUS_SCHEDULED
-401917579,2026-12-20T00:30Z,2026-12-19,2547,Seattle U Redhawks,mid,West Coast,265,Washington State Cougars,power6,Pac-12,1,1,STATUS_SCHEDULED
+401918964,2026-12-20T00:00Z,2026-12-19,145,Ole Miss Rebels,power6,Southeastern,152,NC State Wolfpack,power6,Atlantic Coast,1,1,STATUS_IN_PROGRESS
+401921761,2026-12-20T00:00Z,2026-12-19,254,Utah Utes,power6,Big 12,2534,Sam Houston Bearkats,mid,Conference USA,0,1,STATUS_HALFTIME
+401921146,2026-12-20T00:00Z,2026-12-19,2210,Elon Phoenix,mid,Coastal Athletic Association,2410,Montreat Cavaliers,low,,0,1,STATUS_IN_PROGRESS
+401917579,2026-12-20T00:30Z,2026-12-19,2547,Seattle U Redhawks,mid,West Coast,265,Washington State Cougars,power6,Pac-12,1,1,STATUS_IN_PROGRESS
 401920572,2026-12-20T01:00Z,2026-12-19,156,Creighton Bluejays,power6,Big East,222,Villanova Wildcats,power6,Big East,0,1,STATUS_SCHEDULED
 401917945,2026-12-20T01:00Z,2026-12-19,198,Oral Roberts Golden Eagles,low,Summit League,2110,Central Arkansas Bears,low,United Athletic,0,0,STATUS_SCHEDULED
 401917580,2026-12-20T01:00Z,2026-12-19,2501,Portland Pilots,mid,West Coast,2751,Wyoming Cowboys,mid,Mountain West,0,1,STATUS_SCHEDULED
