@@ -1,20 +1,14 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401926760,2026-12-20T19:00Z,2026-12-20,2229,Florida International Panthers,mid,Conference USA,2329,Lehigh Mountain Hawks,low,Patriot League,0,1,STATUS_IN_PROGRESS
-401924848,2026-12-20T19:00Z,2026-12-20,2184,Duquesne Dukes,mid,Atlantic 10,315,Niagara Purple Eagles,low,Metro,0,1,STATUS_IN_PROGRESS
-401920699,2026-12-20T19:00Z,2026-12-20,2523,Robert Morris Colonials,low,Horizon League,261,Vermont Catamounts,low,America East,0,0,STATUS_END_PERIOD
-401920243,2026-12-20T19:00Z,2026-12-20,159,Dartmouth Big Green,low,Ivy League,2529,Sacred Heart Pioneers,low,Metro,0,0,STATUS_END_PERIOD
-401916311,2026-12-20T19:00Z,2026-12-20,135,Minnesota Golden Gophers,power6,Big Ten,2016,Alcorn State Braves,low,Southwestern Athletic,0,1,STATUS_IN_PROGRESS
-401906789,2026-12-20T19:00Z,2026-12-20,61,Georgia Bulldogs,power6,Southeastern,2241,Gardner-Webb Runnin' Bulldogs,low,Big South,0,1,STATUS_IN_PROGRESS
 401920433,2026-12-20T20:00Z,2026-12-20,258,Virginia Cavaliers,power6,Atlantic Coast,41,UConn Huskies,power6,Big East,1,1,STATUS_IN_PROGRESS
-401926014,2026-12-20T20:00Z,2026-12-20,2393,Middle Tennessee Blue Raiders,mid,Conference USA,2370,UT Southern Firehawks,low,,0,1,STATUS_HALFTIME
+401926014,2026-12-20T20:00Z,2026-12-20,2393,Middle Tennessee Blue Raiders,mid,Conference USA,2370,UT Southern Firehawks,low,,0,1,STATUS_IN_PROGRESS
 401918062,2026-12-20T20:00Z,2026-12-20,25,California Golden Bears,power6,Atlantic Coast,2582,Southern Jaguars,low,Southwestern Athletic,0,1,STATUS_IN_PROGRESS
 401911259,2026-12-20T20:00Z,2026-12-20,139,Saint Louis Billikens,mid,Atlantic 10,2296,Jackson State Tigers,low,Southwestern Athletic,0,1,STATUS_IN_PROGRESS
-401919766,2026-12-20T21:00Z,2026-12-20,158,Nebraska Cornhuskers,power6,Big Ten,161,Fairleigh Dickinson Knights,low,Northeast,0,1,STATUS_SCHEDULED
-401906858,2026-12-20T21:00Z,2026-12-20,2633,Tennessee Volunteers,power6,Southeastern,2368,Marist Red Foxes,low,Metro,0,1,STATUS_SCHEDULED
-401925891,2026-12-20T21:00Z,2026-12-20,2458,Northern Colorado Bears,low,Big Sky,2518,Regis University REGIS UNIVERSITY,low,,0,0,STATUS_SCHEDULED
-401925835,2026-12-20T21:00Z,2026-12-20,249,North Texas Mean Green,mid,American,2065,Bethune-Cookman Wildcats,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
-401920360,2026-12-20T21:00Z,2026-12-20,108,Harvard Crimson,low,Ivy League,94,Northern Kentucky Norse,low,Horizon League,0,0,STATUS_SCHEDULED
-401925920,2026-12-20T21:30Z,2026-12-20,2483,Oregon Ducks,power6,Big Ten,2502,Portland State Vikings,low,Big Sky,0,1,STATUS_SCHEDULED
+401919766,2026-12-20T21:00Z,2026-12-20,158,Nebraska Cornhuskers,power6,Big Ten,161,Fairleigh Dickinson Knights,low,Northeast,0,1,STATUS_IN_PROGRESS
+401906858,2026-12-20T21:00Z,2026-12-20,2633,Tennessee Volunteers,power6,Southeastern,2368,Marist Red Foxes,low,Metro,0,1,STATUS_IN_PROGRESS
+401925891,2026-12-20T21:00Z,2026-12-20,2458,Northern Colorado Bears,low,Big Sky,2518,Regis University Rangers,low,,0,0,STATUS_HALFTIME
+401925835,2026-12-20T21:00Z,2026-12-20,249,North Texas Mean Green,mid,American,2065,Bethune-Cookman Wildcats,low,Southwestern Athletic,0,1,STATUS_IN_PROGRESS
+401920360,2026-12-20T21:00Z,2026-12-20,108,Harvard Crimson,low,Ivy League,94,Northern Kentucky Norse,low,Horizon League,0,0,STATUS_IN_PROGRESS
+401925920,2026-12-20T21:30Z,2026-12-20,2483,Oregon Ducks,power6,Big Ten,2502,Portland State Vikings,low,Big Sky,0,1,STATUS_IN_PROGRESS
 401920163,2026-12-20T22:00Z,2026-12-20,2239,Cal State Fullerton Titans,mid,Big West,3101,Utah Tech Trailblazers,low,Big Sky,0,1,STATUS_SCHEDULED
 401925884,2026-12-20T23:00Z,2026-12-20,147,Montana State Bobcats,low,Big Sky,155,North Dakota Fighting Hawks,low,Summit League,0,0,STATUS_SCHEDULED
 401923266,2026-12-20T23:00Z,2026-12-20,2226,Florida Atlantic Owls,mid,American,36,Colorado State Rams,power6,Pac-12,1,1,STATUS_SCHEDULED
