@@ -1,12 +1,12 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401920928,2026-12-20T17:00Z,2026-12-20,116,Mount St. Mary's Mountaineers,low,Metro,3164,Central Penn Knights,low,,0,0,STATUS_HALFTIME
+401920928,2026-12-20T17:00Z,2026-12-20,116,Mount St. Mary's Mountaineers,low,Metro,3164,Central Penn Knights,low,,0,0,STATUS_IN_PROGRESS
 401920779,2026-12-20T17:00Z,2026-12-20,2142,Colgate Raiders,low,Patriot League,2561,Siena Saints,low,Metro,0,0,STATUS_IN_PROGRESS
 401912237,2026-12-20T17:00Z,2026-12-20,164,Rutgers Scarlet Knights,power6,Big Ten,349,Army Black Knights,low,Patriot League,0,1,STATUS_IN_PROGRESS
-401909560,2026-12-20T17:00Z,2026-12-20,103,Boston College Eagles,power6,Atlantic Coast,2441,New Haven Chargers,low,Northeast,0,1,STATUS_HALFTIME
+401909560,2026-12-20T17:00Z,2026-12-20,103,Boston College Eagles,power6,Atlantic Coast,2441,New Haven Chargers,low,Northeast,0,1,STATUS_IN_PROGRESS
 401909703,2026-12-20T18:00Z,2026-12-20,52,Florida State Seminoles,power6,Atlantic Coast,248,Houston Cougars,power6,Big 12,1,1,STATUS_IN_PROGRESS
-401923404,2026-12-20T18:00Z,2026-12-20,2349,UMass Lowell River Hawks,low,America East,104,Boston University Terriers,low,Patriot League,0,0,STATUS_SCHEDULED
-401923313,2026-12-20T18:00Z,2026-12-20,160,New Hampshire Wildcats,low,America East,2363,Manhattan Jaspers,low,Metro,0,0,STATUS_SCHEDULED
-401920910,2026-12-20T18:00Z,2026-12-20,2803,Bryant Bulldogs,low,America East,48,Delaware Blue Hens,mid,Conference USA,0,1,STATUS_SCHEDULED
+401923404,2026-12-20T18:00Z,2026-12-20,2349,UMass Lowell River Hawks,low,America East,104,Boston University Terriers,low,Patriot League,0,0,STATUS_IN_PROGRESS
+401923313,2026-12-20T18:00Z,2026-12-20,160,New Hampshire Wildcats,low,America East,2363,Manhattan Jaspers,low,Metro,0,0,STATUS_IN_PROGRESS
+401920910,2026-12-20T18:00Z,2026-12-20,2803,Bryant Bulldogs,low,America East,48,Delaware Blue Hens,mid,Conference USA,0,1,STATUS_IN_PROGRESS
 401919045,2026-12-20T18:00Z,2026-12-20,197,Oklahoma State Cowboys,power6,Big 12,77,Northwestern Wildcats,power6,Big Ten,1,1,STATUS_IN_PROGRESS
 401926760,2026-12-20T19:00Z,2026-12-20,2229,Florida International Panthers,mid,Conference USA,2329,Lehigh Mountain Hawks,low,Patriot League,0,1,STATUS_SCHEDULED
 401924848,2026-12-20T19:00Z,2026-12-20,2184,Duquesne Dukes,mid,Atlantic 10,315,Niagara Purple Eagles,low,Metro,0,1,STATUS_SCHEDULED
