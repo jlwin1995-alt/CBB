@@ -5574,3 +5574,13 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-19,401925870,Tulsa Golden Hurricane,Utah State Aggies,prizepicks,player_points,Mason Falslev,21.5,-137,-137.0,2026-12-19T18:28:24+00:00,21.0,32.0,under,22.82,11,18.53,-2.97,under,,0,
 2026-12-19,401925870,Tulsa Golden Hurricane,Utah State Aggies,prizepicks,player_points_rebounds_assists,Mason Falslev,30.5,-137,-137.0,2026-12-19T18:28:24+00:00,38.0,32.0,over,34.55,11,28.37,-2.13,under,,0,
 2026-12-19,401925870,Tulsa Golden Hurricane,Utah State Aggies,prizepicks,player_rebounds,Mason Falslev,5.0,-137,-137.0,2026-12-19T18:28:24+00:00,11.0,32.0,over,6.64,11,5.87,0.87,over,,0,
+2026-12-20,401912237,Rutgers Scarlet Knights,Army Knights,prizepicks,player_points,Christian Gurdak,14.5,-137,-137.0,2026-12-20T16:51:09+00:00,16.0,23.0,over,15.3,10,11.59,-2.91,under,15.5,1,-1.0
+2026-12-20,401912237,Rutgers Scarlet Knights,Army Knights,prizepicks,player_points_rebounds_assists,Christian Gurdak,22.5,-137,-137.0,2026-12-20T16:51:09+00:00,24.0,23.0,over,23.2,10,18.66,-3.84,under,,0,
+2026-12-20,401912237,Rutgers Scarlet Knights,Army Knights,prizepicks,player_rebounds,Christian Gurdak,6.5,-137,-137.0,2026-12-20T16:51:09+00:00,7.0,23.0,over,7.1,10,6.4,-0.1,under,6.5,1,0.0
+2026-12-20,401912237,Rutgers Scarlet Knights,Army Knights,prizepicks,player_points,Lino Mark,13.5,-137,-137.0,2026-12-20T16:51:09+00:00,10.0,29.0,under,13.3,10,11.94,-1.56,under,13.5,1,0.0
+2026-12-20,401912237,Rutgers Scarlet Knights,Army Knights,prizepicks,player_points_rebounds_assists,Lino Mark,20.5,-137,-137.0,2026-12-20T16:51:09+00:00,30.0,29.0,over,22.2,10,18.73,-1.77,under,,0,
+2026-12-20,401912237,Rutgers Scarlet Knights,Army Knights,prizepicks,player_rebounds,Lino Mark,4.0,-137,-137.0,2026-12-20T16:51:09+00:00,10.0,29.0,over,5.3,10,3.95,-0.05,under,4.5,1,-0.5
+2026-12-20,401912237,Rutgers Scarlet Knights,Army Knights,prizepicks,player_threes,Lino Mark,0.5,-137,-137.0,2026-12-20T16:51:09+00:00,1.0,29.0,over,0.7,10,0.74,0.24,over,0.5,1,0.0
+2026-12-20,401912237,Rutgers Scarlet Knights,Army Knights,prizepicks,player_assists,Tariq Francis,2.5,-137,-137.0,2026-12-20T16:51:09+00:00,1.0,28.0,under,2.55,11,2.99,0.49,over,2.5,1,0.0
+2026-12-20,401912237,Rutgers Scarlet Knights,Army Knights,prizepicks,player_points,Tariq Francis,15.5,-137,-137.0,2026-12-20T14:51:08+00:00,19.0,28.0,over,15.18,11,17.32,1.82,over,15.5,1,0.0
+2026-12-20,401912237,Rutgers Scarlet Knights,Army Knights,prizepicks,player_points_rebounds_assists,Tariq Francis,20.5,-137,-137.0,2026-12-20T16:51:09+00:00,23.0,28.0,over,19.55,11,22.81,2.31,over,,0,
