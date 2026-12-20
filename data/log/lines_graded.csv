@@ -5623,6 +5623,8 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-20,401919045,Oklahoma St Cowboys,Northwestern Wildcats,prizepicks,player_points,LA Pratt,17.5,-137,-137.0,2026-12-20T18:02:18+00:00,16.0,28.0,under,15.67,12,14.48,-3.02,under,,0,
 2026-12-20,401919045,Oklahoma St Cowboys,Northwestern Wildcats,prizepicks,player_points_rebounds_assists,LA Pratt,23.5,-137,-137.0,2026-12-20T18:02:18+00:00,17.0,28.0,under,21.92,12,20.59,-2.91,under,,0,
 2026-12-20,401919045,Oklahoma St Cowboys,Northwestern Wildcats,prizepicks,player_rebounds,LA Pratt,3.5,-137,-137.0,2026-12-20T18:02:18+00:00,1.0,28.0,under,4.0,12,3.6,0.1,over,,0,
+2026-12-20,401919766,Nebraska Cornhuskers,Fairleigh Dickinson Knights,prizepicks,player_points,Pryce Sandfort,19.5,-137,-137.0,2026-12-20T20:50:55+00:00,12.0,26.0,under,19.25,12,18.17,-1.33,under,19.5,1,0.0
+2026-12-20,401919766,Nebraska Cornhuskers,Fairleigh Dickinson Knights,prizepicks,player_threes,Pryce Sandfort,4.5,-137,-137.0,2026-12-20T20:50:55+00:00,2.0,26.0,under,3.67,12,3.42,-1.08,under,4.5,1,0.0
 2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_assists,Braylon Mullins,1.5,-137,-137.0,2026-12-20T18:51:16+00:00,5.0,35.0,over,1.91,11,1.71,0.21,over,1.5,1,0.0
 2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points,Braylon Mullins,16.5,-137,-137.0,2026-12-20T18:51:16+00:00,10.0,35.0,under,17.91,11,13.86,-2.64,under,17.5,2,-1.0
 2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points_rebounds_assists,Braylon Mullins,21.5,-137,-137.0,2026-12-20T18:51:16+00:00,17.0,35.0,under,23.18,11,18.87,-2.63,under,,0,
