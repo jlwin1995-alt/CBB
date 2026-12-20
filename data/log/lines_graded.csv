@@ -5623,3 +5623,27 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-20,401919045,Oklahoma St Cowboys,Northwestern Wildcats,prizepicks,player_points,LA Pratt,17.5,-137,-137.0,2026-12-20T18:02:18+00:00,16.0,28.0,under,15.67,12,14.48,-3.02,under,,0,
 2026-12-20,401919045,Oklahoma St Cowboys,Northwestern Wildcats,prizepicks,player_points_rebounds_assists,LA Pratt,23.5,-137,-137.0,2026-12-20T18:02:18+00:00,17.0,28.0,under,21.92,12,20.59,-2.91,under,,0,
 2026-12-20,401919045,Oklahoma St Cowboys,Northwestern Wildcats,prizepicks,player_rebounds,LA Pratt,3.5,-137,-137.0,2026-12-20T18:02:18+00:00,1.0,28.0,under,4.0,12,3.6,0.1,over,,0,
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_assists,Braylon Mullins,1.5,-137,-137.0,2026-12-20T18:51:16+00:00,5.0,35.0,over,1.91,11,1.71,0.21,over,1.5,1,0.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points,Braylon Mullins,16.5,-137,-137.0,2026-12-20T18:51:16+00:00,10.0,35.0,under,17.91,11,13.86,-2.64,under,17.5,2,-1.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points_rebounds_assists,Braylon Mullins,21.5,-137,-137.0,2026-12-20T18:51:16+00:00,17.0,35.0,under,23.18,11,18.87,-2.63,under,,0,
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_rebounds,Braylon Mullins,3.5,-137,-137.0,2026-12-20T18:51:16+00:00,2.0,35.0,under,3.36,11,3.3,-0.2,under,3.5,1,0.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_threes,Braylon Mullins,2.5,-137,-137.0,2026-12-20T18:51:16+00:00,1.0,35.0,under,3.18,11,2.41,-0.09,under,2.5,1,0.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points,Chance Mallory,12.5,-137,-137.0,2026-12-20T18:51:16+00:00,13.0,36.0,over,14.09,11,12.06,-0.44,under,12.5,2,0.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points_rebounds_assists,Chance Mallory,20.5,-137,-137.0,2026-12-20T18:51:16+00:00,21.0,36.0,over,23.91,11,20.7,0.2,over,,0,
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_threes,Chance Mallory,1.5,-137,-137.0,2026-12-20T18:51:16+00:00,0.0,36.0,under,2.18,11,1.61,0.11,over,1.5,1,0.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points,Colben Landrew,12.5,-137,-137.0,2026-12-20T18:51:16+00:00,8.0,38.0,under,12.36,11,12.29,-0.21,under,13.5,2,-1.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points,Jayden Ross,10.5,-137,-137.0,2026-12-20T18:51:16+00:00,10.0,37.0,under,11.09,11,8.48,-2.02,under,10.0,2,0.5
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points_rebounds_assists,Jayden Ross,13.5,-137,-137.0,2026-12-20T18:51:16+00:00,15.0,37.0,over,14.82,11,13.13,-0.37,under,,0,
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points,Johann Grunloh,11.5,-137,-137.0,2026-12-20T18:51:16+00:00,12.0,36.0,over,11.25,12,10.01,-1.49,under,11.5,2,0.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points_rebounds_assists,Johann Grunloh,19.5,-137,-137.0,2026-12-20T18:51:16+00:00,22.0,36.0,over,20.67,12,18.21,-1.29,under,,0,
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_rebounds,Johann Grunloh,7.0,-137,-137.0,2026-12-20T18:51:16+00:00,8.0,36.0,over,7.42,12,6.83,-0.17,under,7.5,2,-0.5
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points,Sam Lewis,14.5,-137,-137.0,2026-12-20T18:51:16+00:00,19.0,36.0,over,15.83,12,12.76,-1.74,under,14.5,2,0.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points_rebounds_assists,Sam Lewis,19.5,-137,-137.0,2026-12-20T18:51:16+00:00,27.0,36.0,over,22.08,12,18.12,-1.38,under,,0,
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_rebounds,Sam Lewis,3.5,-137,-137.0,2026-12-20T18:51:16+00:00,6.0,36.0,over,4.17,12,3.71,0.21,over,3.5,1,0.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points,Silas Demary Jr.,14.5,-137,-137.0,2026-12-20T18:51:16+00:00,23.0,39.0,over,14.55,11,12.84,-1.66,under,14.5,2,0.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points_rebounds_assists,Silas Demary Jr.,23.5,-137,-137.0,2026-12-20T18:51:16+00:00,33.0,39.0,over,24.64,11,23.07,-0.43,under,,0,
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_threes,Silas Demary Jr.,1.5,-137,-137.0,2026-12-20T18:51:16+00:00,2.0,39.0,over,1.64,11,1.37,-0.13,under,1.5,1,0.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_assists,Thijs De Ridder,1.5,-137,-137.0,2026-12-20T18:51:16+00:00,3.0,36.0,over,2.25,12,1.82,0.32,over,1.5,1,0.0
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points,Thijs De Ridder,13.5,-137,-137.0,2026-12-20T18:51:16+00:00,19.0,36.0,over,13.75,12,14.21,0.71,over,14.0,2,-0.5
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_points_rebounds_assists,Thijs De Ridder,21.5,-137,-137.0,2026-12-20T18:51:16+00:00,27.0,36.0,over,23.5,12,22.32,0.82,over,,0,
+2026-12-20,401920433,Virginia Cavaliers,UConn Huskies,prizepicks,player_rebounds,Thijs De Ridder,6.5,-137,-137.0,2026-12-20T18:51:16+00:00,5.0,36.0,under,7.5,12,6.29,-0.21,under,6.5,2,0.0
