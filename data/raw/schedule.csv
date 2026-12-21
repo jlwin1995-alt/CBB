@@ -32,7 +32,7 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401909692,2026-12-22T00:00Z,2026-12-21,150,Duke Blue Devils,power6,Atlantic Coast,2641,Texas Tech Red Raiders,power6,Big 12,1,1,STATUS_SCHEDULED
 401906777,2026-12-22T00:00Z,2026-12-21,57,Florida Gators,power6,Southeastern,50,Florida A&M Rattlers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
 401921771,2026-12-22T00:00Z,2026-12-21,277,West Virginia Mountaineers,power6,Big 12,2569,South Carolina State Bulldogs,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
-401932058,2026-12-22T00:00Z,2026-12-21,2437,Omaha Mavericks,low,Summit League,47,Howard Bison,low,Mid-Eastern Athletic,1,0,STATUS_SCHEDULED
+401932058,2026-12-22T00:00Z,2026-12-21,47,Howard Bison,low,Mid-Eastern Athletic,2437,Omaha Mavericks,low,Summit League,1,0,STATUS_SCHEDULED
 401926791,2026-12-22T00:00Z,2026-12-21,338,Kennesaw State Owls,mid,Conference USA,2890,Reinhardt Eagles,low,,0,1,STATUS_SCHEDULED
 401924943,2026-12-22T00:00Z,2026-12-21,2275,Hofstra Pride,mid,Coastal Athletic Association,2083,Bucknell Bison,low,Patriot League,0,1,STATUS_SCHEDULED
 401924863,2026-12-22T00:00Z,2026-12-21,2492,Pepperdine Waves,mid,West Coast,2514,Quinnipiac Bobcats,low,Metro,0,1,STATUS_SCHEDULED
