@@ -1,13 +1,7 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401925920,2026-12-20T21:30Z,2026-12-20,2483,Oregon Ducks,power6,Big Ten,2502,Portland State Vikings,low,Big Sky,0,1,STATUS_IN_PROGRESS
-401920163,2026-12-20T22:00Z,2026-12-20,2239,Cal State Fullerton Titans,mid,Big West,3101,Utah Tech Trailblazers,low,Big Sky,0,1,STATUS_IN_PROGRESS
-401925884,2026-12-20T23:00Z,2026-12-20,147,Montana State Bobcats,low,Big Sky,155,North Dakota Fighting Hawks,low,Summit League,0,0,STATUS_IN_PROGRESS
-401923266,2026-12-20T23:00Z,2026-12-20,36,Colorado State Rams,power6,Pac-12,2226,Florida Atlantic Owls,mid,American,1,1,STATUS_IN_PROGRESS
-401929397,2026-12-21T00:00Z,2026-12-20,2309,Kent State Golden Flashes,mid,Mid-American,2437,Omaha Mavericks,low,Summit League,1,1,STATUS_SCHEDULED
-401917582,2026-12-21T00:00Z,2026-12-20,9,Arizona State Sun Devils,power6,Big 12,301,San Diego Toreros,mid,West Coast,0,1,STATUS_SCHEDULED
-401913533,2026-12-21T00:30Z,2026-12-20,142,Missouri Tigers,power6,Southeastern,356,Illinois Fighting Illini,power6,Big Ten,1,1,STATUS_SCHEDULED
-401911236,2026-12-21T01:30Z,2026-12-20,2350,Loyola Chicago Ramblers,mid,Atlantic 10,2440,Nevada Wolf Pack,mid,Mountain West,1,1,STATUS_SCHEDULED
-401930158,2026-12-21T02:00Z,2026-12-20,2638,UTEP Miners,mid,Mountain West,47,Howard Bison,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
+401913533,2026-12-21T00:30Z,2026-12-20,142,Missouri Tigers,power6,Southeastern,356,Illinois Fighting Illini,power6,Big Ten,1,1,STATUS_IN_PROGRESS
+401911236,2026-12-21T01:30Z,2026-12-20,2350,Loyola Chicago Ramblers,mid,Atlantic 10,2440,Nevada Wolf Pack,mid,Mountain West,1,1,STATUS_IN_PROGRESS
+401930158,2026-12-21T02:20Z,2026-12-20,2638,UTEP Miners,mid,Mountain West,47,Howard Bison,low,Mid-Eastern Athletic,0,1,STATUS_SCHEDULED
 401929008,2026-12-21T03:00Z,2026-12-20,62,Hawai'i Rainbow Warriors,mid,Mountain West,300,UC Irvine Anteaters,mid,Big West,0,1,STATUS_SCHEDULED
 401911060,2026-12-21T16:00Z,2026-12-21,113,Massachusetts Minutemen,mid,Mid-American,2660,UMass Boston Beacons,low,,0,1,STATUS_SCHEDULED
 401926185,2026-12-21T17:00Z,2026-12-21,2430,UNC Greensboro Spartans,low,Southern,108942,Carolina University Bruins,low,,0,0,STATUS_SCHEDULED
