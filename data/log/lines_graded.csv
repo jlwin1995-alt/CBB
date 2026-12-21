@@ -362,7 +362,7 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-11-12,401919041,Texas A&M Aggies,Oklahoma St Cowboys,prizepicks,player_points,Julius Halaifonua,8.5,-137,-137.0,2026-11-12T22:01:24+00:00,10.0,24.0,over,,2,8.66,0.16,over,,0,
 2026-11-12,401919041,Texas A&M Aggies,Oklahoma St Cowboys,prizepicks,player_points,Kashie Natt,10.5,-137,-137.0,2026-11-12T22:01:24+00:00,12.0,25.0,over,,2,10.3,-0.2,under,,0,
 2026-11-12,401919041,Texas A&M Aggies,Oklahoma St Cowboys,prizepicks,player_rebounds,Kashie Natt,5.5,-137,-137.0,2026-11-12T22:01:24+00:00,5.0,25.0,under,,2,6.46,0.96,over,,0,
-2026-11-12,401919041,Texas A&M Aggies,Oklahoma St Cowboys,prizepicks,player_points,Luka Bogavac,8.0,-137,-137.0,2026-11-12T22:01:24+00:00,3.0,9.0,under,,2,9.28,1.28,over,,0,
+2026-11-12,401919041,Texas A&M Aggies,Oklahoma St Cowboys,prizepicks,player_points,Luka Bogavac,8.5,-137,-137.0,2026-11-12T22:01:24+00:00,3.0,9.0,under,,2,9.28,0.78,over,,0,
 2026-11-12,401919041,Texas A&M Aggies,Oklahoma St Cowboys,prizepicks,player_points,Mackenzie Mgbako,11.5,-137,-137.0,2026-11-12T22:01:24+00:00,7.0,19.0,under,10.33,3,8.88,-2.62,under,11.5,2,0.0
 2026-11-13,401902278,Butler Bulldogs,Pittsburgh Panthers,prizepicks,player_assists,Baye Ndongo,1.5,-137,-137.0,2026-11-13T22:00:53+00:00,1.0,29.0,under,1.67,3,1.96,0.46,over,,0,
 2026-11-13,401902278,Butler Bulldogs,Pittsburgh Panthers,prizepicks,player_points,Baye Ndongo,14.0,-137,-137.0,2026-11-13T22:00:53+00:00,13.0,29.0,under,16.0,3,12.55,-1.45,under,,0,
@@ -5716,6 +5716,27 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-20,401929008,Hawai'i Rainbow Warriors,UC Irvine Anteaters,prizepicks,player_points_rebounds_assists,Jaden Matingou,16.5,-137,-137.0,2026-12-21T02:08:52+00:00,19.0,22.0,over,15.78,9,16.8,0.3,over,,0,
 2026-12-20,401929008,Hawai'i Rainbow Warriors,UC Irvine Anteaters,prizepicks,player_points,Manie Joses,8.5,-137,-137.0,2026-12-21T02:08:52+00:00,12.0,35.0,over,9.4,5,6.02,-2.48,under,,0,
 2026-12-20,401929008,Hawai'i Rainbow Warriors,UC Irvine Anteaters,prizepicks,player_points_rebounds_assists,Manie Joses,15.5,-137,-137.0,2026-12-21T02:08:52+00:00,18.0,35.0,over,18.2,5,12.01,-3.49,under,,0,
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_assists,Caleb Walker,1.5,-137,-137.0,2026-12-21T19:51:05+00:00,3.0,34.0,over,1.27,11,1.5,0.0,over,1.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_points,Caleb Walker,16.5,-137,-137.0,2026-12-21T19:51:05+00:00,27.0,34.0,over,15.82,11,16.02,-0.48,under,17.5,1,-1.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_points_rebounds_assists,Caleb Walker,27.5,-137,-137.0,2026-12-21T19:51:05+00:00,42.0,34.0,over,25.82,11,25.18,-2.32,under,,0,
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_rebounds,Caleb Walker,8.5,-137,-137.0,2026-12-21T19:51:05+00:00,12.0,34.0,over,8.73,11,7.65,-0.85,under,8.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_assists,Grant Best,3.5,-137,-137.0,2026-12-21T19:51:05+00:00,11.0,32.0,over,3.25,12,2.97,-0.53,under,3.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_points,Grant Best,10.5,-137,-137.0,2026-12-21T19:51:05+00:00,16.0,32.0,over,11.17,12,10.97,0.47,over,11.5,1,-1.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_points_rebounds_assists,Grant Best,20.5,-137,-137.0,2026-12-21T19:51:05+00:00,32.0,32.0,over,20.67,12,19.44,-1.06,under,,0,
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_rebounds,Grant Best,6.5,-137,-137.0,2026-12-21T19:51:05+00:00,5.0,32.0,under,6.25,12,5.5,-1.0,under,6.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_points,Josh Gatete,3.5,-137,-137.0,2026-12-21T19:51:05+00:00,7.0,23.0,over,3.42,12,4.44,0.94,over,3.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_points_rebounds_assists,Josh Gatete,7.5,-137,-137.0,2026-12-21T19:51:05+00:00,17.0,23.0,over,6.08,12,8.07,0.57,over,,0,
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_rebounds,Josh Gatete,2.5,-137,-137.0,2026-12-21T19:51:05+00:00,8.0,23.0,over,1.92,12,2.67,0.17,over,2.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_threes,Josh Gatete,0.5,-137,-137.0,2026-12-21T19:51:05+00:00,2.0,23.0,over,0.83,12,0.79,0.29,over,0.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_assists,Kam Sanders,4.5,-137,-137.0,2026-12-21T19:51:05+00:00,1.0,32.0,under,4.0,12,4.09,-0.41,under,,0,
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_points,Kam Sanders,21.5,-137,-137.0,2026-12-21T19:51:05+00:00,29.0,32.0,over,22.58,12,18.0,-3.5,under,21.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_points_rebounds_assists,Kam Sanders,29.5,-137,-137.0,2026-12-21T19:51:05+00:00,38.0,32.0,over,30.42,12,26.13,-3.37,under,,0,
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_rebounds,Kam Sanders,3.5,-137,-137.0,2026-12-21T19:51:05+00:00,8.0,32.0,over,3.83,12,4.03,0.53,over,3.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_threes,Kam Sanders,1.5,-137,-137.0,2026-12-21T19:51:05+00:00,2.0,32.0,over,1.67,12,1.57,0.07,over,1.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_points,Lucas Hobin,14.5,-137,-137.0,2026-12-21T19:51:05+00:00,12.0,29.0,under,14.92,12,13.9,-0.6,under,14.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_points_rebounds_assists,Lucas Hobin,20.5,-137,-137.0,2026-12-21T19:51:05+00:00,20.0,29.0,under,20.67,12,18.27,-2.23,under,,0,
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_rebounds,Lucas Hobin,5.5,-137,-137.0,2026-12-21T19:51:05+00:00,6.0,29.0,over,5.25,12,3.7,-1.8,under,5.5,1,0.0
+2026-12-21,401911343,Air Force Falcons,Eastern Kentucky Colonels,prizepicks,player_threes,Lucas Hobin,2.5,-137,-137.0,2026-12-21T19:51:05+00:00,3.0,29.0,over,2.5,12,2.35,-0.15,under,2.5,1,0.0
 2026-12-21,401919791,Notre Dame Fighting Irish,Le Moyne Dolphins,prizepicks,player_points,Brady Koehler,14.5,-137,-137.0,2026-12-21T18:51:05+00:00,7.0,27.0,under,15.15,13,13.57,-0.93,under,15.5,1,-1.0
 2026-12-21,401919791,Notre Dame Fighting Irish,Le Moyne Dolphins,prizepicks,player_points,Braeden Shrewsberry,15.5,-137,-137.0,2026-12-21T18:51:05+00:00,19.0,27.0,over,16.92,12,14.63,-0.87,under,15.5,1,0.0
 2026-12-21,401919791,Notre Dame Fighting Irish,Le Moyne Dolphins,prizepicks,player_threes,Braeden Shrewsberry,3.5,-137,-137.0,2026-12-21T18:51:05+00:00,5.0,27.0,over,3.5,12,3.07,-0.43,under,3.5,1,0.0
@@ -5729,3 +5750,10 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-21,401920814,Texas A&M Aggies,North Florida Ospreys,prizepicks,player_points_rebounds_assists,Mackenzie Mgbako,28.5,-137,-137.0,2026-12-21T18:51:05+00:00,37.0,25.0,over,21.83,12,20.39,-8.11,under,,0,
 2026-12-21,401920814,Texas A&M Aggies,North Florida Ospreys,prizepicks,player_rebounds,Mackenzie Mgbako,7.5,-137,-137.0,2026-12-21T18:51:05+00:00,14.0,25.0,over,5.83,12,5.3,-2.2,under,7.5,1,0.0
 2026-12-21,401920814,Texas A&M Aggies,North Florida Ospreys,prizepicks,player_threes,Mackenzie Mgbako,2.5,-137,-137.0,2026-12-21T18:51:05+00:00,1.0,25.0,under,2.0,12,1.76,-0.74,under,2.5,1,0.0
+2026-12-21,401925735,Michigan Wolverines,Detroit Mercy Titans,prizepicks,player_assists,Elliot Cadeau,8.0,-137,-137.0,2026-12-21T20:51:06+00:00,10.0,31.0,over,6.75,12,6.91,-1.09,under,8.5,1,-0.5
+2026-12-21,401925735,Michigan Wolverines,Detroit Mercy Titans,prizepicks,player_points,Elliot Cadeau,14.5,-137,-137.0,2026-12-21T20:51:06+00:00,30.0,31.0,over,13.67,12,13.11,-1.39,under,15.5,1,-1.0
+2026-12-21,401925735,Michigan Wolverines,Detroit Mercy Titans,prizepicks,player_points_rebounds_assists,Elliot Cadeau,26.5,-137,-137.0,2026-12-21T20:51:06+00:00,47.0,31.0,over,24.33,12,23.39,-3.11,under,,0,
+2026-12-21,401925735,Michigan Wolverines,Detroit Mercy Titans,prizepicks,player_rebounds,Elliot Cadeau,3.5,-137,-137.0,2026-12-21T20:51:06+00:00,7.0,31.0,over,3.92,12,3.38,-0.12,under,3.5,1,0.0
+2026-12-21,401925735,Michigan Wolverines,Detroit Mercy Titans,prizepicks,player_points,Trey McKenney,17.5,-137,-137.0,2026-12-21T20:51:06+00:00,8.0,33.0,under,17.42,12,16.16,-1.34,under,18.5,1,-1.0
+2026-12-21,401925735,Michigan Wolverines,Detroit Mercy Titans,prizepicks,player_points_rebounds_assists,Trey McKenney,23.5,-137,-137.0,2026-12-21T20:51:06+00:00,17.0,33.0,under,23.92,12,21.92,-1.58,under,,0,
+2026-12-21,401925735,Michigan Wolverines,Detroit Mercy Titans,prizepicks,player_rebounds,Trey McKenney,4.0,-137,-137.0,2026-12-21T20:51:06+00:00,3.0,33.0,under,4.0,12,3.81,-0.19,under,3.5,1,0.5
