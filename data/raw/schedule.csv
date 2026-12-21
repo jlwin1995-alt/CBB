@@ -1,8 +1,7 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401911060,2026-12-21T16:00Z,2026-12-21,113,Massachusetts Minutemen,mid,Mid-American,2660,UMass Boston Beacons,low,,0,1,STATUS_HALFTIME
-401926185,2026-12-21T17:00Z,2026-12-21,2430,UNC Greensboro Spartans,low,Southern,108942,Carolina University Bruins,low,,0,0,STATUS_SCHEDULED
-401925715,2026-12-21T17:00Z,2026-12-21,2737,Winthrop Eagles,low,Big South,2648,Toccoa Falls Eagles,low,,0,0,STATUS_SCHEDULED
-401924996,2026-12-21T17:00Z,2026-12-21,2916,Incarnate Word Cardinals,low,Southland,2443,LSU New Orleans Privateers,low,Southland,0,0,STATUS_SCHEDULED
+401926185,2026-12-21T17:00Z,2026-12-21,2430,UNC Greensboro Spartans,low,Southern,108942,Carolina University Bruins,low,,0,0,STATUS_HALFTIME
+401925715,2026-12-21T17:00Z,2026-12-21,2737,Winthrop Eagles,low,Big South,2648,Toccoa Falls Eagles,low,,0,0,STATUS_HALFTIME
+401924996,2026-12-21T17:00Z,2026-12-21,2916,Incarnate Word Cardinals,low,Southland,2443,LSU New Orleans Privateers,low,Southland,0,0,STATUS_HALFTIME
 401921726,2026-12-21T18:00Z,2026-12-21,2390,Miami Hurricanes,power6,Atlantic Coast,2908,South Carolina Upstate Spartans,low,Big South,0,1,STATUS_SCHEDULED
 401929439,2026-12-21T18:00Z,2026-12-21,2653,Troy Trojans,mid,Sun Belt,2730,William Carey Crusaders,low,,0,1,STATUS_SCHEDULED
 401929363,2026-12-21T18:00Z,2026-12-21,250,UT Arlington Mavericks,low,United Athletic,3166,Arlington Baptist Patriots,low,,0,0,STATUS_SCHEDULED
