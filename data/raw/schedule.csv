@@ -1,17 +1,13 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401926185,2026-12-21T17:00Z,2026-12-21,2430,UNC Greensboro Spartans,low,Southern,108942,Carolina University Bruins,low,,0,0,STATUS_IN_PROGRESS
-401925715,2026-12-21T17:00Z,2026-12-21,2737,Winthrop Eagles,low,Big South,2648,Toccoa Falls Eagles,low,,0,0,STATUS_END_PERIOD
-401924996,2026-12-21T17:00Z,2026-12-21,2916,Incarnate Word Cardinals,low,Southland,2443,LSU New Orleans Privateers,low,Southland,0,0,STATUS_IN_PROGRESS
 401921726,2026-12-21T18:00Z,2026-12-21,2390,Miami Hurricanes,power6,Atlantic Coast,2908,South Carolina Upstate Spartans,low,Big South,0,1,STATUS_IN_PROGRESS
-401929439,2026-12-21T18:00Z,2026-12-21,2653,Troy Trojans,mid,Sun Belt,2730,William Carey Crusaders,low,,0,1,STATUS_HALFTIME
-401929363,2026-12-21T18:00Z,2026-12-21,250,UT Arlington Mavericks,low,United Athletic,3166,Arlington Baptist Patriots,low,,0,0,STATUS_HALFTIME
-401920970,2026-12-21T18:00Z,2026-12-21,2413,Morehead State Eagles,low,Ohio Valley,3077,Kentucky Christian Knights,low,,0,0,STATUS_HALFTIME
-401920814,2026-12-21T19:00Z,2026-12-21,245,Texas A&M Aggies,power6,Southeastern,2454,North Florida Ospreys,low,Atlantic Sun,0,1,STATUS_SCHEDULED
-401932195,2026-12-21T19:00Z,2026-12-21,2229,Florida International Panthers,mid,Conference USA,3174,Trinity College of Jacksonville Eagles,low,,0,1,STATUS_SCHEDULED
-401928392,2026-12-21T19:00Z,2026-12-21,2755,Grambling Tigers,low,Southwestern Athletic,2026,App State Mountaineers,mid,Sun Belt,0,1,STATUS_SCHEDULED
-401923310,2026-12-21T19:00Z,2026-12-21,311,Maine Black Bears,low,America East,2771,Merrimack Warriors,low,Metro,0,0,STATUS_SCHEDULED
-401921112,2026-12-21T19:00Z,2026-12-21,91,Bellarmine Knights,low,Atlantic Sun,130262,IU Columbus Crimson Pride,low,,0,0,STATUS_SCHEDULED
-401919791,2026-12-21T19:00Z,2026-12-21,87,Notre Dame Fighting Irish,power6,Atlantic Coast,2330,Le Moyne Dolphins,low,Northeast,0,1,STATUS_SCHEDULED
+401929439,2026-12-21T18:00Z,2026-12-21,2653,Troy Trojans,mid,Sun Belt,2730,William Carey Crusaders,low,,0,1,STATUS_IN_PROGRESS
+401929363,2026-12-21T18:00Z,2026-12-21,250,UT Arlington Mavericks,low,United Athletic,3166,Arlington Baptist Patriots,low,,0,0,STATUS_IN_PROGRESS
+401920814,2026-12-21T19:00Z,2026-12-21,245,Texas A&M Aggies,power6,Southeastern,2454,North Florida Ospreys,low,Atlantic Sun,0,1,STATUS_HALFTIME
+401932195,2026-12-21T19:00Z,2026-12-21,2229,Florida International Panthers,mid,Conference USA,3174,Trinity College of Jacksonville Eagles,low,,0,1,STATUS_HALFTIME
+401928392,2026-12-21T19:00Z,2026-12-21,2755,Grambling Tigers,low,Southwestern Athletic,2026,App State Mountaineers,mid,Sun Belt,0,1,STATUS_HALFTIME
+401923310,2026-12-21T19:00Z,2026-12-21,311,Maine Black Bears,low,America East,2771,Merrimack Warriors,low,Metro,0,0,STATUS_HALFTIME
+401921112,2026-12-21T19:00Z,2026-12-21,91,Bellarmine Knights,low,Atlantic Sun,130262,IU Columbus Crimson Pride,low,,0,0,STATUS_HALFTIME
+401919791,2026-12-21T19:00Z,2026-12-21,87,Notre Dame Fighting Irish,power6,Atlantic Coast,2330,Le Moyne Dolphins,low,Northeast,0,1,STATUS_IN_PROGRESS
 401928628,2026-12-21T20:00Z,2026-12-21,2623,Missouri State Bears,mid,Conference USA,82,UIC Flames,mid,Missouri Valley,0,1,STATUS_SCHEDULED
 401921016,2026-12-21T20:00Z,2026-12-21,140,Kansas City Roos,low,Summit League,2565,SIU Edwardsville Cougars,low,Ohio Valley,0,0,STATUS_SCHEDULED
 401919027,2026-12-21T20:00Z,2026-12-21,5,UAB Blazers,mid,American,2427,UNC Asheville Bulldogs,low,Big South,0,1,STATUS_SCHEDULED
