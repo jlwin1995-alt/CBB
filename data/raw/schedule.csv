@@ -1,20 +1,15 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401921726,2026-12-21T18:00Z,2026-12-21,2390,Miami Hurricanes,power6,Atlantic Coast,2908,South Carolina Upstate Spartans,low,Big South,0,1,STATUS_IN_PROGRESS
-401929439,2026-12-21T18:00Z,2026-12-21,2653,Troy Trojans,mid,Sun Belt,2730,William Carey Crusaders,low,,0,1,STATUS_IN_PROGRESS
-401929363,2026-12-21T18:00Z,2026-12-21,250,UT Arlington Mavericks,low,United Athletic,3166,Arlington Baptist Patriots,low,,0,0,STATUS_IN_PROGRESS
-401920814,2026-12-21T19:00Z,2026-12-21,245,Texas A&M Aggies,power6,Southeastern,2454,North Florida Ospreys,low,Atlantic Sun,0,1,STATUS_HALFTIME
-401932195,2026-12-21T19:00Z,2026-12-21,2229,Florida International Panthers,mid,Conference USA,3174,Trinity College of Jacksonville Eagles,low,,0,1,STATUS_HALFTIME
-401928392,2026-12-21T19:00Z,2026-12-21,2755,Grambling Tigers,low,Southwestern Athletic,2026,App State Mountaineers,mid,Sun Belt,0,1,STATUS_HALFTIME
-401923310,2026-12-21T19:00Z,2026-12-21,311,Maine Black Bears,low,America East,2771,Merrimack Warriors,low,Metro,0,0,STATUS_HALFTIME
-401921112,2026-12-21T19:00Z,2026-12-21,91,Bellarmine Knights,low,Atlantic Sun,130262,IU Columbus Crimson Pride,low,,0,0,STATUS_HALFTIME
+401920814,2026-12-21T19:00Z,2026-12-21,245,Texas A&M Aggies,power6,Southeastern,2454,North Florida Ospreys,low,Atlantic Sun,0,1,STATUS_IN_PROGRESS
+401932195,2026-12-21T19:00Z,2026-12-21,2229,Florida International Panthers,mid,Conference USA,3174,Trinity College of Jacksonville Eagles,low,,0,1,STATUS_IN_PROGRESS
+401923310,2026-12-21T19:00Z,2026-12-21,311,Maine Black Bears,low,America East,2771,Merrimack Warriors,low,Metro,0,0,STATUS_IN_PROGRESS
 401919791,2026-12-21T19:00Z,2026-12-21,87,Notre Dame Fighting Irish,power6,Atlantic Coast,2330,Le Moyne Dolphins,low,Northeast,0,1,STATUS_IN_PROGRESS
-401928628,2026-12-21T20:00Z,2026-12-21,2623,Missouri State Bears,mid,Conference USA,82,UIC Flames,mid,Missouri Valley,0,1,STATUS_SCHEDULED
-401921016,2026-12-21T20:00Z,2026-12-21,140,Kansas City Roos,low,Summit League,2565,SIU Edwardsville Cougars,low,Ohio Valley,0,0,STATUS_SCHEDULED
-401919027,2026-12-21T20:00Z,2026-12-21,5,UAB Blazers,mid,American,2427,UNC Asheville Bulldogs,low,Big South,0,1,STATUS_SCHEDULED
-401911343,2026-12-21T20:00Z,2026-12-21,2005,Air Force Falcons,mid,Mountain West,2198,Eastern Kentucky Colonels,low,United Athletic,0,1,STATUS_SCHEDULED
-401909757,2026-12-21T20:00Z,2026-12-21,239,Baylor Bears,power6,Big 12,134253,Ozarks (MO) Bobcats,low,,0,1,STATUS_SCHEDULED
+401928628,2026-12-21T20:00Z,2026-12-21,2623,Missouri State Bears,mid,Conference USA,82,UIC Flames,mid,Missouri Valley,0,1,STATUS_HALFTIME
+401921016,2026-12-21T20:00Z,2026-12-21,140,Kansas City Roos,low,Summit League,2565,SIU Edwardsville Cougars,low,Ohio Valley,0,0,STATUS_IN_PROGRESS
+401919027,2026-12-21T20:00Z,2026-12-21,5,UAB Blazers,mid,American,2427,UNC Asheville Bulldogs,low,Big South,0,1,STATUS_HALFTIME
+401911343,2026-12-21T20:00Z,2026-12-21,2005,Air Force Falcons,mid,Mountain West,2198,Eastern Kentucky Colonels,low,United Athletic,0,1,STATUS_IN_PROGRESS
+401909757,2026-12-21T20:00Z,2026-12-21,239,Baylor Bears,power6,Big 12,134253,Ozarks (MO) Bobcats,low,,0,1,STATUS_IN_PROGRESS
 401925735,2026-12-21T21:00Z,2026-12-21,130,Michigan Wolverines,power6,Big Ten,2174,Detroit Mercy Titans,low,Horizon League,0,1,STATUS_SCHEDULED
-401917677,2026-12-21T21:00Z,2026-12-21,2539,San Francisco Dons,mid,West Coast,202,Tulsa Golden Hurricane,mid,American,1,1,STATUS_SCHEDULED
+401917677,2026-12-21T21:00Z,2026-12-21,202,Tulsa Golden Hurricane,mid,American,2539,San Francisco Dons,mid,West Coast,1,1,STATUS_SCHEDULED
 401918985,2026-12-21T21:00Z,2026-12-21,151,East Carolina Pirates,mid,American,3229,Virginia Lynchburg Dragons,low,,0,1,STATUS_CANCELED
 401921829,2026-12-21T22:00Z,2026-12-21,238,Vanderbilt Commodores,power6,Southeastern,270,Milwaukee Panthers,low,Horizon League,0,1,STATUS_SCHEDULED
 401929051,2026-12-21T22:00Z,2026-12-21,2710,Western Illinois Leathernecks,low,Ohio Valley,3107,East West Phantoms,low,,0,0,STATUS_SCHEDULED
