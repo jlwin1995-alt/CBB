@@ -1,10 +1,10 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401921016,2026-12-21T20:00Z,2026-12-21,140,Kansas City Roos,low,Summit League,2565,SIU Edwardsville Cougars,low,Ohio Valley,0,0,STATUS_IN_PROGRESS
+401921016,2026-12-21T20:00Z,2026-12-21,140,Kansas City Roos,low,Summit League,2565,SIU Edwardsville Cougars,low,Ohio Valley,0,0,STATUS_END_PERIOD
 401911343,2026-12-21T20:00Z,2026-12-21,2005,Air Force Falcons,mid,Mountain West,2198,Eastern Kentucky Colonels,low,United Athletic,0,1,STATUS_IN_PROGRESS
 401925735,2026-12-21T21:00Z,2026-12-21,130,Michigan Wolverines,power6,Big Ten,2174,Detroit Mercy Titans,low,Horizon League,0,1,STATUS_HALFTIME
 401917677,2026-12-21T21:00Z,2026-12-21,202,Tulsa Golden Hurricane,mid,American,2539,San Francisco Dons,mid,West Coast,1,1,STATUS_HALFTIME
 401918985,2026-12-21T21:00Z,2026-12-21,151,East Carolina Pirates,mid,American,3229,Virginia Lynchburg Dragons,low,,0,1,STATUS_CANCELED
-401921829,2026-12-21T22:00Z,2026-12-21,238,Vanderbilt Commodores,power6,Southeastern,270,Milwaukee Panthers,low,Horizon League,0,1,STATUS_SCHEDULED
+401921829,2026-12-21T22:00Z,2026-12-21,238,Vanderbilt Commodores,power6,Southeastern,270,Milwaukee Panthers,low,Horizon League,0,1,STATUS_IN_PROGRESS
 401929051,2026-12-21T22:00Z,2026-12-21,2710,Western Illinois Leathernecks,low,Ohio Valley,3107,East West Phantoms,low,,0,0,STATUS_IN_PROGRESS
 401917583,2026-12-21T22:30Z,2026-12-21,2541,Santa Clara Broncos,mid,West Coast,68,Boise State Broncos,power6,Pac-12,1,1,STATUS_SCHEDULED
 401920408,2026-12-21T23:00Z,2026-12-21,259,Virginia Tech Hokies,power6,Atlantic Coast,2678,VMI Keydets,low,Southern,0,1,STATUS_SCHEDULED
