@@ -1,16 +1,15 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401926156,2026-12-22T17:00Z,2026-12-22,2546,Southeast Missouri State Redhawks,low,Ohio Valley,126824,Saint Mary of the Woods Pomeroys,low,,0,0,STATUS_IN_PROGRESS
 401919013,2026-12-22T17:00Z,2026-12-22,2655,Tulane Green Wave,mid,American,98,Western Kentucky Hilltoppers,mid,Conference USA,1,1,STATUS_IN_PROGRESS
 401918460,2026-12-22T17:00Z,2026-12-22,2729,William & Mary Tribe,mid,Coastal Athletic Association,324,Coastal Carolina Chanticleers,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
 401911387,2026-12-22T17:00Z,2026-12-22,85,IU Indianapolis Jaguars,low,Horizon League,2127,Charleston Southern Buccaneers,low,Big South,0,0,STATUS_IN_PROGRESS
-401921807,2026-12-22T18:00Z,2026-12-22,96,Kentucky Wildcats,power6,Southeastern,2529,Sacred Heart Pioneers,low,Metro,0,1,STATUS_SCHEDULED
-401929623,2026-12-22T18:00Z,2026-12-22,2636,UTSA Roadrunners,mid,American,2281,Huston Tillotson Rams,low,,0,1,STATUS_SCHEDULED
-401929619,2026-12-22T18:00Z,2026-12-22,2612,Saint Peter's Peacocks,low,Metro,2871,Kean Cougars,low,,0,0,STATUS_SCHEDULED
-401929453,2026-12-22T18:00Z,2026-12-22,295,Old Dominion Monarchs,mid,Sun Belt,3111,Apprentice School Builders,low,,0,1,STATUS_SCHEDULED
-401929451,2026-12-22T18:00Z,2026-12-22,2247,Georgia State Panthers,mid,Sun Belt,3189,Coastal Georgia Mariner,low,,0,1,STATUS_SCHEDULED
-401923314,2026-12-22T18:00Z,2026-12-22,160,New Hampshire Wildcats,low,America East,2217,Fairfield Stags,low,Metro,0,0,STATUS_SCHEDULED
-401921759,2026-12-22T18:00Z,2026-12-22,2116,UCF Knights,power6,Big 12,119,Towson Tigers,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
-401918965,2026-12-22T18:00Z,2026-12-22,152,NC State Wolfpack,power6,Atlantic Coast,2010,Alabama A&M Bulldogs,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
+401921807,2026-12-22T18:00Z,2026-12-22,96,Kentucky Wildcats,power6,Southeastern,2529,Sacred Heart Pioneers,low,Metro,0,1,STATUS_IN_PROGRESS
+401929623,2026-12-22T18:00Z,2026-12-22,2636,UTSA Roadrunners,mid,American,2281,Huston Tillotson Rams,low,,0,1,STATUS_HALFTIME
+401929619,2026-12-22T18:00Z,2026-12-22,2612,Saint Peter's Peacocks,low,Metro,2871,Kean Cougars,low,,0,0,STATUS_HALFTIME
+401929453,2026-12-22T18:00Z,2026-12-22,295,Old Dominion Monarchs,mid,Sun Belt,3111,Apprentice School Builders,low,,0,1,STATUS_IN_PROGRESS
+401929451,2026-12-22T18:00Z,2026-12-22,2247,Georgia State Panthers,mid,Sun Belt,3189,Coastal Georgia Mariner,low,,0,1,STATUS_HALFTIME
+401923314,2026-12-22T18:00Z,2026-12-22,160,New Hampshire Wildcats,low,America East,2217,Fairfield Stags,low,Metro,0,0,STATUS_HALFTIME
+401921759,2026-12-22T18:00Z,2026-12-22,2116,UCF Knights,power6,Big 12,119,Towson Tigers,mid,Coastal Athletic Association,0,1,STATUS_HALFTIME
+401918965,2026-12-22T18:00Z,2026-12-22,152,NC State Wolfpack,power6,Atlantic Coast,2010,Alabama A&M Bulldogs,low,Southwestern Athletic,0,1,STATUS_HALFTIME
 401925836,2026-12-22T19:00Z,2026-12-22,249,North Texas Mean Green,mid,American,3154,Southwest Mustangs,low,,0,1,STATUS_SCHEDULED
 401925778,2026-12-22T19:00Z,2026-12-22,2166,Davidson Wildcats,mid,Atlantic 10,2630,UT Martin Skyhawks,low,Ohio Valley,0,1,STATUS_SCHEDULED
 401921103,2026-12-22T19:00Z,2026-12-22,242,Rice Owls,mid,American,2640,Texas Southern Tigers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
