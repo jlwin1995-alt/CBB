@@ -1,8 +1,8 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401926156,2026-12-22T17:00Z,2026-12-22,2546,Southeast Missouri State Redhawks,low,Ohio Valley,126824,Saint Mary of the Woods Pomeroys,low,,0,0,STATUS_SCHEDULED
-401919013,2026-12-22T17:00Z,2026-12-22,2655,Tulane Green Wave,mid,American,98,Western Kentucky Hilltoppers,mid,Conference USA,1,1,STATUS_SCHEDULED
-401918460,2026-12-22T17:00Z,2026-12-22,2729,William & Mary Tribe,mid,Coastal Athletic Association,324,Coastal Carolina Chanticleers,mid,Sun Belt,0,1,STATUS_SCHEDULED
-401911387,2026-12-22T17:00Z,2026-12-22,85,IU Indianapolis Jaguars,low,Horizon League,2127,Charleston Southern Buccaneers,low,Big South,0,0,STATUS_SCHEDULED
+401926156,2026-12-22T17:00Z,2026-12-22,2546,Southeast Missouri State Redhawks,low,Ohio Valley,126824,Saint Mary of the Woods Pomeroys,low,,0,0,STATUS_IN_PROGRESS
+401919013,2026-12-22T17:00Z,2026-12-22,2655,Tulane Green Wave,mid,American,98,Western Kentucky Hilltoppers,mid,Conference USA,1,1,STATUS_IN_PROGRESS
+401918460,2026-12-22T17:00Z,2026-12-22,2729,William & Mary Tribe,mid,Coastal Athletic Association,324,Coastal Carolina Chanticleers,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
+401911387,2026-12-22T17:00Z,2026-12-22,85,IU Indianapolis Jaguars,low,Horizon League,2127,Charleston Southern Buccaneers,low,Big South,0,0,STATUS_IN_PROGRESS
 401921807,2026-12-22T18:00Z,2026-12-22,96,Kentucky Wildcats,power6,Southeastern,2529,Sacred Heart Pioneers,low,Metro,0,1,STATUS_SCHEDULED
 401929623,2026-12-22T18:00Z,2026-12-22,2636,UTSA Roadrunners,mid,American,2281,Huston Tillotson Rams,low,,0,1,STATUS_SCHEDULED
 401929619,2026-12-22T18:00Z,2026-12-22,2612,Saint Peter's Peacocks,low,Metro,2871,Kean Cougars,low,,0,0,STATUS_SCHEDULED
