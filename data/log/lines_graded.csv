@@ -5876,3 +5876,25 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-21,401925735,Michigan Wolverines,Detroit Mercy Titans,prizepicks,player_points,Trey McKenney,17.5,-137,-137.0,2026-12-21T20:51:06+00:00,8.0,33.0,under,17.42,12,16.16,-1.34,under,18.5,1,-1.0
 2026-12-21,401925735,Michigan Wolverines,Detroit Mercy Titans,prizepicks,player_points_rebounds_assists,Trey McKenney,23.5,-137,-137.0,2026-12-21T20:51:06+00:00,17.0,33.0,under,23.92,12,21.92,-1.58,under,,0,
 2026-12-21,401925735,Michigan Wolverines,Detroit Mercy Titans,prizepicks,player_rebounds,Trey McKenney,4.0,-137,-137.0,2026-12-21T20:51:06+00:00,3.0,33.0,under,4.0,12,3.81,-0.19,under,3.5,1,0.5
+2026-12-22,401918965,NC State Wolfpack,Alabama A&M Bulldogs,prizepicks,player_points,Paul McNeil Jr.,18.5,-137,-137.0,2026-12-22T17:30:58+00:00,30.0,33.0,over,19.69,13,19.31,0.81,over,18.5,1,0.0
+2026-12-22,401918965,NC State Wolfpack,Alabama A&M Bulldogs,prizepicks,player_points,Ven-Allen Lubin,16.5,-137,-137.0,2026-12-22T17:30:58+00:00,9.0,26.0,under,15.69,13,16.68,0.18,over,17.5,1,-1.0
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points,Alex Wilkins,10.5,-137,-137.0,2026-12-22T17:30:58+00:00,8.0,19.0,under,9.92,12,12.66,2.16,over,10.5,1,0.0
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points_rebounds_assists,Alex Wilkins,16.5,-137,-137.0,2026-12-22T17:30:58+00:00,10.0,19.0,under,13.75,12,17.51,1.01,over,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_threes,Alex Wilkins,1.5,-137,-137.0,2026-12-22T17:30:58+00:00,2.0,19.0,over,1.17,12,1.35,-0.15,under,1.5,1,0.0
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points_rebounds_assists,Griffin Barrouk,12.5,-137,-137.0,2026-12-22T17:30:58+00:00,13.0,33.0,over,17.0,13,15.33,2.83,over,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_rebounds,Griffin Barrouk,3.5,-137,-137.0,2026-12-22T17:30:58+00:00,3.0,33.0,under,5.0,13,4.12,0.62,over,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points,Jaden Slaughter,6.5,-137,-137.0,2026-12-22T17:30:58+00:00,11.0,39.0,over,8.0,11,7.49,0.99,over,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points_rebounds_assists,Jaden Slaughter,12.5,-137,-137.0,2026-12-22T17:30:58+00:00,26.0,39.0,over,16.55,11,13.84,1.34,over,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_assists,Jaylen Robinson,1.5,-137,-137.0,2026-12-22T17:30:58+00:00,1.0,39.0,under,1.4,10,1.74,0.24,over,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points,Jaylen Robinson,10.5,-137,-137.0,2026-12-22T17:30:58+00:00,16.0,39.0,over,13.6,10,10.25,-0.25,under,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points_rebounds_assists,Jaylen Robinson,16.5,-137,-137.0,2026-12-22T17:30:58+00:00,23.0,39.0,over,21.0,10,16.89,0.39,over,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points,Kedrick Curtis,7.5,-137,-137.0,2026-12-22T17:30:58+00:00,14.0,27.0,over,9.85,13,9.5,2.0,over,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points_rebounds_assists,Kedrick Curtis,14.5,-137,-137.0,2026-12-22T17:30:58+00:00,25.0,27.0,over,18.77,13,17.3,2.8,over,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_assists,Malachi Moreno,3.5,-137,-137.0,2026-12-22T17:30:58+00:00,0.0,29.0,under,3.55,11,2.94,-0.56,under,3.5,1,0.0
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points,Malachi Moreno,15.5,-137,-137.0,2026-12-22T17:30:58+00:00,22.0,29.0,over,15.82,11,13.87,-1.63,under,15.5,1,0.0
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points_rebounds_assists,Malachi Moreno,26.5,-137,-137.0,2026-12-22T17:30:58+00:00,41.0,29.0,over,28.36,11,25.43,-1.07,under,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points,Milan Momcilovic,15.5,-137,-137.0,2026-12-22T17:30:58+00:00,15.0,37.0,under,14.75,12,17.85,2.35,over,16.5,1,-1.0
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points_rebounds_assists,Milan Momcilovic,22.5,-137,-137.0,2026-12-22T17:30:58+00:00,23.0,37.0,over,20.92,12,23.39,0.89,over,,0,
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_rebounds,Milan Momcilovic,4.5,-137,-137.0,2026-12-22T17:30:58+00:00,3.0,37.0,under,4.25,12,4.04,-0.46,under,4.5,1,0.0
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points,Zoom Diallo,12.5,-137,-137.0,2026-12-22T17:30:58+00:00,13.0,30.0,over,12.33,12,13.68,1.18,over,12.5,1,0.0
+2026-12-22,401921807,Kentucky Wildcats,Sacred Heart Pioneers,prizepicks,player_points_rebounds_assists,Zoom Diallo,19.5,-137,-137.0,2026-12-22T17:30:58+00:00,25.0,30.0,over,18.67,12,20.54,1.04,over,,0,
