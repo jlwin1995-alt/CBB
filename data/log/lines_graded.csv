@@ -6174,3 +6174,38 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-22,401929376,Ole Miss Rebels,Southern Miss Golden Eagles,prizepicks,player_assists,Micah Handlogten,0.5,-137,-137.0,2026-12-22T20:51:02+00:00,1.0,19.0,over,,2,0.88,0.38,over,,0,
 2026-12-22,401929376,Ole Miss Rebels,Southern Miss Golden Eagles,prizepicks,player_points,Micah Handlogten,2.5,-137,-137.0,2026-12-22T20:51:02+00:00,11.0,19.0,over,,2,4.17,1.67,over,,0,
 2026-12-22,401929376,Ole Miss Rebels,Southern Miss Golden Eagles,prizepicks,player_points_rebounds_assists,Micah Handlogten,8.5,-137,-137.0,2026-12-22T20:51:02+00:00,22.0,19.0,over,,2,10.38,1.88,over,,0,
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points,Braylon Mullins,19.5,-137,-137.0,2026-12-23T19:58:31+00:00,19.0,33.0,under,17.25,12,14.93,-4.57,under,20.0,2,-0.5
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points,Colben Landrew,13.5,-137,-137.0,2026-12-23T19:58:31+00:00,13.0,32.0,under,12.0,12,12.5,-1.0,under,14.5,2,-1.0
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_rebounds,Colben Landrew,7.5,-137,-137.0,2026-12-23T19:58:31+00:00,9.0,32.0,over,7.42,12,6.82,-0.68,under,8.0,2,-0.5
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points,Elmarko Jackson,12.5,-137,-137.0,2026-12-23T19:58:31+00:00,14.0,34.0,over,15.08,13,12.31,-0.19,under,12.5,2,0.0
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points_rebounds_assists,Elmarko Jackson,16.5,-137,-137.0,2026-12-23T19:58:31+00:00,21.0,34.0,over,21.31,13,18.4,1.9,over,,0,
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_assists,Jaland Lowe,5.0,-137,-137.0,2026-12-23T19:58:31+00:00,1.0,38.0,under,7.31,13,5.89,0.89,over,5.5,2,-0.5
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points,Jaland Lowe,14.5,-137,-137.0,2026-12-23T19:58:31+00:00,18.0,38.0,over,17.15,13,15.23,0.73,over,14.5,2,0.0
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points_rebounds_assists,Jaland Lowe,22.5,-137,-137.0,2026-12-23T19:58:31+00:00,19.0,38.0,under,27.77,13,24.42,1.92,over,,0,
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_threes,Jaland Lowe,1.5,-137,-137.0,2026-12-23T19:58:31+00:00,2.0,38.0,over,1.85,13,1.48,-0.02,under,1.5,1,0.0
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points,Jayden Ross,12.5,-137,-137.0,2026-12-23T19:58:31+00:00,14.0,30.0,over,11.0,12,8.73,-3.77,under,12.5,2,0.0
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points,Josiah Parker,7.5,-137,-137.0,2026-12-23T19:58:31+00:00,2.0,21.0,under,8.31,13,9.37,1.87,over,7.5,1,0.0
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points_rebounds_assists,Josiah Parker,13.5,-137,-137.0,2026-12-23T19:58:31+00:00,3.0,21.0,under,15.31,13,16.54,3.04,over,,0,
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_rebounds,Josiah Parker,5.0,-137,-137.0,2026-12-23T19:58:31+00:00,0.0,21.0,under,5.15,13,5.67,0.67,over,5.5,1,-0.5
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points,Kayvaun Mulready,9.5,-137,-137.0,2026-12-23T19:58:31+00:00,5.0,35.0,under,12.08,13,10.93,1.43,over,9.5,2,0.0
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points_rebounds_assists,Kayvaun Mulready,15.5,-137,-137.0,2026-12-23T19:58:31+00:00,10.0,35.0,under,19.92,13,17.92,2.42,over,,0,
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_rebounds,Kayvaun Mulready,4.0,-137,-137.0,2026-12-23T19:58:31+00:00,3.0,35.0,under,5.23,13,4.55,0.55,over,3.5,1,0.5
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_threes,Kayvaun Mulready,2.5,-137,-137.0,2026-12-23T19:58:31+00:00,0.0,35.0,under,3.08,13,2.35,-0.15,under,2.5,1,0.0
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_points,Vince Iwuchukwu,11.5,-137,-137.0,2026-12-23T19:58:31+00:00,17.0,29.0,over,14.92,13,12.16,0.66,over,11.5,2,0.0
+2026-12-23,401920578,UConn Huskies,Georgetown Hoyas,prizepicks,player_rebounds,Vince Iwuchukwu,5.5,-137,-137.0,2026-12-23T19:58:31+00:00,6.0,29.0,over,6.77,13,6.02,0.52,over,5.5,2,0.0
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points,Aginaldo Neto,9.5,-137,-137.0,2026-12-23T19:58:33+00:00,0.0,10.0,under,12.08,13,9.09,-0.41,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points_rebounds_assists,Aginaldo Neto,15.5,-137,-137.0,2026-12-23T19:58:33+00:00,1.0,10.0,under,19.69,13,14.88,-0.62,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_rebounds,Aginaldo Neto,2.5,-137,-137.0,2026-12-23T19:58:33+00:00,1.0,10.0,under,3.38,13,2.6,0.1,over,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points,Damari Wheeler-Thomas,11.5,-137,-137.0,2026-12-23T19:58:33+00:00,8.0,36.0,under,14.0,13,14.94,3.44,over,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points_rebounds_assists,Damari Wheeler-Thomas,18.5,-137,-137.0,2026-12-23T19:58:33+00:00,13.0,36.0,under,21.0,13,21.78,3.28,over,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points_rebounds_assists,Dovydas Butka,24.5,-137,-137.0,2026-12-23T19:58:33+00:00,18.0,28.0,under,27.77,13,23.58,-0.92,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points,Hudson Mayes,15.5,-137,-137.0,2026-12-23T19:58:33+00:00,11.0,29.0,under,15.4,10,13.79,-1.71,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points_rebounds_assists,Hudson Mayes,25.5,-137,-137.0,2026-12-23T19:58:33+00:00,20.0,29.0,under,25.3,10,22.25,-3.25,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_rebounds,Hudson Mayes,8.5,-137,-137.0,2026-12-23T19:58:33+00:00,9.0,29.0,over,7.9,10,6.37,-2.13,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points,Jake Hall,24.5,-137,-137.0,2026-12-23T19:58:33+00:00,28.0,37.0,over,25.42,12,22.61,-1.89,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points_rebounds_assists,Jake Hall,30.5,-137,-137.0,2026-12-23T19:58:33+00:00,36.0,37.0,over,31.33,12,28.66,-1.84,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points,Spencer Ahrens,16.5,-137,-137.0,2026-12-23T19:58:33+00:00,19.0,37.0,over,16.92,13,13.16,-3.34,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points_rebounds_assists,Spencer Ahrens,23.5,-137,-137.0,2026-12-23T19:58:33+00:00,25.0,37.0,over,23.46,13,18.99,-4.51,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_assists,Uriah Tenette,3.5,-137,-137.0,2026-12-23T19:58:33+00:00,3.0,26.0,under,2.92,12,3.35,-0.15,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points,Uriah Tenette,13.5,-137,-137.0,2026-12-23T19:58:33+00:00,9.0,26.0,under,13.17,12,13.31,-0.19,under,,0,
+2026-12-23,401929173,Boise State Broncos,New Mexico Lobos,prizepicks,player_points_rebounds_assists,Uriah Tenette,19.5,-137,-137.0,2026-12-23T19:58:33+00:00,16.0,26.0,under,18.75,12,19.71,0.21,over,,0,
