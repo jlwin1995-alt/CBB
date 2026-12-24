@@ -1,7 +1,7 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401920576,2026-12-23T23:00Z,2026-12-23,2086,Butler Bulldogs,power6,Big East,269,Marquette Golden Eagles,power6,Big East,0,1,STATUS_SCHEDULED
-401917589,2026-12-23T23:00Z,2026-12-23,204,Oregon State Beavers,power6,Pac-12,2541,Santa Clara Broncos,mid,West Coast,1,1,STATUS_SCHEDULED
-401920863,2026-12-24T00:00Z,2026-12-23,276,Marshall Thundering Herd,mid,Sun Belt,2706,WVU Tech Golden Bears,low,,0,1,STATUS_SCHEDULED
-401911194,2026-12-24T00:00Z,2026-12-23,2168,Dayton Flyers,mid,Atlantic 10,2545,SE Louisiana Lions,low,Southland,0,1,STATUS_SCHEDULED
+401920576,2026-12-23T23:00Z,2026-12-23,2086,Butler Bulldogs,power6,Big East,269,Marquette Golden Eagles,power6,Big East,0,1,STATUS_IN_PROGRESS
+401917589,2026-12-23T23:00Z,2026-12-23,204,Oregon State Beavers,power6,Pac-12,2541,Santa Clara Broncos,mid,West Coast,1,1,STATUS_IN_PROGRESS
+401920863,2026-12-24T00:00Z,2026-12-23,276,Marshall Thundering Herd,mid,Sun Belt,2706,WVU Tech Golden Bears,low,,0,1,STATUS_IN_PROGRESS
+401911194,2026-12-24T00:00Z,2026-12-23,2168,Dayton Flyers,mid,Atlantic 10,2545,SE Louisiana Lions,low,Southland,0,1,STATUS_IN_PROGRESS
 401920577,2026-12-24T01:00Z,2026-12-23,2550,Seton Hall Pirates,power6,Big East,2599,St. John's Red Storm,power6,Big East,0,1,STATUS_SCHEDULED
 401921738,2026-12-24T01:00Z,2026-12-23,9,Arizona State Sun Devils,power6,Big 12,70,Idaho Vandals,low,Big Sky,0,1,STATUS_SCHEDULED
