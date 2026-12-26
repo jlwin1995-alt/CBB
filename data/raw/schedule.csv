@@ -1,1 +1,5 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
+401925784,2026-12-27T19:00Z,2026-12-27,2184,Duquesne Dukes,mid,Atlantic 10,128438,Cleary University Cougars,low,,0,1,STATUS_SCHEDULED
+401911260,2026-12-27T20:00Z,2026-12-27,139,Saint Louis Billikens,mid,Atlantic 10,2880,Missouri Baptist Spartans,low,,0,1,STATUS_SCHEDULED
+401928799,2026-12-27T20:30Z,2026-12-27,2534,Sam Houston Bearkats,mid,Conference USA,3158,Our Lady of the Lake Saints,low,,0,1,STATUS_SCHEDULED
+401920083,2026-12-27T21:00Z,2026-12-27,2244,George Mason Patriots,mid,Atlantic 10,14632,McDaniel Green Terror,low,,0,1,STATUS_SCHEDULED
