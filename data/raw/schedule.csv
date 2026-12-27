@@ -21,6 +21,7 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401926861,2026-12-28T23:00Z,2026-12-28,119,Towson Tigers,mid,Coastal Athletic Association,118,Johns Hopkins Blue Jays,low,,0,1,STATUS_SCHEDULED
 401921041,2026-12-29T00:00Z,2026-12-28,145,Ole Miss Rebels,power6,Southeastern,2296,Jackson State Tigers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
 401911400,2026-12-29T00:00Z,2026-12-28,96,Kentucky Wildcats,power6,Southeastern,2241,Gardner-Webb Runnin' Bulldogs,low,Big South,0,1,STATUS_SCHEDULED
+401930569,2026-12-29T00:00Z,2026-12-28,6,South Alabama Jaguars,mid,Sun Belt,2920,Mobile Rams,low,,0,1,STATUS_SCHEDULED
 401929454,2026-12-29T00:00Z,2026-12-28,256,James Madison Dukes,mid,Sun Belt,128342,Notre Dame (MD) Gators,low,,0,1,STATUS_SCHEDULED
 401928350,2026-12-29T00:00Z,2026-12-28,2506,Presbyterian Blue Hose,low,Big South,3242,Columbia International Rams,low,,0,0,STATUS_SCHEDULED
 401920421,2026-12-29T00:00Z,2026-12-28,2272,High Point Panthers,low,Big South,2945,Pfeiffer Falcons,low,,0,0,STATUS_SCHEDULED
@@ -29,7 +30,6 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401917946,2026-12-29T00:30Z,2026-12-28,2110,Central Arkansas Bears,low,United Athletic,56,Stetson Hatters,low,Atlantic Sun,0,0,STATUS_SCHEDULED
 401906799,2026-12-29T00:30Z,2026-12-28,344,Mississippi State Bulldogs,power6,Southeastern,2097,Campbell Fighting Camels,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
 401921814,2026-12-29T01:00Z,2026-12-28,99,LSU Tigers,power6,Southeastern,265,Washington State Cougars,power6,Pac-12,0,1,STATUS_SCHEDULED
-401930569,2026-12-29T01:00Z,2026-12-28,6,South Alabama Jaguars,mid,Sun Belt,2920,Mobile Rams,low,,0,1,STATUS_SCHEDULED
 401927870,2026-12-29T01:00Z,2026-12-28,2464,Northern Arizona Lumberjacks,low,Big Sky,110031,Benedictine Mesa Redhawks,low,,0,0,STATUS_SCHEDULED
 401923398,2026-12-29T01:00Z,2026-12-28,88,Southern Indiana Screaming Eagles,low,,2855,Brescia Bearcats,low,,0,0,STATUS_SCHEDULED
 401922258,2026-12-29T01:00Z,2026-12-28,2627,Tarleton State Texans,low,United Athletic,2697,West Florida Argonauts,low,Atlantic Sun,0,0,STATUS_SCHEDULED
