@@ -1,10 +1,9 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
 401922289,2026-12-28T19:00Z,2026-12-28,2908,South Carolina Upstate Spartans,low,Big South,3229,Virginia Lynchburg Dragons,low,,0,0,STATUS_POSTPONED
-401926866,2026-12-28T22:00Z,2026-12-28,350,UNC Wilmington Seahawks,mid,Coastal Athletic Association,130401,Columbia (SC) Fighting Koalas,low,,0,1,STATUS_IN_PROGRESS
-401922053,2026-12-28T22:00Z,2026-12-28,2344,Longwood Lancers,low,Big South,2355,Lynchburg Hornets,low,,0,0,STATUS_IN_PROGRESS
-401917590,2026-12-28T22:00Z,2026-12-28,2501,Portland Pilots,mid,West Coast,2866,Evergreen State Geoducks,low,,0,1,STATUS_IN_PROGRESS
+401926866,2026-12-28T22:00Z,2026-12-28,350,UNC Wilmington Seahawks,mid,Coastal Athletic Association,130401,Columbia (SC) Fighting Koalas,low,,0,1,STATUS_END_PERIOD
+401917590,2026-12-28T22:00Z,2026-12-28,2501,Portland Pilots,mid,West Coast,2866,Evergreen State Geoducks,low,,0,1,STATUS_END_PERIOD
 401911388,2026-12-28T22:00Z,2026-12-28,295,Old Dominion Monarchs,mid,Sun Belt,2127,Charleston Southern Buccaneers,low,Big South,0,1,STATUS_IN_PROGRESS
-401926861,2026-12-28T23:00Z,2026-12-28,119,Towson Tigers,mid,Coastal Athletic Association,118,Johns Hopkins Blue Jays,low,,0,1,STATUS_SCHEDULED
+401926861,2026-12-28T23:00Z,2026-12-28,119,Towson Tigers,mid,Coastal Athletic Association,118,Johns Hopkins Blue Jays,low,,0,1,STATUS_HALFTIME
 401921041,2026-12-29T00:00Z,2026-12-28,145,Ole Miss Rebels,power6,Southeastern,2296,Jackson State Tigers,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
 401911400,2026-12-29T00:00Z,2026-12-28,96,Kentucky Wildcats,power6,Southeastern,2241,Gardner-Webb Runnin' Bulldogs,low,Big South,0,1,STATUS_SCHEDULED
 401930569,2026-12-29T00:00Z,2026-12-28,6,South Alabama Jaguars,mid,Sun Belt,2920,Mobile Rams,low,,0,1,STATUS_SCHEDULED
