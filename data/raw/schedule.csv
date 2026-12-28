@@ -1,8 +1,8 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
 401922289,2026-12-28T19:00Z,2026-12-28,2908,South Carolina Upstate Spartans,low,Big South,3229,Virginia Lynchburg Dragons,low,,0,0,STATUS_POSTPONED
 401928393,2026-12-28T20:00Z,2026-12-28,2755,Grambling Tigers,low,Southwestern Athletic,128256,College of Biblical Studies Ambassadors,low,,0,0,STATUS_IN_PROGRESS
-401928363,2026-12-28T20:00Z,2026-12-28,2582,Southern Jaguars,low,Southwestern Athletic,2573,Southern New Orleans Knights,low,,0,0,STATUS_HALFTIME
-401925716,2026-12-28T20:00Z,2026-12-28,2737,Winthrop Eagles,low,Big South,571,Morris Hornets,low,,0,0,STATUS_HALFTIME
+401928363,2026-12-28T20:00Z,2026-12-28,2582,Southern Jaguars,low,Southwestern Athletic,2573,Southern New Orleans Knights,low,,0,0,STATUS_IN_PROGRESS
+401925716,2026-12-28T20:00Z,2026-12-28,2737,Winthrop Eagles,low,Big South,571,Morris Hornets,low,,0,0,STATUS_IN_PROGRESS
 401926866,2026-12-28T22:00Z,2026-12-28,350,UNC Wilmington Seahawks,mid,Coastal Athletic Association,130401,Columbia (SC) Fighting Koalas,low,,0,1,STATUS_SCHEDULED
 401922053,2026-12-28T22:00Z,2026-12-28,2344,Longwood Lancers,low,Big South,2355,Lynchburg Hornets,low,,0,0,STATUS_SCHEDULED
 401917590,2026-12-28T22:00Z,2026-12-28,2501,Portland Pilots,mid,West Coast,2866,Evergreen State Geoducks,low,,0,1,STATUS_SCHEDULED
