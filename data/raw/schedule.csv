@@ -1,5 +1,5 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401911068,2026-12-29T20:30Z,2026-12-29,2117,Central Michigan Chippewas,mid,Mid-American,2391,Michigan Dearborn Wolves,low,,0,1,STATUS_HALFTIME
+401911068,2026-12-29T20:30Z,2026-12-29,2117,Central Michigan Chippewas,mid,Mid-American,2391,Michigan Dearborn Wolves,low,,0,1,STATUS_IN_PROGRESS
 401929416,2026-12-29T22:00Z,2026-12-29,2640,Texas Southern Tigers,low,Southwestern Athletic,130174,Texas A&M-San Antonio Jaguars,low,,0,0,STATUS_SCHEDULED
 401921752,2026-12-29T22:00Z,2026-12-29,2132,Cincinnati Bearcats,power6,Big 12,2065,Bethune-Cookman Wildcats,low,Southwestern Athletic,0,1,STATUS_SCHEDULED
 401906778,2026-12-29T23:00Z,2026-12-29,57,Florida Gators,power6,Southeastern,112358,Long Island University Sharks,low,Northeast,0,1,STATUS_SCHEDULED
