@@ -1,5 +1,5 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401918095,2026-12-29T17:00Z,2026-12-29,228,Clemson Tigers,power6,Atlantic Coast,258,Virginia Cavaliers,power6,Atlantic Coast,0,1,STATUS_SCHEDULED
+401918095,2026-12-29T17:00Z,2026-12-29,228,Clemson Tigers,power6,Atlantic Coast,258,Virginia Cavaliers,power6,Atlantic Coast,0,1,STATUS_HALFTIME
 401925102,2026-12-29T19:00Z,2026-12-29,248,Houston Cougars,power6,Big 12,357,Texas A&M-Corpus Christi Islanders,low,Southland,0,1,STATUS_SCHEDULED
 401923451,2026-12-29T19:00Z,2026-12-29,2349,UMass Lowell River Hawks,low,America East,108842,Emerson Lions,low,,0,0,STATUS_SCHEDULED
 401922295,2026-12-29T19:00Z,2026-12-29,2427,UNC Asheville Bulldogs,low,Big South,130241,Spartanburg Methodist Pioneers,low,,0,0,STATUS_SCHEDULED
