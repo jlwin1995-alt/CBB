@@ -1,5 +1,5 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401925736,2026-12-30T17:00Z,2026-12-30,130,Michigan Wolverines,power6,Big Ten,2649,Toledo Rockets,mid,Mid-American,0,1,STATUS_SCHEDULED
+401925736,2026-12-30T17:00Z,2026-12-30,130,Michigan Wolverines,power6,Big Ten,2649,Toledo Rockets,mid,Mid-American,0,1,STATUS_IN_PROGRESS
 401911837,2026-12-30T18:00Z,2026-12-30,2717,Western Carolina Catamounts,low,Southern,236,Chattanooga Mocs,low,Southern,0,0,STATUS_SCHEDULED
 401926066,2026-12-30T19:00Z,2026-12-30,158,Nebraska Cornhuskers,power6,Big Ten,2441,New Haven Chargers,low,Northeast,0,1,STATUS_SCHEDULED
 401929052,2026-12-30T19:00Z,2026-12-30,2710,Western Illinois Leathernecks,low,Ohio Valley,510,Culver Stockton Wildcats,low,,0,0,STATUS_SCHEDULED
