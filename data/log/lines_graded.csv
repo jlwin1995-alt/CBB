@@ -6589,3 +6589,17 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-29,401928839,Villanova Wildcats,Fairleigh Dickinson Knights,prizepicks,player_points,Tyler Perkins,17.5,-137,-137.0,2026-12-29T21:14:17+00:00,34.0,36.0,over,15.15,13,15.25,-2.25,under,,0,
 2026-12-29,401928839,Villanova Wildcats,Fairleigh Dickinson Knights,prizepicks,player_points_rebounds_assists,Tyler Perkins,26.5,-137,-137.0,2026-12-29T21:14:17+00:00,46.0,36.0,over,24.0,13,23.4,-3.1,under,,0,
 2026-12-29,401928839,Villanova Wildcats,Fairleigh Dickinson Knights,prizepicks,player_rebounds,Tyler Perkins,6.0,-137,-137.0,2026-12-29T21:14:17+00:00,9.0,36.0,over,6.0,13,5.82,-0.18,under,,0,
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_assists,Elliot Cadeau,8.5,-137,-137.0,2026-12-30T16:50:58+00:00,11.0,32.0,over,7.0,13,7.18,-1.32,under,8.5,2,0.0
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points,Elliot Cadeau,18.5,-137,-137.0,2026-12-30T16:50:58+00:00,16.0,32.0,under,14.92,13,13.72,-4.78,under,18.0,2,0.5
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points_rebounds_assists,Elliot Cadeau,28.5,-137,-137.0,2026-12-30T14:51:07+00:00,30.0,32.0,over,26.08,13,24.46,-4.04,under,,0,
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_rebounds,Elliot Cadeau,4.0,-137,-137.0,2026-12-30T14:51:07+00:00,3.0,32.0,under,4.15,13,3.56,-0.44,under,4.5,1,-0.5
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points,J.P. Estrella,16.5,-137,-137.0,2026-12-30T14:51:07+00:00,,,nomatch,,0,,,,16.5,2,0.0
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points_rebounds_assists,J.P. Estrella,23.5,-137,-137.0,2026-12-30T14:51:07+00:00,,,nomatch,,0,,,,,0,
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_rebounds,J.P. Estrella,7.0,-137,-137.0,2026-12-30T14:51:07+00:00,,,nomatch,,0,,,,7.0,2,0.0
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points,Roddy Gayle Jr.,11.5,-137,-137.0,2026-12-30T16:50:58+00:00,7.0,21.0,under,10.0,11,10.14,-1.36,under,,0,
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points_rebounds_assists,Roddy Gayle Jr.,19.5,-137,-137.0,2026-12-30T16:50:58+00:00,13.0,21.0,under,17.73,11,16.54,-2.96,under,,0,
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_assists,Trey McKenney,2.5,-137,-137.0,2026-12-30T16:50:58+00:00,5.0,33.0,over,2.77,13,2.12,-0.38,under,2.5,1,0.0
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points,Trey McKenney,18.5,-137,-137.0,2026-12-30T16:50:58+00:00,16.0,33.0,under,16.69,13,15.72,-2.78,under,18.0,2,0.5
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points_rebounds_assists,Trey McKenney,23.5,-137,-137.0,2026-12-30T16:50:58+00:00,30.0,33.0,over,23.38,13,21.64,-1.86,under,,0,
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_rebounds,Trey McKenney,3.5,-137,-137.0,2026-12-30T16:50:58+00:00,9.0,33.0,over,3.92,13,3.8,0.3,over,3.5,1,0.0
+2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_threes,Trey McKenney,2.5,-137,-137.0,2026-12-30T16:50:58+00:00,2.0,33.0,under,2.77,13,2.57,0.07,over,2.5,1,0.0
