@@ -6589,6 +6589,25 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-29,401928839,Villanova Wildcats,Fairleigh Dickinson Knights,prizepicks,player_points,Tyler Perkins,17.5,-137,-137.0,2026-12-29T21:14:17+00:00,34.0,36.0,over,15.15,13,15.25,-2.25,under,,0,
 2026-12-29,401928839,Villanova Wildcats,Fairleigh Dickinson Knights,prizepicks,player_points_rebounds_assists,Tyler Perkins,26.5,-137,-137.0,2026-12-29T21:14:17+00:00,46.0,36.0,over,24.0,13,23.4,-3.1,under,,0,
 2026-12-29,401928839,Villanova Wildcats,Fairleigh Dickinson Knights,prizepicks,player_rebounds,Tyler Perkins,6.0,-137,-137.0,2026-12-29T21:14:17+00:00,9.0,36.0,over,6.0,13,5.82,-0.18,under,,0,
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_assists,Brady Koehler,1.5,-137,-137.0,2026-12-30T18:51:18+00:00,2.0,31.0,over,2.43,14,1.71,0.21,over,1.5,1,0.0
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points,Brady Koehler,13.5,-137,-137.0,2026-12-30T18:51:18+00:00,17.0,31.0,over,14.57,14,12.52,-0.98,under,14.5,1,-1.0
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points_rebounds_assists,Brady Koehler,21.5,-137,-137.0,2026-12-30T18:51:18+00:00,28.0,31.0,over,24.0,14,20.38,-1.12,under,,0,
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_rebounds,Brady Koehler,6.5,-137,-137.0,2026-12-30T18:51:18+00:00,9.0,31.0,over,7.0,14,6.15,-0.35,under,6.5,1,0.0
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_threes,Brady Koehler,1.5,-137,-137.0,2026-12-30T18:51:18+00:00,2.0,31.0,over,2.07,14,1.62,0.12,over,1.5,1,0.0
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points,Braeden Shrewsberry,13.5,-137,-137.0,2026-12-30T18:51:18+00:00,19.0,33.0,over,17.08,13,14.11,0.61,over,14.5,1,-1.0
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points_rebounds_assists,Braeden Shrewsberry,18.5,-137,-137.0,2026-12-30T18:51:18+00:00,26.0,33.0,over,22.92,13,19.37,0.87,over,,0,
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_threes,Braeden Shrewsberry,2.5,-137,-137.0,2026-12-30T18:51:18+00:00,3.0,33.0,over,3.62,13,2.99,0.49,over,3.5,1,-1.0
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_assists,Braeden Smith,4.0,-137,-137.0,2026-12-30T18:51:18+00:00,6.0,33.0,over,4.86,14,5.18,1.18,over,4.5,1,-0.5
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points,Braeden Smith,12.5,-137,-137.0,2026-12-30T18:51:18+00:00,9.0,33.0,under,12.86,14,10.91,-1.59,under,14.5,1,-2.0
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points_rebounds_assists,Braeden Smith,19.5,-137,-137.0,2026-12-30T18:51:18+00:00,18.0,33.0,under,21.21,14,19.49,-0.01,under,,0,
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points,Julius Price,14.5,-137,-137.0,2026-12-30T18:51:18+00:00,4.0,29.0,under,16.14,14,14.44,-0.06,under,15.5,1,-1.0
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points_rebounds_assists,Julius Price,19.5,-137,-137.0,2026-12-30T18:51:18+00:00,8.0,29.0,under,21.71,14,19.78,0.28,over,,0,
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_rebounds,Julius Price,2.5,-137,-137.0,2026-12-30T18:51:18+00:00,3.0,29.0,over,3.14,14,3.13,0.63,over,2.5,1,0.0
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_threes,Julius Price,1.5,-137,-137.0,2026-12-30T18:51:18+00:00,0.0,29.0,under,1.64,14,1.43,-0.07,under,1.5,1,0.0
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_assists,Nick Townsend,4.0,-137,-137.0,2026-12-30T18:51:18+00:00,3.0,26.0,under,4.43,14,4.08,0.08,over,3.5,1,0.5
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points,Nick Townsend,13.5,-137,-137.0,2026-12-30T18:51:18+00:00,4.0,26.0,under,13.86,14,15.0,1.5,over,14.5,1,-1.0
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points_rebounds_assists,Nick Townsend,23.5,-137,-137.0,2026-12-30T18:51:18+00:00,11.0,26.0,under,25.29,14,25.72,2.22,over,,0,
+2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_rebounds,Nick Townsend,6.0,-137,-137.0,2026-12-30T18:51:18+00:00,4.0,26.0,under,7.0,14,6.63,0.63,over,6.5,1,-0.5
 2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_assists,Elliot Cadeau,8.5,-137,-137.0,2026-12-30T16:50:58+00:00,11.0,32.0,over,7.0,13,7.18,-1.32,under,8.5,2,0.0
 2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points,Elliot Cadeau,18.5,-137,-137.0,2026-12-30T16:50:58+00:00,16.0,32.0,under,14.92,13,13.72,-4.78,under,18.0,2,0.5
 2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points_rebounds_assists,Elliot Cadeau,28.5,-137,-137.0,2026-12-30T14:51:07+00:00,30.0,32.0,over,26.08,13,24.46,-4.04,under,,0,

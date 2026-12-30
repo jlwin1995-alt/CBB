@@ -1,11 +1,8 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401911837,2026-12-30T18:00Z,2026-12-30,2717,Western Carolina Catamounts,low,Southern,236,Chattanooga Mocs,low,Southern,0,0,STATUS_IN_PROGRESS
-401926066,2026-12-30T19:00Z,2026-12-30,158,Nebraska Cornhuskers,power6,Big Ten,2441,New Haven Chargers,low,Northeast,0,1,STATUS_HALFTIME
-401929052,2026-12-30T19:00Z,2026-12-30,2710,Western Illinois Leathernecks,low,Ohio Valley,510,Culver Stockton Wildcats,low,,0,0,STATUS_HALFTIME
-401927750,2026-12-30T19:00Z,2026-12-30,242,Rice Owls,mid,American,218,Temple Owls,mid,American,0,1,STATUS_HALFTIME
-401921291,2026-12-30T19:00Z,2026-12-30,107,Holy Cross Crusaders,low,Patriot League,349,Army Black Knights,low,Patriot League,0,0,STATUS_HALFTIME
-401921271,2026-12-30T19:00Z,2026-12-30,2352,Loyola Maryland Greyhounds,low,Patriot League,104,Boston University Terriers,low,Patriot League,0,0,STATUS_HALFTIME
-401918097,2026-12-30T19:00Z,2026-12-30,87,Notre Dame Fighting Irish,power6,Atlantic Coast,24,Stanford Cardinal,power6,Atlantic Coast,0,1,STATUS_HALFTIME
+401929052,2026-12-30T19:00Z,2026-12-30,2710,Western Illinois Leathernecks,low,Ohio Valley,510,Culver Stockton Wildcats,low,,0,0,STATUS_IN_PROGRESS
+401927750,2026-12-30T19:00Z,2026-12-30,242,Rice Owls,mid,American,218,Temple Owls,mid,American,0,1,STATUS_IN_PROGRESS
+401921291,2026-12-30T19:00Z,2026-12-30,107,Holy Cross Crusaders,low,Patriot League,349,Army Black Knights,low,Patriot League,0,0,STATUS_IN_PROGRESS
+401921271,2026-12-30T19:00Z,2026-12-30,2352,Loyola Maryland Greyhounds,low,Patriot League,104,Boston University Terriers,low,Patriot League,0,0,STATUS_IN_PROGRESS
 401921891,2026-12-30T21:00Z,2026-12-30,194,Ohio State Buckeyes,power6,Big Ten,2483,Oregon Ducks,power6,Big Ten,0,1,STATUS_SCHEDULED
 401921248,2026-12-30T21:00Z,2026-12-30,2426,Navy Midshipmen,low,Patriot League,322,Lafayette Leopards,low,Patriot League,0,0,STATUS_SCHEDULED
 401920580,2026-12-30T21:00Z,2026-12-30,305,DePaul Blue Demons,power6,Big East,2550,Seton Hall Pirates,power6,Big East,0,1,STATUS_SCHEDULED
