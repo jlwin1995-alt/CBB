@@ -1,5 +1,4 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401929052,2026-12-30T19:00Z,2026-12-30,2710,Western Illinois Leathernecks,low,Ohio Valley,510,Culver Stockton Wildcats,low,,0,0,STATUS_IN_PROGRESS
 401927750,2026-12-30T19:00Z,2026-12-30,242,Rice Owls,mid,American,218,Temple Owls,mid,American,0,1,STATUS_IN_PROGRESS
 401921291,2026-12-30T19:00Z,2026-12-30,107,Holy Cross Crusaders,low,Patriot League,349,Army Black Knights,low,Patriot League,0,0,STATUS_IN_PROGRESS
 401921271,2026-12-30T19:00Z,2026-12-30,2352,Loyola Maryland Greyhounds,low,Patriot League,104,Boston University Terriers,low,Patriot League,0,0,STATUS_IN_PROGRESS
