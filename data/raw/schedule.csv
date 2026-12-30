@@ -1,12 +1,9 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401927750,2026-12-30T19:00Z,2026-12-30,242,Rice Owls,mid,American,218,Temple Owls,mid,American,0,1,STATUS_IN_PROGRESS
-401921291,2026-12-30T19:00Z,2026-12-30,107,Holy Cross Crusaders,low,Patriot League,349,Army Black Knights,low,Patriot League,0,0,STATUS_IN_PROGRESS
-401921271,2026-12-30T19:00Z,2026-12-30,2352,Loyola Maryland Greyhounds,low,Patriot League,104,Boston University Terriers,low,Patriot League,0,0,STATUS_IN_PROGRESS
-401921891,2026-12-30T21:00Z,2026-12-30,194,Ohio State Buckeyes,power6,Big Ten,2483,Oregon Ducks,power6,Big Ten,0,1,STATUS_SCHEDULED
-401921248,2026-12-30T21:00Z,2026-12-30,2426,Navy Midshipmen,low,Patriot League,322,Lafayette Leopards,low,Patriot League,0,0,STATUS_SCHEDULED
-401920580,2026-12-30T21:00Z,2026-12-30,305,DePaul Blue Demons,power6,Big East,2550,Seton Hall Pirates,power6,Big East,0,1,STATUS_SCHEDULED
-401918096,2026-12-30T21:00Z,2026-12-30,153,North Carolina Tar Heels,power6,Atlantic Coast,25,California Golden Bears,power6,Atlantic Coast,0,1,STATUS_SCHEDULED
-401924926,2026-12-30T21:30Z,2026-12-30,2329,Lehigh Mountain Hawks,low,Patriot League,44,American University Eagles,low,Patriot League,0,0,STATUS_SCHEDULED
+401921891,2026-12-30T21:00Z,2026-12-30,194,Ohio State Buckeyes,power6,Big Ten,2483,Oregon Ducks,power6,Big Ten,0,1,STATUS_IN_PROGRESS
+401921248,2026-12-30T21:00Z,2026-12-30,2426,Navy Midshipmen,low,Patriot League,322,Lafayette Leopards,low,Patriot League,0,0,STATUS_HALFTIME
+401920580,2026-12-30T21:00Z,2026-12-30,305,DePaul Blue Demons,power6,Big East,2550,Seton Hall Pirates,power6,Big East,0,1,STATUS_IN_PROGRESS
+401918096,2026-12-30T21:00Z,2026-12-30,153,North Carolina Tar Heels,power6,Atlantic Coast,25,California Golden Bears,power6,Atlantic Coast,0,1,STATUS_IN_PROGRESS
+401924926,2026-12-30T21:30Z,2026-12-30,2329,Lehigh Mountain Hawks,low,Patriot League,44,American University Eagles,low,Patriot League,0,0,STATUS_IN_PROGRESS
 401920581,2026-12-30T23:00Z,2026-12-30,2507,Providence Friars,power6,Big East,2599,St. John's Red Storm,power6,Big East,0,1,STATUS_SCHEDULED
 401921892,2026-12-30T23:00Z,2026-12-30,2509,Purdue Boilermakers,power6,Big Ten,30,USC Trojans,power6,Big Ten,0,1,STATUS_SCHEDULED
 401919216,2026-12-30T23:00Z,2026-12-30,2754,Youngstown State Penguins,low,Horizon League,2459,Northern Illinois Huskies,low,Horizon League,0,0,STATUS_SCHEDULED
