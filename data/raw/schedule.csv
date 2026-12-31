@@ -1,10 +1,10 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401932056,2026-12-31T18:00Z,2026-12-31,47,Howard Bison,low,Mid-Eastern Athletic,2075,Bowie State Bulldogs,low,,0,0,STATUS_SCHEDULED
-401926829,2026-12-31T18:00Z,2026-12-31,2261,Hampton Pirates,mid,Coastal Athletic Association,131784,Regent Regent Royals,low,,0,1,STATUS_SCHEDULED
-401924709,2026-12-31T18:00Z,2026-12-31,171,Columbia Lions,low,Ivy League,108862,Sarah Lawrence Gryphons,low,,0,0,STATUS_SCHEDULED
-401911960,2026-12-31T18:00Z,2026-12-31,2247,Georgia State Panthers,mid,Sun Belt,2572,Southern Miss Golden Eagles,mid,Sun Belt,0,1,STATUS_SCHEDULED
-401911957,2026-12-31T18:00Z,2026-12-31,2026,App State Mountaineers,mid,Sun Belt,2653,Troy Trojans,mid,Sun Belt,0,1,STATUS_SCHEDULED
-401905212,2026-12-31T18:00Z,2026-12-31,2619,Stony Brook Seawolves,mid,Coastal Athletic Association,2405,Monmouth Hawks,mid,Coastal Athletic Association,0,1,STATUS_SCHEDULED
+401932056,2026-12-31T18:00Z,2026-12-31,47,Howard Bison,low,Mid-Eastern Athletic,2075,Bowie State Bulldogs,low,,0,0,STATUS_IN_PROGRESS
+401926829,2026-12-31T18:00Z,2026-12-31,2261,Hampton Pirates,mid,Coastal Athletic Association,131784,Regent Regent Royals,low,,0,1,STATUS_IN_PROGRESS
+401924709,2026-12-31T18:00Z,2026-12-31,171,Columbia Lions,low,Ivy League,108862,Sarah Lawrence Gryphons,low,,0,0,STATUS_IN_PROGRESS
+401911960,2026-12-31T18:00Z,2026-12-31,2247,Georgia State Panthers,mid,Sun Belt,2572,Southern Miss Golden Eagles,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
+401911957,2026-12-31T18:00Z,2026-12-31,2026,App State Mountaineers,mid,Sun Belt,2653,Troy Trojans,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
+401905212,2026-12-31T18:00Z,2026-12-31,2619,Stony Brook Seawolves,mid,Coastal Athletic Association,2405,Monmouth Hawks,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
 401929398,2026-12-31T19:00Z,2026-12-31,2437,Omaha Mavericks,low,Summit League,123350,Park University Gilbert Buccaneers,low,,0,0,STATUS_SCHEDULED
 401929393,2026-12-31T19:00Z,2026-12-31,2449,North Dakota State Bison,low,Summit League,507,Concordia (NE) Clippers,low,,0,0,STATUS_SCHEDULED
 401921113,2026-12-31T19:00Z,2026-12-31,91,Bellarmine Knights,low,Atlantic Sun,2453,North Alabama Lions,low,United Athletic,0,0,STATUS_SCHEDULED
