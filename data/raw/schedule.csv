@@ -43,9 +43,9 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401920583,2027-01-01T00:00Z,2026-12-31,2086,Butler Bulldogs,power6,Big East,41,UConn Huskies,power6,Big East,0,1,STATUS_SCHEDULED
 401927753,2027-01-01T01:00Z,2026-12-31,2724,Wichita State Shockers,mid,American,249,North Texas Mean Green,mid,American,0,1,STATUS_SCHEDULED
 401924727,2027-01-01T01:00Z,2026-12-31,2250,Gonzaga Bulldogs,power6,Pac-12,172,Cornell Big Red,low,Ivy League,0,1,STATUS_SCHEDULED
-401913427,2027-01-01T01:00Z,2026-12-31,70,Idaho Vandals,low,Big Sky,3101,Utah Tech Trailblazers,low,Big Sky,0,0,STATUS_SCHEDULED
 401911711,2027-01-01T01:30Z,2026-12-31,88,Southern Indiana Screaming Eagles,low,,2634,Tennessee State Tigers,low,Ohio Valley,0,0,STATUS_SCHEDULED
 401917389,2027-01-01T02:00Z,2026-12-31,2856,California Baptist Lancers,mid,Big West,2540,UC Santa Barbara Gauchos,mid,Big West,0,1,STATUS_SCHEDULED
+401913427,2027-01-01T02:00Z,2026-12-31,70,Idaho Vandals,low,Big Sky,3101,Utah Tech Trailblazers,low,Big Sky,0,0,STATUS_SCHEDULED
 401924865,2027-01-01T19:00Z,2027-01-01,2514,Quinnipiac Bobcats,low,Metro,2612,Saint Peter's Peacocks,low,Metro,0,0,STATUS_SCHEDULED
 401924849,2027-01-01T19:00Z,2027-01-01,2529,Sacred Heart Pioneers,low,Metro,315,Niagara Purple Eagles,low,Metro,0,0,STATUS_SCHEDULED
 401924783,2027-01-01T19:00Z,2027-01-01,2363,Manhattan Jaspers,low,Metro,2771,Merrimack Warriors,low,Metro,0,0,STATUS_SCHEDULED
