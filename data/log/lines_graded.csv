@@ -6589,6 +6589,32 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-29,401928839,Villanova Wildcats,Fairleigh Dickinson Knights,prizepicks,player_points,Tyler Perkins,17.5,-137,-137.0,2026-12-29T21:14:17+00:00,34.0,36.0,over,15.15,13,15.25,-2.25,under,,0,
 2026-12-29,401928839,Villanova Wildcats,Fairleigh Dickinson Knights,prizepicks,player_points_rebounds_assists,Tyler Perkins,26.5,-137,-137.0,2026-12-29T21:14:17+00:00,46.0,36.0,over,24.0,13,23.4,-3.1,under,,0,
 2026-12-29,401928839,Villanova Wildcats,Fairleigh Dickinson Knights,prizepicks,player_rebounds,Tyler Perkins,6.0,-137,-137.0,2026-12-29T21:14:17+00:00,9.0,36.0,over,6.0,13,5.82,-0.18,under,,0,
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points,Jake Wilkins,9.5,-137,-137.0,2026-12-30T20:52:03+00:00,7.0,21.0,under,10.36,14,10.68,1.18,over,9.5,1,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points_rebounds_assists,Jake Wilkins,16.5,-137,-137.0,2026-12-30T20:52:03+00:00,11.0,21.0,under,16.93,14,16.58,0.08,over,,0,
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_rebounds,Jake Wilkins,5.0,-137,-137.0,2026-12-30T20:52:03+00:00,4.0,21.0,under,5.29,14,4.8,-0.2,under,5.5,1,-0.5
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_threes,Jake Wilkins,1.5,-137,-137.0,2026-12-30T20:52:03+00:00,1.0,21.0,under,1.14,14,1.01,-0.49,under,1.5,1,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points,Jarin Stevenson,7.5,-137,-137.0,2026-12-30T20:52:03+00:00,12.0,35.0,over,7.77,13,9.48,1.98,over,8.0,2,-0.5
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points_rebounds_assists,Jarin Stevenson,13.5,-137,-137.0,2026-12-30T20:52:03+00:00,18.0,35.0,over,13.23,13,15.86,2.36,over,,0,
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_rebounds,Jarin Stevenson,4.5,-137,-137.0,2026-12-30T20:52:03+00:00,6.0,35.0,over,4.54,13,5.25,0.75,over,4.5,2,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points,Jordan Ross,6.5,-137,-137.0,2026-12-30T20:52:03+00:00,1.0,21.0,under,7.86,14,8.44,1.94,over,6.5,1,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points_rebounds_assists,Jordan Ross,12.5,-137,-137.0,2026-12-30T20:52:03+00:00,6.0,21.0,under,15.07,14,14.88,2.38,over,,0,
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_rebounds,Jordan Ross,2.5,-137,-137.0,2026-12-30T20:52:03+00:00,2.0,21.0,under,2.93,14,3.08,0.58,over,2.5,1,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_assists,Matt Able,2.5,-137,-137.0,2026-12-30T20:52:03+00:00,5.0,25.0,over,2.62,13,2.13,-0.37,under,2.5,2,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points,Matt Able,12.5,-137,-137.0,2026-12-30T20:52:03+00:00,5.0,25.0,under,12.54,13,12.66,0.16,over,12.5,4,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points_rebounds_assists,Matt Able,18.5,-137,-137.0,2026-12-30T20:52:03+00:00,13.0,25.0,under,17.38,13,18.22,-0.28,under,18.5,1,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_rebounds,Matt Able,2.5,-137,-137.0,2026-12-30T20:52:03+00:00,3.0,25.0,over,2.23,13,3.43,0.93,over,2.5,2,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points,Maximo Adams,12.5,-137,-137.0,2026-12-30T20:52:03+00:00,23.0,29.0,over,10.69,13,10.76,-1.74,under,12.0,4,0.5
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points_rebounds_assists,Maximo Adams,20.5,-137,-137.0,2026-12-30T20:52:03+00:00,40.0,29.0,over,18.46,13,18.1,-2.4,under,,0,
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_rebounds,Maximo Adams,6.5,-137,-137.0,2026-12-30T20:52:03+00:00,16.0,29.0,over,6.85,13,6.19,-0.31,under,6.5,3,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points,Nojus Indrusaitis,14.5,-137,-137.0,2026-12-30T20:52:03+00:00,10.0,28.0,under,16.85,13,14.36,-0.14,under,14.5,3,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points_rebounds_assists,Nojus Indrusaitis,20.5,-137,-137.0,2026-12-30T20:52:03+00:00,13.0,28.0,under,22.77,13,20.54,0.04,over,,0,
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_threes,Nojus Indrusaitis,2.5,-137,-137.0,2026-12-30T20:52:03+00:00,1.0,28.0,under,2.46,13,2.24,-0.26,under,2.5,1,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points,Sayon Keita,5.5,-137,-137.0,2026-12-30T20:52:03+00:00,10.0,30.0,over,5.23,13,5.81,0.31,over,5.5,2,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points_rebounds_assists,Sayon Keita,11.5,-137,-137.0,2026-12-30T20:52:03+00:00,23.0,30.0,over,11.15,13,11.46,-0.04,under,,0,
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_rebounds,Sayon Keita,5.5,-137,-137.0,2026-12-30T20:52:03+00:00,12.0,30.0,over,5.31,13,4.83,-0.67,under,5.5,2,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points,Terrence Brown,19.5,-137,-137.0,2026-12-30T20:52:03+00:00,14.0,34.0,under,19.38,13,20.78,1.28,over,20.0,4,-0.5
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_points_rebounds_assists,Terrence Brown,28.5,-137,-137.0,2026-12-30T20:52:03+00:00,25.0,34.0,under,26.38,13,28.05,-0.45,under,28.5,1,0.0
+2026-12-30,401918096,North Carolina Tar Heels,California Golden Bears,prizepicks,player_rebounds,Terrence Brown,3.5,-137,-137.0,2026-12-30T20:52:03+00:00,4.0,34.0,over,3.77,13,3.52,0.02,over,3.5,2,0.0
 2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_assists,Brady Koehler,1.5,-137,-137.0,2026-12-30T18:51:18+00:00,2.0,31.0,over,2.43,14,1.71,0.21,over,1.5,1,0.0
 2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points,Brady Koehler,13.5,-137,-137.0,2026-12-30T18:51:18+00:00,17.0,31.0,over,14.57,14,12.52,-0.98,under,14.5,1,-1.0
 2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points_rebounds_assists,Brady Koehler,21.5,-137,-137.0,2026-12-30T18:51:18+00:00,28.0,31.0,over,24.0,14,20.38,-1.12,under,,0,
@@ -6608,6 +6634,47 @@ et_date,espn_event,home,away,book,market,player,point,over,under,pulled_at,actua
 2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points,Nick Townsend,13.5,-137,-137.0,2026-12-30T18:51:18+00:00,4.0,26.0,under,13.86,14,15.0,1.5,over,14.5,1,-1.0
 2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_points_rebounds_assists,Nick Townsend,23.5,-137,-137.0,2026-12-30T18:51:18+00:00,11.0,26.0,under,25.29,14,25.72,2.22,over,,0,
 2026-12-30,401918097,Notre Dame Fighting Irish,Stanford Cardinal,prizepicks,player_rebounds,Nick Townsend,6.0,-137,-137.0,2026-12-30T18:51:18+00:00,4.0,26.0,under,7.0,14,6.63,0.63,over,6.5,1,-0.5
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_assists,Ade Popoola,0.5,-137,-137.0,2026-12-30T20:52:03+00:00,1.0,13.0,over,0.85,13,0.96,0.46,over,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points,Ade Popoola,8.5,-137,-137.0,2026-12-30T20:52:03+00:00,8.0,13.0,under,9.77,13,7.93,-0.57,under,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points_rebounds_assists,Ade Popoola,12.5,-137,-137.0,2026-12-30T20:52:03+00:00,12.0,13.0,under,14.31,13,11.83,-0.67,under,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points,Brandon Maclin,6.5,-137,-137.0,2026-12-30T20:52:03+00:00,6.0,35.0,under,3.75,4,7.11,0.61,over,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points_rebounds_assists,Brandon Maclin,10.5,-137,-137.0,2026-12-30T20:52:03+00:00,16.0,35.0,over,6.75,4,12.0,1.5,over,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_rebounds,Brandon Maclin,2.5,-137,-137.0,2026-12-30T20:52:03+00:00,3.0,35.0,over,1.75,4,2.98,0.48,over,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points,Elijah Fisher,8.5,-137,-137.0,2026-12-30T20:52:03+00:00,9.0,24.0,over,10.43,14,7.94,-0.56,under,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points_rebounds_assists,Elijah Fisher,11.5,-137,-137.0,2026-12-30T20:52:03+00:00,13.0,24.0,over,15.71,14,11.87,0.37,over,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points,Layden Blocker,9.5,-137,-137.0,2026-12-30T20:52:03+00:00,18.0,34.0,over,10.46,13,10.81,1.31,over,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points_rebounds_assists,Layden Blocker,15.5,-137,-137.0,2026-12-30T20:52:03+00:00,28.0,34.0,over,16.23,13,16.97,1.47,over,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_assists,Noah Meeusen,5.0,-137,-137.0,2026-12-30T20:52:03+00:00,3.0,25.0,under,5.75,12,3.95,-1.05,under,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points_rebounds_assists,Noah Meeusen,16.5,-137,-137.0,2026-12-30T20:52:03+00:00,14.0,25.0,under,18.67,12,14.53,-1.97,under,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_rebounds,Noah Meeusen,4.5,-137,-137.0,2026-12-30T20:52:03+00:00,7.0,25.0,over,4.92,12,3.71,-0.79,under,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points,Roddie Anderson,9.5,-137,-137.0,2026-12-30T20:52:03+00:00,12.0,30.0,over,9.5,14,11.72,2.22,over,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points_rebounds_assists,Roddie Anderson,16.5,-137,-137.0,2026-12-30T20:52:03+00:00,18.0,30.0,over,15.79,14,18.42,1.92,over,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points,Rodney Brown Jr.,8.5,-137,-137.0,2026-12-30T20:52:03+00:00,6.0,35.0,under,8.71,14,11.69,3.19,over,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_points_rebounds_assists,Rodney Brown Jr.,12.5,-137,-137.0,2026-12-30T20:52:03+00:00,9.0,35.0,under,12.71,14,16.25,3.75,over,,0,
+2026-12-30,401920580,DePaul Blue Demons,Seton Hall Pirates,prizepicks,player_threes,Rodney Brown Jr.,1.5,-137,-137.0,2026-12-30T20:52:03+00:00,2.0,35.0,over,1.71,14,2.25,0.75,over,,0,
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_assists,Amare Bynum,1.5,-137,-137.0,2026-12-30T20:52:03+00:00,3.0,31.0,over,1.29,14,1.32,-0.18,under,1.5,2,0.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points,Amare Bynum,16.5,-137,-137.0,2026-12-30T20:52:03+00:00,21.0,31.0,over,16.07,14,14.05,-2.45,under,17.5,2,-1.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points_rebounds_assists,Amare Bynum,23.5,-137,-137.0,2026-12-30T20:52:03+00:00,26.0,31.0,over,22.86,14,20.92,-2.58,under,23.5,1,0.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points,Andrew Meadow,10.5,-137,-137.0,2026-12-30T20:52:03+00:00,12.0,30.0,over,11.92,12,13.36,2.86,over,11.5,1,-1.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points_rebounds_assists,Andrew Meadow,14.5,-137,-137.0,2026-12-30T20:52:03+00:00,17.0,30.0,over,15.0,12,17.85,3.35,over,,0,
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_rebounds,Andrew Meadow,2.5,-137,-137.0,2026-12-30T20:52:03+00:00,2.0,30.0,under,2.25,12,3.52,1.02,over,2.5,1,0.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points,Dwayne Aristode,9.5,-137,-137.0,2026-12-30T20:52:03+00:00,4.0,27.0,under,6.73,11,6.52,-2.98,under,9.5,1,0.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points_rebounds_assists,Dwayne Aristode,14.5,-137,-137.0,2026-12-30T20:52:03+00:00,9.0,27.0,under,11.09,11,10.88,-3.62,under,,0,
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_rebounds,Dwayne Aristode,3.5,-137,-137.0,2026-12-30T20:52:03+00:00,4.0,27.0,over,3.09,11,3.17,-0.33,under,3.5,1,0.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points,Fred Payne,14.5,-137,-137.0,2026-12-30T20:52:03+00:00,23.0,32.0,over,14.23,13,14.34,-0.16,under,14.5,1,0.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points_rebounds_assists,Fred Payne,20.5,-137,-137.0,2026-12-30T20:52:03+00:00,27.0,32.0,over,20.23,13,20.59,0.09,over,,0,
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_rebounds,Fred Payne,2.5,-137,-137.0,2026-12-30T20:52:03+00:00,3.0,32.0,over,2.31,13,3.3,0.8,over,2.5,1,0.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_threes,Fred Payne,1.5,-137,-137.0,2026-12-30T20:52:03+00:00,4.0,32.0,over,1.31,13,1.73,0.23,over,1.5,1,0.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points,John Mobley Jr.,19.5,-137,-137.0,2026-12-30T20:52:03+00:00,30.0,37.0,over,19.86,14,19.04,-0.46,under,20.0,2,-0.5
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_rebounds,John Mobley Jr.,2.5,-137,-137.0,2026-12-30T20:52:03+00:00,1.0,37.0,under,2.29,14,2.49,-0.01,under,2.5,2,0.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_assists,Justin Pippen,4.5,-137,-137.0,2026-12-30T20:52:03+00:00,8.0,30.0,over,4.54,13,4.65,0.15,over,3.0,2,1.5
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points,Justin Pippen,11.5,-137,-137.0,2026-12-30T20:52:03+00:00,14.0,30.0,over,11.23,13,13.15,1.65,over,12.0,2,-0.5
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points_rebounds_assists,Justin Pippen,20.5,-137,-137.0,2026-12-30T20:52:03+00:00,27.0,30.0,over,19.62,13,21.63,1.13,over,17.5,1,3.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points,Malique Ewin,13.5,-137,-137.0,2026-12-30T20:52:03+00:00,5.0,18.0,under,12.08,13,12.48,-1.02,under,13.5,1,0.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points_rebounds_assists,Malique Ewin,23.5,-137,-137.0,2026-12-30T20:52:03+00:00,12.0,18.0,under,23.92,13,22.04,-1.46,under,,0,
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points,Tyrone Riley IV,9.5,-137,-137.0,2026-12-30T20:52:03+00:00,12.0,30.0,over,8.5,4,10.23,0.73,over,9.5,1,0.0
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_points_rebounds_assists,Tyrone Riley IV,14.5,-137,-137.0,2026-12-30T20:52:03+00:00,20.0,30.0,over,14.25,4,15.81,1.31,over,,0,
+2026-12-30,401921891,Ohio State Buckeyes,Oregon Ducks,prizepicks,player_rebounds,Tyrone Riley IV,3.5,-137,-137.0,2026-12-30T20:52:03+00:00,6.0,30.0,over,4.0,4,4.29,0.79,over,3.5,1,0.0
 2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_assists,Elliot Cadeau,8.5,-137,-137.0,2026-12-30T16:50:58+00:00,11.0,32.0,over,7.0,13,7.18,-1.32,under,8.5,2,0.0
 2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points,Elliot Cadeau,18.5,-137,-137.0,2026-12-30T16:50:58+00:00,16.0,32.0,under,14.92,13,13.72,-4.78,under,18.0,2,0.5
 2026-12-30,401925736,Michigan Wolverines,Toledo Rockets,prizepicks,player_points_rebounds_assists,Elliot Cadeau,28.5,-137,-137.0,2026-12-30T14:51:07+00:00,30.0,32.0,over,26.08,13,24.46,-4.04,under,,0,
