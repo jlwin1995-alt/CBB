@@ -1,24 +1,18 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401932056,2026-12-31T18:00Z,2026-12-31,47,Howard Bison,low,Mid-Eastern Athletic,2075,Bowie State Bulldogs,low,,0,0,STATUS_IN_PROGRESS
-401926829,2026-12-31T18:00Z,2026-12-31,2261,Hampton Pirates,mid,Coastal Athletic Association,131784,Regent Regent Royals,low,,0,1,STATUS_IN_PROGRESS
-401911960,2026-12-31T18:00Z,2026-12-31,2247,Georgia State Panthers,mid,Sun Belt,2572,Southern Miss Golden Eagles,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
-401911957,2026-12-31T18:00Z,2026-12-31,2026,App State Mountaineers,mid,Sun Belt,2653,Troy Trojans,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
-401905212,2026-12-31T18:00Z,2026-12-31,2619,Stony Brook Seawolves,mid,Coastal Athletic Association,2405,Monmouth Hawks,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
 401929398,2026-12-31T19:00Z,2026-12-31,2437,Omaha Mavericks,low,Summit League,123350,Park University Gilbert Buccaneers,low,,0,0,STATUS_IN_PROGRESS
-401929393,2026-12-31T19:00Z,2026-12-31,2449,North Dakota State Bison,low,Summit League,507,Concordia (NE) Clippers,low,,0,0,STATUS_HALFTIME
-401921113,2026-12-31T19:00Z,2026-12-31,91,Bellarmine Knights,low,Atlantic Sun,2453,North Alabama Lions,low,United Athletic,0,0,STATUS_HALFTIME
-401917960,2026-12-31T19:00Z,2026-12-31,2511,Queens University Royals,low,,2046,Austin Peay Governors,low,United Athletic,0,0,STATUS_HALFTIME
-401917947,2026-12-31T19:00Z,2026-12-31,2110,Central Arkansas Bears,low,United Athletic,526,Florida Gulf Coast Eagles,low,Atlantic Sun,0,0,STATUS_HALFTIME
+401921113,2026-12-31T19:00Z,2026-12-31,91,Bellarmine Knights,low,Atlantic Sun,2453,North Alabama Lions,low,United Athletic,0,0,STATUS_IN_PROGRESS
+401917960,2026-12-31T19:00Z,2026-12-31,2511,Queens University Royals,low,,2046,Austin Peay Governors,low,United Athletic,0,0,STATUS_IN_PROGRESS
+401917947,2026-12-31T19:00Z,2026-12-31,2110,Central Arkansas Bears,low,United Athletic,526,Florida Gulf Coast Eagles,low,Atlantic Sun,0,0,STATUS_IN_PROGRESS
 401911963,2026-12-31T19:00Z,2026-12-31,295,Old Dominion Monarchs,mid,Sun Belt,2433,UL Monroe Warhawks,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
 401911961,2026-12-31T19:00Z,2026-12-31,256,James Madison Dukes,mid,Sun Belt,2032,Arkansas State Red Wolves,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
 401905215,2026-12-31T19:00Z,2026-12-31,350,UNC Wilmington Seahawks,mid,Coastal Athletic Association,2097,Campbell Fighting Camels,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
-401905214,2026-12-31T19:00Z,2026-12-31,2210,Elon Phoenix,mid,Coastal Athletic Association,2448,North Carolina A&T Aggies,mid,Coastal Athletic Association,0,1,STATUS_HALFTIME
+401905214,2026-12-31T19:00Z,2026-12-31,2210,Elon Phoenix,mid,Coastal Athletic Association,2448,North Carolina A&T Aggies,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
 401905213,2026-12-31T19:00Z,2026-12-31,2729,William & Mary Tribe,mid,Coastal Athletic Association,2182,Drexel Dragons,mid,Coastal Athletic Association,0,1,STATUS_IN_PROGRESS
-401920885,2026-12-31T20:00Z,2026-12-31,250,UT Arlington Mavericks,low,United Athletic,294,Jacksonville Dolphins,low,Atlantic Sun,0,0,STATUS_SCHEDULED
-401917911,2026-12-31T20:00Z,2026-12-31,288,Lipscomb Bisons,low,Atlantic Sun,2698,West Georgia Wolves,low,United Athletic,0,0,STATUS_SCHEDULED
-401911959,2026-12-31T20:00Z,2026-12-31,290,Georgia Southern Eagles,mid,Sun Belt,309,Louisiana Ragin' Cajuns,mid,Sun Belt,0,1,STATUS_SCHEDULED
-401911958,2026-12-31T20:00Z,2026-12-31,324,Coastal Carolina Chanticleers,mid,Sun Belt,2348,Louisiana Tech Bulldogs,mid,Sun Belt,0,1,STATUS_SCHEDULED
-401905606,2026-12-31T20:30Z,2026-12-31,2534,Sam Houston Bearkats,mid,Conference USA,2623,Missouri State Bears,mid,Conference USA,0,1,STATUS_SCHEDULED
+401920885,2026-12-31T20:00Z,2026-12-31,250,UT Arlington Mavericks,low,United Athletic,294,Jacksonville Dolphins,low,Atlantic Sun,0,0,STATUS_IN_PROGRESS
+401917911,2026-12-31T20:00Z,2026-12-31,288,Lipscomb Bisons,low,Atlantic Sun,2698,West Georgia Wolves,low,United Athletic,0,0,STATUS_IN_PROGRESS
+401911959,2026-12-31T20:00Z,2026-12-31,290,Georgia Southern Eagles,mid,Sun Belt,309,Louisiana Ragin' Cajuns,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
+401911958,2026-12-31T20:00Z,2026-12-31,324,Coastal Carolina Chanticleers,mid,Sun Belt,2348,Louisiana Tech Bulldogs,mid,Sun Belt,0,1,STATUS_IN_PROGRESS
+401905606,2026-12-31T20:30Z,2026-12-31,2534,Sam Houston Bearkats,mid,Conference USA,2623,Missouri State Bears,mid,Conference USA,0,1,STATUS_IN_PROGRESS
 401922259,2026-12-31T21:00Z,2026-12-31,2697,West Florida Argonauts,low,Atlantic Sun,2198,Eastern Kentucky Colonels,low,United Athletic,0,0,STATUS_SCHEDULED
 401917975,2026-12-31T21:00Z,2026-12-31,2000,Abilene Christian Wildcats,low,United Athletic,2454,North Florida Ospreys,low,Atlantic Sun,0,0,STATUS_SCHEDULED
 401917391,2026-12-31T21:00Z,2026-12-31,16,Sacramento State Hornets,mid,Big West,2463,Cal State Northridge Matadors,mid,Big West,0,1,STATUS_SCHEDULED
