@@ -1,18 +1,8 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401929147,2026-12-31T22:00Z,2026-12-31,21,San Diego State Aztecs,power6,Pac-12,109670,Life Pacific Warriors,low,,0,1,STATUS_IN_PROGRESS
-401922259,2026-12-31T22:00Z,2026-12-31,2697,West Florida Argonauts,low,Atlantic Sun,2198,Eastern Kentucky Colonels,low,United Athletic,0,0,STATUS_IN_PROGRESS
-401920582,2026-12-31T22:00Z,2026-12-31,156,Creighton Bluejays,power6,Big East,269,Marquette Golden Eagles,power6,Big East,0,1,STATUS_IN_PROGRESS
-401917387,2026-12-31T22:00Z,2026-12-31,2239,Cal State Fullerton Titans,mid,Big West,28,UC San Diego Tritons,mid,Big West,0,1,STATUS_IN_PROGRESS
-401917386,2026-12-31T22:00Z,2026-12-31,27,UC Riverside Highlanders,mid,Big West,13,Cal Poly Mustangs,mid,Big West,0,1,STATUS_IN_PROGRESS
-401913426,2026-12-31T22:00Z,2026-12-31,331,Eastern Washington Eagles,low,Big Sky,253,Southern Utah Thunderbirds,low,Big Sky,0,0,STATUS_IN_PROGRESS
-401927752,2026-12-31T23:00Z,2026-12-31,2226,Florida Atlantic Owls,mid,American,2429,Charlotte 49ers,mid,American,0,1,STATUS_HALFTIME
-401917388,2026-12-31T23:00Z,2026-12-31,299,Long Beach State Beach,mid,Big West,300,UC Irvine Anteaters,mid,Big West,0,1,STATUS_HALFTIME
-401913428,2026-12-31T23:00Z,2026-12-31,149,Montana Grizzlies,low,Big Sky,2458,Northern Colorado Bears,low,Big Sky,0,0,STATUS_HALFTIME
-401905605,2026-12-31T23:00Z,2026-12-31,338,Kennesaw State Owls,mid,Conference USA,98,Western Kentucky Hilltoppers,mid,Conference USA,0,1,STATUS_HALFTIME
-401920583,2027-01-01T00:00Z,2026-12-31,2086,Butler Bulldogs,power6,Big East,41,UConn Huskies,power6,Big East,0,1,STATUS_SCHEDULED
-401927753,2027-01-01T01:00Z,2026-12-31,2724,Wichita State Shockers,mid,American,249,North Texas Mean Green,mid,American,0,1,STATUS_SCHEDULED
-401924727,2027-01-01T01:00Z,2026-12-31,2250,Gonzaga Bulldogs,power6,Pac-12,172,Cornell Big Red,low,Ivy League,0,1,STATUS_SCHEDULED
-401911711,2027-01-01T01:30Z,2026-12-31,88,Southern Indiana Screaming Eagles,low,,2634,Tennessee State Tigers,low,Ohio Valley,0,0,STATUS_SCHEDULED
+401920583,2027-01-01T00:00Z,2026-12-31,2086,Butler Bulldogs,power6,Big East,41,UConn Huskies,power6,Big East,0,1,STATUS_IN_PROGRESS
+401927753,2027-01-01T01:00Z,2026-12-31,2724,Wichita State Shockers,mid,American,249,North Texas Mean Green,mid,American,0,1,STATUS_IN_PROGRESS
+401924727,2027-01-01T01:00Z,2026-12-31,2250,Gonzaga Bulldogs,power6,Pac-12,172,Cornell Big Red,low,Ivy League,0,1,STATUS_IN_PROGRESS
+401911711,2027-01-01T01:45Z,2026-12-31,88,Southern Indiana Screaming Eagles,low,,2634,Tennessee State Tigers,low,Ohio Valley,0,0,STATUS_IN_PROGRESS
 401917389,2027-01-01T02:00Z,2026-12-31,2856,California Baptist Lancers,mid,Big West,2540,UC Santa Barbara Gauchos,mid,Big West,0,1,STATUS_SCHEDULED
 401913427,2027-01-01T02:00Z,2026-12-31,70,Idaho Vandals,low,Big Sky,3101,Utah Tech Trailblazers,low,Big Sky,0,0,STATUS_SCHEDULED
 401924865,2027-01-01T19:00Z,2027-01-01,2514,Quinnipiac Bobcats,low,Metro,2612,Saint Peter's Peacocks,low,Metro,0,0,STATUS_SCHEDULED
