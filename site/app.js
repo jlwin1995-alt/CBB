@@ -16,7 +16,7 @@ async function load() {
   b.textContent = "Model v1 is unproven against PrizePicks lines" + (m ? `: its side won ${m.hit} of ${m.n} graded lines so far (break-even is 54.4%).` : " (no graded projections yet; it is tied with a season average in backtests).") + " Only PrizePicks lines are shown; the consensus is the other books' median.";
 }
 let CUR = null;                                   // the page being shown, so sort clicks and selects re-render the right one
-const S = {market: "", edge: 0, cons: false, hideBig: false, q: "", sort: {k: "edge", asc: false}};
+const S = {market: "", edge: 0, cons: false, hideBig: false, under: true, q: "", sort: {k: "edge", asc: false}};
 const bigGap = () => { const f = D.scorecard && D.scorecard.flags && D.scorecard.flags.big_gap; return f && f.active ? f : null; };
 const bigTxt = f => `Lines where the projection is ${Math.round(f.threshold * 100)}%+ away from the PrizePicks line have won ${f.big.hit} of ${f.big.n} (${pct(f.big.rate)}), against ${f.rest.hit} of ${f.rest.n} (${pct(f.rest.rate)}) for smaller gaps. ${f.significant ? "The difference is statistically clear." : "That difference is not yet statistically settled (z = " + f.z + "), so treat it as a caution, not a rule."} A big gap looks more like projection error than an edge.`;
 function sortRows(rows) {
@@ -61,6 +61,7 @@ const LINE_COLS = [["player", "Player", 1], ["team", "Team", 1], ["market", "Mar
 function gameLinesHTML(g) {
   let h = "", shown = 0;
     let rows = g.lines.filter(l => (!S.market || l.market === S.market) && (!S.cons || l.cons != null) && (!S.q || l.player.toLowerCase().includes(S.q.toLowerCase()))
+      && (!S.under || (l.edge != null && l.edge < 0))
       && (!S.edge || (l.edge != null && Math.abs(l.edge) / Math.max(l.pp, .5) >= S.edge))
       && !(S.hideBig && bigGap() && l.edge != null && Math.abs(l.edge) / Math.max(l.pp, .5) >= bigGap().threshold));
     if (!rows.length) return {html: "", n: 0}; shown += rows.length; rows = sortRows(rows);
@@ -84,6 +85,7 @@ function board() {
   ${bigGap() ? `<div class="flagbox"><b>Big-gap watch.</b> ${bigTxt(bigGap())}</div>` : ""}
   <div class="bar"><label>Market <select id="fm"><option value="">All</option>${markets.map(m => `<option ${S.market === m ? "selected" : ""}>${m}</option>`).join("")}</select></label>
   <label>Edge ≥ <select id="fe">${[[0, "any"], [.1, "10%"], [.2, "20%"], [.3, "30%"]].map(([v, t]) => `<option value="${v}" ${S.edge == v ? "selected" : ""}>${t}</option>`).join("")}</select></label>
+  <label title="The model's Under picks have won 57% since the start of the tally, its Over picks 47% (break-even is 54.4%)."><input type="checkbox" id="fu" ${S.under ? "checked" : ""}> Unders only</label>
   <label><input type="checkbox" id="fc" ${S.cons ? "checked" : ""}> only lines with a consensus</label>
   ${bigGap() ? `<label><input type="checkbox" id="fb" ${S.hideBig ? "checked" : ""}> hide big gaps (${Math.round(bigGap().threshold * 100)}%+)</label>` : ""}
   <label>Player <input id="fq" value="${S.q}" placeholder="search"></label></div>`;
@@ -93,6 +95,7 @@ function board() {
   h += `<p class="note">Projection = expected minutes × shrunk per-minute rates × opponent × pace (points, threes), un-shrunk on points/assists/threes. A blank projection means the player is an unranked newcomer with under 3 games or is not on the ESPN roster. Availability is not modelled: a player with a line is assumed to play.</p>`;
   $("#view").innerHTML = h;
   $("#fm").onchange = e => { S.market = e.target.value; board(); }; $("#fe").onchange = e => { S.edge = +e.target.value; board(); };
+  $("#fu").onchange = e => { S.under = e.target.checked; board(); };
   $("#fc").onchange = e => { S.cons = e.target.checked; board(); };
   if ($("#fb")) $("#fb").onchange = e => { S.hideBig = e.target.checked; board(); }; $("#fq").onchange = e => { S.q = e.target.value; board(); };
   bindSort();
@@ -250,7 +253,7 @@ function game() {
   const sp = g.spread_home == null ? "" : ` · spread ${esc(g.home)} ${g.spread_home > 0 ? "+" : ""}${g.spread_home}, total ${g.total}`;
   $("#view").innerHTML = `<h2>Game</h2><p class="sub">Pick a game once: the team matchup, then every PrizePicks line for it with the model's projection, edge and each player's consistency tag. Edge = projection minus the PrizePicks line; "Lean" is the side the projection favours. Click a header to sort.</p>
     ${bigGap() ? `<div class="flagbox"><b>Big-gap watch.</b> ${bigTxt(bigGap())}</div>` : ""}
-    <div class="bar"><label>Game <select id="gg">${B.games.map(x => `<option value="${x.event}" ${x.event === G.ev ? "selected" : ""}>${esc(x.away)} @ ${esc(x.home)} · ${fmtT(x.start_utc)}</option>`).join("")}</select></label><span class="mut">${esc(g.away)} @ ${esc(g.home)}${sp}</span></div>
+    <div class="bar"><label>Game <select id="gg">${B.games.map(x => `<option value="${x.event}" ${x.event === G.ev ? "selected" : ""}>${esc(x.away)} @ ${esc(x.home)} · ${fmtT(x.start_utc)}</option>`).join("")}</select></label><span class="mut">${esc(g.away)} @ ${esc(g.home)}${sp}</span> <label title="The model's Under picks have won 57% since the start of the tally, its Over picks 47% (break-even is 54.4%)."><input type="checkbox" id="gu" ${S.under ? "checked" : ""}> Unders only</label></div>
     ${hasT ? sect("cmp", "Team comparison", unitBrief(g.away_id) + " &nbsp;vs&nbsp; " + unitBrief(g.home_id) + " <span class='mut'>(click to open: scored and allowed, vs position, opponent mix)</span>", matchupHTML({embed: true, away: g.away_id, home: g.home_id}), G.cmp === true) : ""}
     <h3>Projected starters</h3><p class="note">Inferred from who has been starting, not announced; there is no injury feed on the college side, so a starter who is out tonight is not replaced here. Check the news before tip.</p>
     <div class="two">${startersStrip(g.away_id, g.away)}${startersStrip(g.home_id, g.home)}</div>
@@ -258,6 +261,7 @@ function game() {
     <h3>Lines and projections</h3>${lines.html || "<p class='mut'>No lines match.</p>"}
     <p class="note">Projection = expected minutes × shrunk per-minute rates × opponent × pace (points, threes), un-shrunk on points/assists/threes. A blank projection means the player is an unranked newcomer with under 3 games or is not on the ESPN roster. Availability is not modelled: a player with a line is assumed to play.</p>`;
   $("#gg").onchange = e => { G.ev = e.target.value; game(); };
+  $("#gu").onchange = e => { S.under = e.target.checked; game(); };
   if (MBIND && hasT) MBIND();
   bindSort();
 }
