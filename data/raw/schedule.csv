@@ -1,5 +1,4 @@
 event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,away_conf,neutral,in_scope,status
-401924768,2027-01-02T00:00Z,2027-01-01,2520,Rider Broncs,low,Metro,2217,Fairfield Stags,low,Metro,0,0,STATUS_HALFTIME
 401922769,2027-01-02T17:00Z,2027-01-02,66,Iowa State Cyclones,power6,Big 12,12,Arizona Wildcats,power6,Big 12,0,1,STATUS_SCHEDULED
 401922774,2027-01-02T17:00Z,2027-01-02,2132,Cincinnati Bearcats,power6,Big 12,2641,Texas Tech Red Raiders,power6,Big 12,0,1,STATUS_SCHEDULED
 401922772,2027-01-02T17:00Z,2027-01-02,239,Baylor Bears,power6,Big 12,2306,Kansas State Wildcats,power6,Big 12,0,1,STATUS_SCHEDULED
