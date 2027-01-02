@@ -62,7 +62,6 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401902304,2027-01-02T20:30Z,2027-01-02,99,LSU Tigers,power6,Southeastern,2579,South Carolina Gamecocks,power6,Southeastern,0,1,STATUS_SCHEDULED
 401925719,2027-01-02T20:30Z,2027-01-02,50,Florida A&M Rattlers,low,Southwestern Athletic,2065,Bethune-Cookman Wildcats,low,Southwestern Athletic,0,0,STATUS_SCHEDULED
 401920971,2027-01-02T20:30Z,2027-01-02,2413,Morehead State Eagles,low,Ohio Valley,2036,Asbury Eagles,low,,0,0,STATUS_SCHEDULED
-401918106,2027-01-02T20:30Z,2027-01-02,154,Wake Forest Demon Deacons,power6,Atlantic Coast,259,Virginia Tech Hokies,power6,Atlantic Coast,0,1,STATUS_SCHEDULED
 401905608,2027-01-02T20:30Z,2027-01-02,2534,Sam Houston Bearkats,mid,Conference USA,2229,Florida International Panthers,mid,Conference USA,0,1,STATUS_SCHEDULED
 401921896,2027-01-02T20:45Z,2027-01-02,158,Nebraska Cornhuskers,power6,Big Ten,127,Michigan State Spartans,power6,Big Ten,0,1,STATUS_SCHEDULED
 401902306,2027-01-02T21:00Z,2027-01-02,201,Oklahoma Sooners,power6,Southeastern,96,Kentucky Wildcats,power6,Southeastern,0,1,STATUS_SCHEDULED
@@ -138,8 +137,34 @@ event,start_utc,et_date,home_id,home,home_tier,home_conf,away_id,away,away_tier,
 401911403,2027-01-03T01:00Z,2027-01-02,302,UC Davis Aggies,mid,Mountain West,2253,Grand Canyon Lopes,mid,Mountain West,0,1,STATUS_SCHEDULED
 401911438,2027-01-03T01:15Z,2027-01-02,2751,Wyoming Cowboys,mid,Mountain West,2440,Nevada Wolf Pack,mid,Mountain West,0,1,STATUS_SCHEDULED
 401902307,2027-01-03T01:30Z,2027-01-02,245,Texas A&M Aggies,power6,Southeastern,2,Auburn Tigers,power6,Southeastern,0,1,STATUS_SCHEDULED
+401918106,2027-01-03T01:30Z,2027-01-02,154,Wake Forest Demon Deacons,power6,Atlantic Coast,259,Virginia Tech Hokies,power6,Atlantic Coast,0,1,STATUS_SCHEDULED
 401917396,2027-01-03T02:00Z,2027-01-02,299,Long Beach State Beach,mid,Big West,28,UC San Diego Tritons,mid,Big West,0,1,STATUS_SCHEDULED
 401922770,2027-01-03T03:00Z,2027-01-02,9,Arizona State Sun Devils,power6,Big 12,252,BYU Cougars,power6,Big 12,0,1,STATUS_SCHEDULED
 401917596,2027-01-03T03:00Z,2027-01-02,2547,Seattle U Redhawks,mid,West Coast,2351,Loyola Marymount Lions,mid,West Coast,0,1,STATUS_SCHEDULED
 401917595,2027-01-03T03:00Z,2027-01-02,2608,Saint Mary's Gaels,mid,West Coast,301,San Diego Toreros,mid,West Coast,0,1,STATUS_SCHEDULED
 401917392,2027-01-03T03:00Z,2027-01-02,16,Sacramento State Hornets,mid,Big West,2934,Cal State Bakersfield Roadrunners,mid,Big West,0,1,STATUS_SCHEDULED
+401920588,2027-01-03T17:00Z,2027-01-03,46,Georgetown Hoyas,power6,Big East,222,Villanova Wildcats,power6,Big East,0,1,STATUS_SCHEDULED
+401927641,2027-01-03T18:00Z,2027-01-03,58,South Florida Bulls,mid,American,235,Memphis Tigers,mid,American,0,1,STATUS_SCHEDULED
+401924814,2027-01-03T18:00Z,2027-01-03,2771,Merrimack Warriors,low,Metro,2514,Quinnipiac Bobcats,low,Metro,0,0,STATUS_SCHEDULED
+401921198,2027-01-03T18:00Z,2027-01-03,314,Iona Gaels,low,Metro,2217,Fairfield Stags,low,Metro,0,0,STATUS_SCHEDULED
+401919220,2027-01-03T18:00Z,2027-01-03,2174,Detroit Mercy Titans,low,Horizon League,2739,Green Bay Phoenix,low,Horizon League,0,0,STATUS_SCHEDULED
+401920586,2027-01-03T19:00Z,2027-01-03,156,Creighton Bluejays,power6,Big East,41,UConn Huskies,power6,Big East,0,1,STATUS_SCHEDULED
+401927640,2027-01-03T19:00Z,2027-01-03,202,Tulsa Golden Hurricane,mid,American,2226,Florida Atlantic Owls,mid,American,0,1,STATUS_SCHEDULED
+401924871,2027-01-03T19:00Z,2027-01-03,2612,Saint Peter's Peacocks,low,Metro,2520,Rider Broncs,low,Metro,0,0,STATUS_SCHEDULED
+401924799,2027-01-03T19:00Z,2027-01-03,2368,Marist Red Foxes,low,Metro,315,Niagara Purple Eagles,low,Metro,0,0,STATUS_SCHEDULED
+401924038,2027-01-03T19:00Z,2027-01-03,2427,UNC Asheville Bulldogs,low,Big South,2737,Winthrop Eagles,low,Big South,0,0,STATUS_SCHEDULED
+401924036,2027-01-03T19:00Z,2027-01-03,2272,High Point Panthers,low,Big South,2908,South Carolina Upstate Spartans,low,Big South,0,0,STATUS_SCHEDULED
+401920930,2027-01-03T19:00Z,2027-01-03,116,Mount St. Mary's Mountaineers,low,Metro,2363,Manhattan Jaspers,low,Metro,0,0,STATUS_SCHEDULED
+401920285,2027-01-03T19:00Z,2027-01-03,2529,Sacred Heart Pioneers,low,Metro,2099,Canisius Golden Griffins,low,Metro,0,0,STATUS_SCHEDULED
+401919224,2027-01-03T19:00Z,2027-01-03,94,Northern Kentucky Norse,low,Horizon League,325,Cleveland State Vikings,low,Horizon League,0,0,STATUS_SCHEDULED
+401919223,2027-01-03T19:00Z,2027-01-03,2750,Wright State Raiders,low,Horizon League,2870,Purdue Fort Wayne Mastodons,low,Horizon League,0,0,STATUS_SCHEDULED
+401919222,2027-01-03T19:00Z,2027-01-03,2523,Robert Morris Colonials,low,Horizon League,2459,Northern Illinois Huskies,low,Horizon League,0,0,STATUS_SCHEDULED
+401927639,2027-01-03T20:00Z,2027-01-03,2429,Charlotte 49ers,mid,American,2724,Wichita State Shockers,mid,American,0,1,STATUS_SCHEDULED
+401924037,2027-01-03T20:00Z,2027-01-03,2344,Longwood Lancers,low,Big South,2506,Presbyterian Blue Hose,low,Big South,0,0,STATUS_SCHEDULED
+401919225,2027-01-03T20:00Z,2027-01-03,85,IU Indianapolis Jaguars,low,Horizon League,2754,Youngstown State Penguins,low,Horizon League,0,0,STATUS_SCHEDULED
+401919221,2027-01-03T20:00Z,2027-01-03,2473,Oakland Golden Grizzlies,low,Horizon League,270,Milwaukee Panthers,low,Horizon League,0,0,STATUS_SCHEDULED
+401927754,2027-01-03T21:00Z,2027-01-03,278,Fresno State Bulldogs,power6,Pac-12,265,Washington State Cougars,power6,Pac-12,0,1,STATUS_SCHEDULED
+401924035,2027-01-03T21:00Z,2027-01-03,2515,Radford Highlanders,low,Big South,2127,Charleston Southern Buccaneers,low,Big South,0,0,STATUS_SCHEDULED
+401920587,2027-01-03T22:00Z,2027-01-03,2086,Butler Bulldogs,power6,Big East,2599,St. John's Red Storm,power6,Big East,0,1,STATUS_SCHEDULED
+401927642,2027-01-03T22:00Z,2027-01-03,2655,Tulane Green Wave,mid,American,242,Rice Owls,mid,American,0,1,STATUS_SCHEDULED
+401921899,2027-01-04T00:30Z,2027-01-03,77,Northwestern Wildcats,power6,Big Ten,135,Minnesota Golden Gophers,power6,Big Ten,0,1,STATUS_SCHEDULED
